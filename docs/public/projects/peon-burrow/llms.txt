@@ -1,0 +1,17 @@
+﻿# Peon Burrow
+> A local WebSocket to TCP/TLS relay with IMAP IDLE monitoring for Mail Peon and a standalone Rust CLI.
+> 为 Mail Peon 提供本机 WebSocket 到 TCP/TLS 转发与 IMAP IDLE 监听的 Rust 服务和 CLI。
+Canonical project page: https://projects.imba97.dev/projects/peon-burrow/
+GitHub: https://github.com/mail-peon/peon-burrow
+Status: documented
+Last verified: 2026-12-26
+## English documentation
+- [Peon Burrow — Overview](https://projects.imba97.dev/projects/peon-burrow/): A local WebSocket to TCP/TLS relay with IMAP IDLE monitoring for Mail Peon and a standalone Rust CLI.
+- [Peon Burrow — Architecture](https://projects.imba97.dev/projects/peon-burrow/architecture): Follow an IMAP request from a browser extension through the Rust relay to the mail server.
+- [Peon Burrow — FAQ](https://projects.imba97.dev/projects/peon-burrow/faq): Choose between the extension’s debug relay and the Rust service and diagnose a refused connection.
+- [Peon Burrow — Getting started](https://projects.imba97.dev/projects/peon-burrow/getting-started): Run a foreground IMAP relay from source and connect the browser extension.
+## 中文文档
+- [Peon Burrow — 总览](https://projects.imba97.dev/zh/projects/peon-burrow/): 为 Mail Peon 提供本机 WebSocket 到 TCP/TLS 转发与 IMAP IDLE 监听的 Rust 服务和 CLI。
+- [Peon Burrow — 架构](https://projects.imba97.dev/zh/projects/peon-burrow/architecture): 跟踪 IMAP 请求从浏览器扩展经过 Rust 中继到邮件服务器的路径。
+- [Peon Burrow — 常见问题](https://projects.imba97.dev/zh/projects/peon-burrow/faq): 选择扩展调试脚本或 Rust 中继服务，排查连接被拒绝的问题。
+- [Peon Burrow — 快速开始](https://projects.imba97.dev/zh/projects/peon-burrow/getting-started): 从源码前台运行 IMAP 中继，并让浏览器扩展通过它同步邮件。

@@ -4,6 +4,7 @@ description: initx 的命令别名、插件包名、workspace 包和命令语法
 project: initx
 type: reference
 lang: zh-CN
+updated: 2026-12-26
 ---
 
 # initx 参考手册
@@ -33,7 +34,11 @@ ix --help
 | `initx --help` | 查看宿主 CLI 帮助。 |
 | `ix ...` | 使用短别名调用同一个宿主。 |
 
-具体工作流命令来自插件。例如 `initx user ...` 属于 Git 插件，`initx cp ...` 属于公钥复制插件。
+具体工作流命令来自插件。例如 `initx user ...` 属于 Git 插件，`initx cp ...` 属于剪贴板插件。
+
+## 常用插件
+
+[cp](https://github.com/initx-collective/initx-plugin-cp) 可以复制目录、公钥或私有片段。[env](https://github.com/initx-collective/initx-plugin-env) 管理环境配置。查看[插件使用指南](/zh/projects/initx/plugins)了解选择器、缓存和 CI 注入。
 
 ## 包命名
 

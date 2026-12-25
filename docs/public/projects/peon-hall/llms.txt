@@ -1,0 +1,17 @@
+﻿# Peon Hall
+> A desktop manager for installing, starting and diagnosing the Mail Peon IMAP relay.
+> 用于安装、启停和诊断 Mail Peon 本机 IMAP 中继服务的桌面管理器。
+Canonical project page: https://projects.imba97.dev/projects/peon-hall/
+GitHub: https://github.com/mail-peon/peon-hall
+Status: documented
+Last verified: 2026-12-26
+## English documentation
+- [Peon Hall — Overview](https://projects.imba97.dev/projects/peon-hall/): A desktop manager for installing, starting and diagnosing the Mail Peon IMAP relay.
+- [Peon Hall — Architecture](https://projects.imba97.dev/projects/peon-hall/architecture): How a Tauri desktop client monitors and manages the Burrow service.
+- [Peon Hall — FAQ](https://projects.imba97.dev/projects/peon-hall/faq): Diagnose a missing sidecar or a relay that remains active after closing the GUI.
+- [Peon Hall — Getting started](https://projects.imba97.dev/projects/peon-hall/getting-started): Run the Peon Hall interface against a local Peon Burrow build.
+## 中文文档
+- [Peon Hall — 总览](https://projects.imba97.dev/zh/projects/peon-hall/): 用于安装、启停和诊断 Mail Peon 本机 IMAP 中继服务的桌面管理器。
+- [Peon Hall — 架构](https://projects.imba97.dev/zh/projects/peon-hall/architecture): 了解 Tauri 客户端如何监控和管理 Burrow 服务。
+- [Peon Hall — 常见问题](https://projects.imba97.dev/zh/projects/peon-hall/faq): 排查配套程序缺失和关闭窗口后中继仍在运行的问题。
+- [Peon Hall — 快速开始](https://projects.imba97.dev/zh/projects/peon-hall/getting-started): 让 Peon Hall 桌面界面连接本地构建的 Peon Burrow。

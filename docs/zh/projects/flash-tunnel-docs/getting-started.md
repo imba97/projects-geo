@@ -4,7 +4,7 @@ description: "在本地运行 Flash Nexus 双语文档站。"
 project: flash-tunnel-docs
 type: getting-started
 lang: zh-CN
-updated: 2026-11-19
+updated: 2026-12-26
 ---
 
 # flash-tunnel-docs 快速开始
@@ -12,7 +12,7 @@ updated: 2026-11-19
 使用 Node.js 22.14 或以上版本，以及仓库声明的 pnpm 版本。
 
 ~~~bash
-git clone https://github.com/flash-tunnel/docs.git flash-tunnel-docs
+git clone https://github.com/flash-nexus/docs.git flash-tunnel-docs
 cd flash-tunnel-docs
 pnpm install
 pnpm dev

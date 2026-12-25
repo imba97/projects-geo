@@ -10,10 +10,6 @@ export const projectBoundaries: Record<string, ProjectBoundary> = {
     en: ["Event, conditions and actions", "Schema validation and runtime dispatch", "Registered action calls"],
     zh: ["事件、条件与动作", "校验规则并分发事件", "调用注册的动作"],
   },
-  "synra": {
-    en: ["User opens a feature", "Vue frontend and plugin host", "Web, Electron or mobile view"],
-    zh: ["用户打开功能", "Vue 前端与插件宿主", "Web、Electron 或移动端界面"],
-  },
   "cross-craft": {
     en: ["Shared frontend", "Vite+ workspace and platform adapters", "Web, desktop and mobile builds"],
     zh: ["共享前端", "Vite+ 工作区与平台适配层", "网页、桌面和移动端产物"],

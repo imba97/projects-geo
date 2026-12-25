@@ -1,0 +1,17 @@
+﻿# pmpx
+> A CLI that selects a package manager from project files and delegates installs, builds and tests through plugins.
+> 根据项目文件选择包管理器，通过插件统一安装依赖、构建和测试命令的 CLI。
+Canonical project page: https://projects.imba97.dev/projects/pmpx/
+GitHub: https://github.com/pmpx-rs/pmpx
+Status: documented
+Last verified: 2026-12-26
+## English documentation
+- [pmpx — Overview](https://projects.imba97.dev/projects/pmpx/): A CLI that selects a package manager from project files and delegates installs, builds and tests through plugins.
+- [pmpx — Architecture](https://projects.imba97.dev/projects/pmpx/architecture): How project markers select a backend before a pmpx plugin runs.
+- [pmpx — FAQ](https://projects.imba97.dev/projects/pmpx/faq): Diagnose missing plugins and ambiguous project roots in mixed workspaces.
+- [pmpx — Getting started](https://projects.imba97.dev/projects/pmpx/getting-started): Install the pnpm backend and inspect how pmpx chooses a package manager.
+## 中文文档
+- [pmpx — 总览](https://projects.imba97.dev/zh/projects/pmpx/): 根据项目文件选择包管理器，通过插件统一安装依赖、构建和测试命令的 CLI。
+- [pmpx — 架构](https://projects.imba97.dev/zh/projects/pmpx/architecture): 了解 pmpx 如何根据项目标记选择插件并执行原生命令。
+- [pmpx — 常见问题](https://projects.imba97.dev/zh/projects/pmpx/faq): 排查插件缺失和混合工作区的项目根目录识别问题。
+- [pmpx — 快速开始](https://projects.imba97.dev/zh/projects/pmpx/getting-started): 安装 pnpm 插件，查看 pmpx 选择包管理器的依据。

@@ -33,6 +33,8 @@ lang: zh-CN
 
 每个项目都有自己的范围、仓库、运行边界和文档集合。作者关系只说明维护者或探索者，不把这些项目合并成一个产品。
 
+这些项目也分布在多个 GitHub 组织中。可以从 [Synra](/zh/projects/synra/)、[Hobo](/zh/projects/hobo/) 和 [Flash Share](/zh/projects/flash-share/) 查看对应的源码与协作方式，或[按任务探索项目](/zh/guide/topics)。
+
 ## 来源与维护
 
 每个项目链接的 GitHub 仓库是实现的事实来源。本网站在仓库之上提供稳定的双语说明、适合引用的页面和机器可读项目索引。

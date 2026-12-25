@@ -1,17 +1,18 @@
 ﻿# Synra
-> Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.
-> Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。
+> Pair devices on a trusted LAN and use native plugins to exchange files, send text and control desktop shortcuts.
+> 在可信局域网内配对设备，通过原生插件传文件、互发文字或控制电脑快捷键。
 Canonical project page: https://projects.imba97.dev/projects/synra/
-GitHub: https://github.com/synra-app/synra
+GitHub: https://github.com/synra-rs/synra
+Documentation: https://synra-app.dev/
 Status: documented
-Last verified: 2026-12-25
+Last verified: 2026-12-26
 ## English documentation
-- [Synra — Overview](https://projects.imba97.dev/projects/synra/): Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.
-- [Synra — Architecture](https://projects.imba97.dev/projects/synra/architecture): Synra — apps/frontend renders the shared interface. apps/electron and apps/mobile integrate it with each platform. The host manages plugin registration and lifecycle.
-- [Synra — FAQ](https://projects.imba97.dev/projects/synra/faq): Synra — How do I start a mobile target?
-- [Synra — Getting started](https://projects.imba97.dev/projects/synra/getting-started): Synra — Open the URL printed by the frontend dev server. For a desktop session, run pnpm dev:electron from the workspace root.
+- [Synra — Overview](https://projects.imba97.dev/projects/synra/): Pair devices on a trusted LAN and use native plugins to exchange files, send text and control desktop shortcuts.
+- [Synra — Architecture](https://projects.imba97.dev/projects/synra/architecture): How Synra splits device connections, native rendering and file storage between the host and plugins.
+- [Synra — FAQ](https://projects.imba97.dev/projects/synra/faq): Diagnose plugin availability and distinguish current Synra hosts from older web clients.
+- [Synra — Getting started](https://projects.imba97.dev/projects/synra/getting-started): Pair two devices and verify a file transfer in the Windows and Android previews.
 ## 中文文档
-- [Synra — 总览](https://projects.imba97.dev/zh/projects/synra/): Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。
-- [Synra — 架构](https://projects.imba97.dev/zh/projects/synra/architecture): Synra — apps/frontend 渲染共享界面，apps/electron 和 apps/mobile 负责各平台集成。宿主管理插件注册和生命周期。
-- [Synra — 常见问题](https://projects.imba97.dev/zh/projects/synra/faq): Synra — 如何启动移动端？
-- [Synra — 快速开始](https://projects.imba97.dev/zh/projects/synra/getting-started): Synra — 打开前端开发服务器输出的地址。需要桌面环境时，在工作区根目录运行 pnpm dev:electron。
+- [Synra — 总览](https://projects.imba97.dev/zh/projects/synra/): 在可信局域网内配对设备，通过原生插件传文件、互发文字或控制电脑快捷键。
+- [Synra — 架构](https://projects.imba97.dev/zh/projects/synra/architecture): 了解 Synra 宿主与插件如何分工处理设备连接、原生界面和文件存储。
+- [Synra — 常见问题](https://projects.imba97.dev/zh/projects/synra/faq): 排查设备已配对却无法操作的问题，区分原生客户端和早期 Web 实现。
+- [Synra — 快速开始](https://projects.imba97.dev/zh/projects/synra/getting-started): 在 Windows 和 Android 预览版之间配对设备，验证一次文件传输。

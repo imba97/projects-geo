@@ -4,6 +4,7 @@ description: initx 是一个 Node.js CLI，通过可安装插件把重复的开�
 project: initx
 type: project
 lang: zh-CN
+updated: 2026-12-26
 ---
 
 # initx
@@ -50,6 +51,7 @@ CLI 是稳定宿主；插件负责面向用户的命令和副作用，core 与 u
 
 - [快速开始](/zh/projects/initx/getting-started)
 - [架构](/zh/projects/initx/architecture)
+- [常用插件](/zh/projects/initx/plugins) — 复制片段和管理多环境配置。
 - [参考手册](/zh/projects/initx/reference)
 - [插件开发](/zh/projects/initx/plugin-authoring)
 - [设计决策](/zh/projects/initx/design-decisions)

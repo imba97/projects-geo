@@ -1,30 +1,22 @@
 ---
 title: "Synra — Architecture"
-description: "Synra — apps/frontend renders the shared interface. apps/electron and apps/mobile integrate it with each platform. The host manages plugin registration and lifecycle."
+description: "How Synra splits device connections, native rendering and file storage between the host and plugins."
 project: synra
 type: architecture
 lang: en
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # Synra — Architecture
 
-`apps/frontend` renders the shared interface. `apps/electron` and `apps/mobile` integrate it with each platform. The host manages plugin registration and lifecycle.
+[Synra Core](/projects/synra-core/architecture) handles discovery, pairing, permissions and transfer tasks. The desktop and Android hosts draw native controls from the plugin view and mediate local OS operations.
 
-## Data flow
+## Where files go
 
-~~~text
-User opens a feature
-  ↓
-Vue frontend and plugin host
-  ↓
-Web, Electron or mobile view
-~~~
+A sender addresses the enabled plugin with the same ID on the paired device. The receiver checks its file capability and asks for approval. After verification the host commits a copy to plugin-private storage. Files with identical names remain separate.
 
-## Local development preview (unreleased)
+The base plugin presents progress, recent tasks and saved files. Restarting clears session history while keeping completed copies. Windows can locate a file and Android can export a copy.
 
-The plugin SDK prototype adds `ctx.page.register` on entry and `useSynraNavigate()` for switching pages by path or key. Both depend on a matching host.
+See the [host implementation](https://github.com/synra-rs/synra#readme) for transfer limits and permission rules.
 
-[Source and README](https://github.com/synra-app/synra#readme)
-
-[Overview](/projects/synra/) · [Getting started](/projects/synra/getting-started) · [FAQ](/projects/synra/faq)
+[Overview](/projects/synra/) · [Getting started](/projects/synra/getting-started) · [FAQ](/projects/synra/faq) · [Source](https://github.com/synra-rs/synra)

@@ -4,6 +4,7 @@ description: A factual initx reference for command aliases, plugin package names
 project: initx
 type: reference
 lang: en
+updated: 2026-12-26
 ---
 
 # initx reference
@@ -33,7 +34,11 @@ ix --help
 | `initx --help` | Show the host CLI help. |
 | `ix ...` | Invoke the same host with the short alias. |
 
-The user-facing workflow commands come from plugins. For example, `initx user ...` belongs to the Git plugin, while `initx cp ...` belongs to the public-key copy plugin.
+The user-facing workflow commands come from plugins. For example, `initx user ...` belongs to the Git plugin, while `initx cp ...` belongs to the clipboard plugin.
+
+## Common plugins
+
+[cp](https://github.com/initx-collective/initx-plugin-cp) copies paths, public keys and private snippets. [env](https://github.com/initx-collective/initx-plugin-env) manages environment stores. See the [plugin guide](/projects/initx/plugins) for the picker, cache and CI injection.
 
 ## Package naming
 

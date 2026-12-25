@@ -1,0 +1,17 @@
+﻿# ci-kit
+> CLI and libraries for changelogs, releases, GitLab packages and AI tasks in CI pipelines.
+> 用 CLI 和独立模块在 CI 中生成变更日志、管理发布与 GitLab 制品、调用 AI 服务。
+Canonical project page: https://projects.imba97.dev/projects/ci-kit/
+GitHub: https://github.com/cikit-js/ci-kit
+Status: documented
+Last verified: 2026-12-26
+## English documentation
+- [ci-kit — Overview](https://projects.imba97.dev/projects/ci-kit/): CLI and libraries for changelogs, releases, GitLab packages and AI tasks in CI pipelines.
+- [ci-kit — Architecture](https://projects.imba97.dev/projects/ci-kit/architecture): How ci-kit separates changelog generation, provider requests and release operations.
+- [ci-kit — FAQ](https://projects.imba97.dev/projects/ci-kit/faq): Resolve incomplete changelogs and select the smallest ci-kit package for a job.
+- [ci-kit — Getting started](https://projects.imba97.dev/projects/ci-kit/getting-started): Generate a local changelog from two Git tags before wiring a release job.
+## 中文文档
+- [ci-kit — 总览](https://projects.imba97.dev/zh/projects/ci-kit/): 用 CLI 和独立模块在 CI 中生成变更日志、管理发布与 GitLab 制品、调用 AI 服务。
+- [ci-kit — 架构](https://projects.imba97.dev/zh/projects/ci-kit/architecture): 了解 ci-kit 如何分开处理变更日志、外部服务请求和版本发布。
+- [ci-kit — 常见问题](https://projects.imba97.dev/zh/projects/ci-kit/faq): 排查变更记录缺失，为独立任务选择合适的 ci-kit 包。
+- [ci-kit — 快速开始](https://projects.imba97.dev/zh/projects/ci-kit/getting-started): 用两个 Git 标签生成本地变更日志，再接入发布任务。

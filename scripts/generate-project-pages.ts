@@ -134,6 +134,8 @@ async function writeProjects(locale: Locale) {
     '',
     description,
     '',
+    zh ? '[按使用场景浏览六个专题](/zh/guide/topics)' : '[Explore six guides by task](/guide/topics)',
+    '',
     (zh ? '## 全部项目' : '## All projects'),
     '',
     ...links,

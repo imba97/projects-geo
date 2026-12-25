@@ -4,7 +4,7 @@ description: "Install bilibili-toy 0.3.0 and read a leaderboard in a Toy page wi
 project: bilibili-toy
 type: getting-started
 lang: en
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # bilibili-toy — Getting started
@@ -32,5 +32,7 @@ if (await toy.isSupport('getRankInfo')) {
 ~~~
 
 `total` counts all participants even if you limit the returned rows. For an older host, use `rank.list()` if available. In a regular browser, use the starter’s demo data to test the UI.
+
+[Starter v1.4.0](/projects/bilibili-toy-starter/getting-started) shows the total participant count and shares a check-in image.
 
 [Overview](/projects/bilibili-toy/) · [Architecture](/projects/bilibili-toy/architecture) · [FAQ](/projects/bilibili-toy/faq) · [Source](https://github.com/imba97/bilibili-toy)

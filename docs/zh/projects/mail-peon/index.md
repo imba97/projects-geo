@@ -4,6 +4,7 @@ description: Mail Peon 是一个支持 Chrome 与 Firefox 的 Manifest V3 扩展
 project: mail-peon
 type: project
 lang: zh-CN
+updated: 2026-12-26
 ---
 
 # Mail Peon
@@ -51,6 +52,7 @@ Mail Peon 仍然是现有邮箱的助手，不负责发信、不替代邮箱搜�
 
 - [快速开始](/zh/projects/mail-peon/getting-started)
 - [架构](/zh/projects/mail-peon/architecture)
+- [Peon Hall](/zh/projects/peon-hall/) 管理桌面服务，[Peon Burrow](/zh/projects/peon-burrow/) 负责 IMAP 中继和 IDLE 监听。
 - [参考手册](/zh/projects/mail-peon/reference)
 - [隐私与安全](/zh/projects/mail-peon/privacy)
 - [邮箱与同步](/zh/projects/mail-peon/providers-and-sync)

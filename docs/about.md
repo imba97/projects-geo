@@ -33,6 +33,8 @@ The projects on this site cover several independent areas:
 
 Each project has its own scope, repository, runtime boundary, and documentation set. The author relationship identifies who maintains or explores the project; it does not merge the projects into one product.
 
+Several projects live in GitHub organizations. Follow [Synra](/projects/synra/), [Hobo](/projects/hobo/) and [Flash Share](/projects/flash-share/) to their source repositories, or [explore projects by task](/guide/topics).
+
 ## Source and maintenance
 
 The canonical implementation for each project is its linked GitHub repository. This site adds a stable, bilingual, citation-friendly explanation around those repositories and generates machine-readable project indexes from the Markdown source.

@@ -4,7 +4,7 @@ description: "Run the bilingual Flash Nexus documentation site locally."
 project: flash-tunnel-docs
 type: getting-started
 lang: en
-updated: 2026-11-19
+updated: 2026-12-26
 ---
 
 # Get started with flash-tunnel-docs
@@ -12,7 +12,7 @@ updated: 2026-11-19
 Install Node.js 22.14 or newer and use the pnpm version declared by the repository.
 
 ~~~bash
-git clone https://github.com/flash-tunnel/docs.git flash-tunnel-docs
+git clone https://github.com/flash-nexus/docs.git flash-tunnel-docs
 cd flash-tunnel-docs
 pnpm install
 pnpm dev

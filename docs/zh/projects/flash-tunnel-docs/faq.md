@@ -4,7 +4,7 @@ description: "关于文档语言、页面路径和问题反馈的常见问题。
 project: flash-tunnel-docs
 type: faq
 lang: zh-CN
-updated: 2026-11-19
+updated: 2026-12-26
 ---
 
 # flash-tunnel-docs FAQ
@@ -15,6 +15,6 @@ updated: 2026-11-19
 
 ## 工具和文档的问题应分别提到哪里？
 
-工具行为相关问题可以提交到 [flash-nexus](https://github.com/flash-nexus/flash-nexus/issues)、[flash-tunnel](https://github.com/flash-nexus/flash-tunnel/issues) 或 [flash-dns](https://github.com/flash-nexus/flash-dns/issues)。文档内容和站点问题可以提交到[文档仓库](https://github.com/flash-tunnel/docs/issues)。
+工具行为相关问题可以提交到 [flash-nexus](https://github.com/flash-nexus/flash-nexus/issues)、[flash-tunnel](https://github.com/flash-nexus/flash-tunnel/issues) 或 [flash-dns](https://github.com/flash-nexus/flash-dns/issues)。文档内容和站点问题可以提交到[文档仓库](https://github.com/flash-nexus/docs/issues)。
 
 [总览](/zh/projects/flash-tunnel-docs/) · [快速开始](/zh/projects/flash-tunnel-docs/getting-started) · [架构](/zh/projects/flash-tunnel-docs/architecture)

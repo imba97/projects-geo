@@ -4,6 +4,7 @@ description: Build the Mail Peon browser extension, connect Gmail with OAuth or 
 project: mail-peon
 type: getting-started
 lang: en
+updated: 2026-12-26
 ---
 
 # Get started with Mail Peon
@@ -35,12 +36,14 @@ Create a Google Cloud OAuth client for a Chrome extension, then enter the client
 
 Run the included relay locally:
 
+For a persistent service use [Peon Burrow](/projects/peon-burrow/getting-started) with [Peon Hall](/projects/peon-hall/). For development choose one of these extension scripts and avoid binding the service port twice.
+
 ```bash
 pnpm relay
 pnpm relay --port 9000 --token xxx --allow-hosts imap.example.com
 ```
 
-Use `ws://127.0.0.1:41316/` in the extension, then enter the IMAP host, username, and password. The relay is required because browser MV3 contexts expose `fetch` and WebSocket, not raw TCP.
+Use the actual listener address in the extension (default `ws://127.0.0.1:41316/`, port `9000` in the second example), then enter the IMAP host, username, and password. The relay is required because browser MV3 contexts expose `fetch` and WebSocket, not raw TCP.
 
 ## 3. Configure AI
 

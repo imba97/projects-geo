@@ -4,6 +4,7 @@ description: initx is a Node.js CLI that turns repeatable developer tasks into i
 project: initx
 type: project
 lang: en
+updated: 2026-12-26
 ---
 
 # initx
@@ -50,6 +51,7 @@ Use a project-local task runner when the workflow is tied to one repository's bu
 
 - [Getting started](/projects/initx/getting-started) — install the CLI and run the first plugin command.
 - [Architecture](/projects/initx/architecture) — understand the CLI, core, utils, and plugin boundary.
+- [Plugin guide](/projects/initx/plugins) — copy snippets and manage environment stores.
 - [Reference](/projects/initx/reference) — commands, package names, and runtime terms.
 - [Plugin authoring](/projects/initx/plugin-authoring) — create a compatible plugin package.
 - [Design decisions](/projects/initx/design-decisions) — why the host/plugin boundary exists.

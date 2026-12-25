@@ -3,9 +3,9 @@
 > 通过 CLI 或 SDK 协调本地服务、Cloudflare 隧道和 DNS 记录，生成可分享的预览地址。
 Canonical project page: https://projects.imba97.dev/projects/flash-nexus/
 GitHub: https://github.com/flash-nexus/flash-nexus
-Documentation: https://flash-tunnel.imba97.dev
+Documentation: https://flash-nexus.imba97.dev
 Status: documented
-Last verified: 2026-12-25
+Last verified: 2026-12-26
 ## English documentation
 - [flash-nexus](https://projects.imba97.dev/projects/flash-nexus/): A CLI and SDK that coordinate local servers, Cloudflare tunnels, and DNS records for shareable previews.
 - [flash-nexus Architecture](https://projects.imba97.dev/projects/flash-nexus/architecture): How Nexus resolves configuration and coordinates tunnel and DNS resources in one preview session.

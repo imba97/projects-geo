@@ -3,9 +3,9 @@
 > 通过 Cloudflare Tunnel 将公网流量转发到本地服务的 CLI 与 SDK。
 Canonical project page: https://projects.imba97.dev/projects/flash-tunnel/
 GitHub: https://github.com/flash-nexus/flash-tunnel
-Documentation: https://flash-tunnel.imba97.dev
+Documentation: https://flash-nexus.imba97.dev
 Status: documented
-Last verified: 2026-12-25
+Last verified: 2026-12-26
 ## English documentation
 - [flash-tunnel](https://projects.imba97.dev/projects/flash-tunnel/): A Cloudflare Tunnel CLI and SDK for forwarding traffic to a local service.
 - [flash-tunnel Architecture](https://projects.imba97.dev/projects/flash-tunnel/architecture): The local origin, Cloudflare adapter, and cloudflared lifecycle in flash-tunnel.

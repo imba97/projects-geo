@@ -2,19 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://projects.imba97.dev/</loc>
-    <lastmod>2026-12-25T15:45:49.832Z</lastmod>
+    <lastmod>2026-12-25T16:24:14.790Z</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/about</loc>
-    <lastmod>2026-11-17T04:34:35.241Z</lastmod>
+    <lastmod>2026-12-25T16:24:14.791Z</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/guide/geo</loc>
     <lastmod>2026-12-25T15:45:03.144Z</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/guide/topics</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/projects/</loc>
-    <lastmod>2026-12-25T15:45:50.787Z</lastmod>
+    <lastmod>2026-12-25T16:24:15.421Z</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/bigseek-js/</loc>
@@ -50,19 +54,19 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/bilibili-toy-starter/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/bilibili-toy-starter/architecture</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/bilibili-toy-starter/faq</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/bilibili-toy-starter/getting-started</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/bilibili-toy/</loc>
@@ -78,7 +82,7 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/bilibili-toy/getting-started</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/btools-vitesse/</loc>
@@ -159,6 +163,22 @@
   <url>
     <loc>https://projects.imba97.dev/projects/charbi-font/getting-started</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/ci-kit/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/ci-kit/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/ci-kit/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/ci-kit/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/crate-plugin-kit/</loc>
@@ -274,7 +294,7 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/flash-nexus/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/flash-nexus/architecture</loc>
@@ -289,8 +309,24 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/projects/flash-share/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/flash-share/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/flash-share/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/flash-share/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/projects/flash-tunnel-docs/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/flash-tunnel-docs/architecture</loc>
@@ -298,11 +334,11 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/flash-tunnel-docs/faq</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/flash-tunnel-docs/getting-started</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/flash-tunnel/</loc>
@@ -401,8 +437,24 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/projects/hobo/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/hobo/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/hobo/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/hobo/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/projects/initx/</loc>
-    <lastmod>2026-11-17T04:10:06.369Z</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/initx/architecture</loc>
@@ -425,8 +477,12 @@
     <lastmod>2026-11-17T04:10:06.374Z</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/projects/initx/plugins</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/projects/initx/reference</loc>
-    <lastmod>2026-11-17T04:10:06.383Z</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/initx/troubleshooting</loc>
@@ -450,7 +506,7 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/mail-peon/</loc>
-    <lastmod>2026-11-17T04:10:06.444Z</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/mail-peon/architecture</loc>
@@ -462,7 +518,7 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/mail-peon/getting-started</loc>
-    <lastmod>2026-11-17T04:10:06.437Z</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/mail-peon/privacy</loc>
@@ -593,6 +649,38 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/projects/peon-burrow/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/peon-burrow/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/peon-burrow/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/peon-burrow/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/peon-hall/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/peon-hall/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/peon-hall/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/peon-hall/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
@@ -623,6 +711,22 @@
   <url>
     <loc>https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/getting-started</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/pmpx/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/pmpx/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/pmpx/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/pmpx/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/qmd-server/</loc>
@@ -705,20 +809,36 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/projects/synra-core/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/synra-core/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/synra-core/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/projects/synra-core/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/projects/synra/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/synra/architecture</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/synra/faq</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/synra/getting-started</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/projects/triggerix/</loc>
@@ -802,19 +922,23 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/</loc>
-    <lastmod>2026-12-25T15:45:49.834Z</lastmod>
+    <lastmod>2026-12-25T16:24:14.794Z</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/about</loc>
-    <lastmod>2026-11-17T04:34:35.242Z</lastmod>
+    <lastmod>2026-12-25T16:24:14.795Z</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/guide/geo</loc>
     <lastmod>2026-12-25T15:45:03.144Z</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/zh/guide/topics</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/zh/projects/</loc>
-    <lastmod>2026-12-25T15:45:50.863Z</lastmod>
+    <lastmod>2026-12-25T16:24:15.461Z</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/bigseek-js/</loc>
@@ -850,19 +974,19 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/bilibili-toy-starter/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/bilibili-toy-starter/architecture</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/bilibili-toy-starter/faq</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/bilibili-toy-starter/getting-started</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/bilibili-toy/</loc>
@@ -878,7 +1002,7 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/bilibili-toy/getting-started</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/btools-vitesse/</loc>
@@ -959,6 +1083,22 @@
   <url>
     <loc>https://projects.imba97.dev/zh/projects/charbi-font/getting-started</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/ci-kit/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/ci-kit/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/ci-kit/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/ci-kit/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/crate-plugin-kit/</loc>
@@ -1074,7 +1214,7 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/flash-nexus/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/flash-nexus/architecture</loc>
@@ -1089,8 +1229,24 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/zh/projects/flash-share/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/flash-share/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/flash-share/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/flash-share/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/zh/projects/flash-tunnel-docs/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/flash-tunnel-docs/architecture</loc>
@@ -1098,11 +1254,11 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/flash-tunnel-docs/faq</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/flash-tunnel-docs/getting-started</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/flash-tunnel/</loc>
@@ -1201,8 +1357,24 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/zh/projects/hobo/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/hobo/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/hobo/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/hobo/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/zh/projects/initx/</loc>
-    <lastmod>2026-11-17T04:10:07.754Z</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/initx/architecture</loc>
@@ -1225,8 +1397,12 @@
     <lastmod>2026-11-17T04:10:07.763Z</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/zh/projects/initx/plugins</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/zh/projects/initx/reference</loc>
-    <lastmod>2026-11-17T04:10:07.770Z</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/initx/troubleshooting</loc>
@@ -1250,7 +1426,7 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/mail-peon/</loc>
-    <lastmod>2026-11-17T04:10:07.844Z</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/mail-peon/architecture</loc>
@@ -1262,7 +1438,7 @@
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/mail-peon/getting-started</loc>
-    <lastmod>2026-11-17T04:10:07.837Z</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/mail-peon/privacy</loc>
@@ -1393,6 +1569,38 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/zh/projects/peon-burrow/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/peon-burrow/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/peon-burrow/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/peon-burrow/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/peon-hall/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/peon-hall/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/peon-hall/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/peon-hall/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
@@ -1423,6 +1631,22 @@
   <url>
     <loc>https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/getting-started</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/pmpx/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/pmpx/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/pmpx/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/pmpx/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/qmd-server/</loc>
@@ -1505,20 +1729,36 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://projects.imba97.dev/zh/projects/synra-core/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/synra-core/architecture</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/synra-core/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://projects.imba97.dev/zh/projects/synra-core/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://projects.imba97.dev/zh/projects/synra/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/synra/architecture</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/synra/faq</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/synra/getting-started</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://projects.imba97.dev/zh/projects/triggerix/</loc>

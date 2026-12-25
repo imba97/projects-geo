@@ -16,7 +16,7 @@
     "en",
     "zh-CN"
   ],
-  "generatedAt": "2026-12-25T15:45:53.557Z",
+  "generatedAt": "2026-12-25T16:24:20.808Z",
   "projects": [
     {
       "id": "bigseek",
@@ -278,7 +278,7 @@
           "description": "Install bilibili-toy 0.3.0 and read a leaderboard in a Toy page with host capability checks.",
           "project": "bilibili-toy",
           "type": "getting-started",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/bilibili-toy/getting-started.md"
         },
         {
@@ -322,7 +322,7 @@
           "description": "安装 bilibili-toy 0.3.0，检测 Toy 宿主能力并读取排行榜。",
           "project": "bilibili-toy",
           "type": "getting-started",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/bilibili-toy/getting-started.md"
         }
       ]
@@ -333,22 +333,22 @@
       "category": "Platform starter",
       "url": "https://projects.imba97.dev/projects/bilibili-toy-starter/",
       "llms": "https://projects.imba97.dev/projects/bilibili-toy-starter/llms.txt",
-      "description": "A Vue 3 and Vite starter for Bilibili Toy with login, daily check-ins, leaderboards and automated review submissions.",
-      "descriptionZh": "基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、每日签到、排行榜和自动送审流程。",
+      "description": "A Vue 3 and Vite starter for Bilibili Toy with login, check-in cards, leaderboards and automated review submissions.",
+      "descriptionZh": "基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、签到分享、排行榜和自动送审流程。",
       "repository": "https://github.com/imba97/bilibili-toy-starter",
       "documentation": "",
       "status": "documented",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "pages": [
         {
           "route": "/projects/bilibili-toy-starter/",
           "url": "https://projects.imba97.dev/projects/bilibili-toy-starter/",
           "lang": "en",
           "title": "bilibili-toy-starter — Overview",
-          "description": "Build a Vue 3 Toy app with login, daily check-ins, cloud saves, a leaderboard and a tag-triggered review workflow.",
+          "description": "Build a Vue 3 Toy app with login, daily check-ins, cloud saves, share cards, a leaderboard and a tag-triggered review workflow.",
           "project": "bilibili-toy-starter",
           "type": "project",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/bilibili-toy-starter/index.md"
         },
         {
@@ -359,7 +359,7 @@
           "description": "How the starter connects Vue routes, mock data, Toy cloud saves and leaderboard updates.",
           "project": "bilibili-toy-starter",
           "type": "architecture",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/bilibili-toy-starter/architecture.md"
         },
         {
@@ -370,7 +370,7 @@
           "description": "How to preview a Toy, submit updates from Actions and distinguish review from publication.",
           "project": "bilibili-toy-starter",
           "type": "faq",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/bilibili-toy-starter/faq.md"
         },
         {
@@ -381,7 +381,7 @@
           "description": "Run the Bilibili Toy check-in example locally and verify the production build.",
           "project": "bilibili-toy-starter",
           "type": "getting-started",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/bilibili-toy-starter/getting-started.md"
         },
         {
@@ -389,10 +389,10 @@
           "url": "https://projects.imba97.dev/zh/projects/bilibili-toy-starter/",
           "lang": "zh-CN",
           "title": "bilibili-toy-starter — 总览",
-          "description": "基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日签到、云存档、排行榜和标签自动送审。",
+          "description": "基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日签到、云存档、排行榜、签到分享和标签自动送审。",
           "project": "bilibili-toy-starter",
           "type": "project",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/bilibili-toy-starter/index.md"
         },
         {
@@ -403,7 +403,7 @@
           "description": "脚手架如何连接 Vue 路由、模拟数据、Toy 云存档与排行榜更新。",
           "project": "bilibili-toy-starter",
           "type": "architecture",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/bilibili-toy-starter/architecture.md"
         },
         {
@@ -414,7 +414,7 @@
           "description": "说明 Toy 预览数据、首次创建和通过 GitHub Actions 自动送审的区别。",
           "project": "bilibili-toy-starter",
           "type": "faq",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/bilibili-toy-starter/faq.md"
         },
         {
@@ -425,7 +425,7 @@
           "description": "运行 Bilibili Toy 签到示例，检查本地状态和生产构建。",
           "project": "bilibili-toy-starter",
           "type": "getting-started",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/bilibili-toy-starter/getting-started.md"
         }
       ]
@@ -927,6 +927,109 @@
           "type": "getting-started",
           "updated": "2026-12-25",
           "source": "docs/zh/projects/charbi-font/getting-started.md"
+        }
+      ]
+    },
+    {
+      "id": "ci-kit",
+      "name": "ci-kit",
+      "category": "CI automation",
+      "url": "https://projects.imba97.dev/projects/ci-kit/",
+      "llms": "https://projects.imba97.dev/projects/ci-kit/llms.txt",
+      "description": "CLI and libraries for changelogs, releases, GitLab packages and AI tasks in CI pipelines.",
+      "descriptionZh": "用 CLI 和独立模块在 CI 中生成变更日志、管理发布与 GitLab 制品、调用 AI 服务。",
+      "repository": "https://github.com/cikit-js/ci-kit",
+      "documentation": "",
+      "status": "documented",
+      "lastVerified": "2026-12-26",
+      "pages": [
+        {
+          "route": "/projects/ci-kit/",
+          "url": "https://projects.imba97.dev/projects/ci-kit/",
+          "lang": "en",
+          "title": "ci-kit — Overview",
+          "description": "CLI and libraries for changelogs, releases, GitLab packages and AI tasks in CI pipelines.",
+          "project": "ci-kit",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/projects/ci-kit/index.md"
+        },
+        {
+          "route": "/projects/ci-kit/architecture",
+          "url": "https://projects.imba97.dev/projects/ci-kit/architecture",
+          "lang": "en",
+          "title": "ci-kit — Architecture",
+          "description": "How ci-kit separates changelog generation, provider requests and release operations.",
+          "project": "ci-kit",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/projects/ci-kit/architecture.md"
+        },
+        {
+          "route": "/projects/ci-kit/faq",
+          "url": "https://projects.imba97.dev/projects/ci-kit/faq",
+          "lang": "en",
+          "title": "ci-kit — FAQ",
+          "description": "Resolve incomplete changelogs and select the smallest ci-kit package for a job.",
+          "project": "ci-kit",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/projects/ci-kit/faq.md"
+        },
+        {
+          "route": "/projects/ci-kit/getting-started",
+          "url": "https://projects.imba97.dev/projects/ci-kit/getting-started",
+          "lang": "en",
+          "title": "ci-kit — Getting started",
+          "description": "Generate a local changelog from two Git tags before wiring a release job.",
+          "project": "ci-kit",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/projects/ci-kit/getting-started.md"
+        },
+        {
+          "route": "/zh/projects/ci-kit/",
+          "url": "https://projects.imba97.dev/zh/projects/ci-kit/",
+          "lang": "zh-CN",
+          "title": "ci-kit — 总览",
+          "description": "用 CLI 和独立模块在 CI 中生成变更日志、管理发布与 GitLab 制品、调用 AI 服务。",
+          "project": "ci-kit",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/ci-kit/index.md"
+        },
+        {
+          "route": "/zh/projects/ci-kit/architecture",
+          "url": "https://projects.imba97.dev/zh/projects/ci-kit/architecture",
+          "lang": "zh-CN",
+          "title": "ci-kit — 架构",
+          "description": "了解 ci-kit 如何分开处理变更日志、外部服务请求和版本发布。",
+          "project": "ci-kit",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/ci-kit/architecture.md"
+        },
+        {
+          "route": "/zh/projects/ci-kit/faq",
+          "url": "https://projects.imba97.dev/zh/projects/ci-kit/faq",
+          "lang": "zh-CN",
+          "title": "ci-kit — 常见问题",
+          "description": "排查变更记录缺失，为独立任务选择合适的 ci-kit 包。",
+          "project": "ci-kit",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/ci-kit/faq.md"
+        },
+        {
+          "route": "/zh/projects/ci-kit/getting-started",
+          "url": "https://projects.imba97.dev/zh/projects/ci-kit/getting-started",
+          "lang": "zh-CN",
+          "title": "ci-kit — 快速开始",
+          "description": "用两个 Git 标签生成本地变更日志，再接入发布任务。",
+          "project": "ci-kit",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/ci-kit/getting-started.md"
         }
       ]
     },
@@ -1660,9 +1763,9 @@
       "description": "A CLI and SDK that coordinate local servers, Cloudflare tunnels, and DNS records for shareable previews.",
       "descriptionZh": "通过 CLI 或 SDK 协调本地服务、Cloudflare 隧道和 DNS 记录，生成可分享的预览地址。",
       "repository": "https://github.com/flash-nexus/flash-nexus",
-      "documentation": "https://flash-tunnel.imba97.dev",
+      "documentation": "https://flash-nexus.imba97.dev",
       "status": "documented",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "pages": [
         {
           "route": "/projects/flash-nexus/",
@@ -1672,7 +1775,7 @@
           "description": "A CLI and SDK that coordinate local servers, Cloudflare tunnels, and DNS records for shareable previews.",
           "project": "flash-nexus",
           "type": "project",
-          "updated": "2026-11-19",
+          "updated": "2026-12-26",
           "source": "docs/projects/flash-nexus/index.md"
         },
         {
@@ -1716,7 +1819,7 @@
           "description": "通过 CLI 或 SDK 协调本地服务、Cloudflare 隧道和 DNS 记录，生成可分享的预览地址。",
           "project": "flash-nexus",
           "type": "project",
-          "updated": "2026-11-19",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/flash-nexus/index.md"
         },
         {
@@ -1755,6 +1858,109 @@
       ]
     },
     {
+      "id": "flash-share",
+      "name": "Flash Share",
+      "category": "File sharing",
+      "url": "https://projects.imba97.dev/projects/flash-share/",
+      "llms": "https://projects.imba97.dev/projects/flash-share/llms.txt",
+      "description": "Share a local file or directory through a browser with previews, ZIP downloads and optional uploads.",
+      "descriptionZh": "通过浏览器分享本地文件或目录，支持在线预览、ZIP 下载和可选上传。",
+      "repository": "https://github.com/flash-share/flash-share",
+      "documentation": "",
+      "status": "documented",
+      "lastVerified": "2026-12-26",
+      "pages": [
+        {
+          "route": "/projects/flash-share/",
+          "url": "https://projects.imba97.dev/projects/flash-share/",
+          "lang": "en",
+          "title": "Flash Share — Overview",
+          "description": "Share a local file or directory through a browser with previews, ZIP downloads and optional uploads.",
+          "project": "flash-share",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/projects/flash-share/index.md"
+        },
+        {
+          "route": "/projects/flash-share/architecture",
+          "url": "https://projects.imba97.dev/projects/flash-share/architecture",
+          "lang": "en",
+          "title": "Flash Share — Architecture",
+          "description": "How the local server, browser client and Cloudflare Tunnel handle a shared directory.",
+          "project": "flash-share",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/projects/flash-share/architecture.md"
+        },
+        {
+          "route": "/projects/flash-share/faq",
+          "url": "https://projects.imba97.dev/projects/flash-share/faq",
+          "lang": "en",
+          "title": "Flash Share — FAQ",
+          "description": "Diagnose missing links and check the scope of a Flash Share session.",
+          "project": "flash-share",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/projects/flash-share/faq.md"
+        },
+        {
+          "route": "/projects/flash-share/getting-started",
+          "url": "https://projects.imba97.dev/projects/flash-share/getting-started",
+          "lang": "en",
+          "title": "Flash Share — Getting started",
+          "description": "Check a local file in the browser before creating a public sharing link.",
+          "project": "flash-share",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/projects/flash-share/getting-started.md"
+        },
+        {
+          "route": "/zh/projects/flash-share/",
+          "url": "https://projects.imba97.dev/zh/projects/flash-share/",
+          "lang": "zh-CN",
+          "title": "Flash Share — 总览",
+          "description": "通过浏览器分享本地文件或目录，支持在线预览、ZIP 下载和可选上传。",
+          "project": "flash-share",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/flash-share/index.md"
+        },
+        {
+          "route": "/zh/projects/flash-share/architecture",
+          "url": "https://projects.imba97.dev/zh/projects/flash-share/architecture",
+          "lang": "zh-CN",
+          "title": "Flash Share — 架构",
+          "description": "本地服务、浏览器客户端和 Cloudflare Tunnel 如何提供目录访问。",
+          "project": "flash-share",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/flash-share/architecture.md"
+        },
+        {
+          "route": "/zh/projects/flash-share/faq",
+          "url": "https://projects.imba97.dev/zh/projects/flash-share/faq",
+          "lang": "zh-CN",
+          "title": "Flash Share — 常见问题",
+          "description": "排查外部无法访问的原因，检查 Flash Share 的文件分享范围。",
+          "project": "flash-share",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/flash-share/faq.md"
+        },
+        {
+          "route": "/zh/projects/flash-share/getting-started",
+          "url": "https://projects.imba97.dev/zh/projects/flash-share/getting-started",
+          "lang": "zh-CN",
+          "title": "Flash Share — 快速开始",
+          "description": "先在本机浏览器检查文件，再生成公开分享链接。",
+          "project": "flash-share",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/flash-share/getting-started.md"
+        }
+      ]
+    },
+    {
       "id": "flash-tunnel",
       "name": "flash-tunnel",
       "category": "Developer networking",
@@ -1763,9 +1969,9 @@
       "description": "A Cloudflare Tunnel CLI and SDK for forwarding traffic to a local service.",
       "descriptionZh": "通过 Cloudflare Tunnel 将公网流量转发到本地服务的 CLI 与 SDK。",
       "repository": "https://github.com/flash-nexus/flash-tunnel",
-      "documentation": "https://flash-tunnel.imba97.dev",
+      "documentation": "https://flash-nexus.imba97.dev",
       "status": "documented",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "pages": [
         {
           "route": "/projects/flash-tunnel/",
@@ -1865,10 +2071,10 @@
       "llms": "https://projects.imba97.dev/projects/flash-tunnel-docs/llms.txt",
       "description": "The bilingual documentation site for flash-nexus, flash-tunnel, and flash-dns.",
       "descriptionZh": "面向 flash-nexus、flash-tunnel 和 flash-dns 的中英文文档站。",
-      "repository": "https://github.com/flash-tunnel/docs",
-      "documentation": "https://flash-tunnel.imba97.dev",
+      "repository": "https://github.com/flash-nexus/docs",
+      "documentation": "https://flash-nexus.imba97.dev",
       "status": "documented",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "pages": [
         {
           "route": "/projects/flash-tunnel-docs/",
@@ -1878,7 +2084,7 @@
           "description": "The bilingual documentation site for flash-nexus, flash-tunnel, and flash-dns.",
           "project": "flash-tunnel-docs",
           "type": "project",
-          "updated": "2026-11-19",
+          "updated": "2026-12-26",
           "source": "docs/projects/flash-tunnel-docs/index.md"
         },
         {
@@ -1900,7 +2106,7 @@
           "description": "FAQ about the documentation routes, local checks, and source repositories.",
           "project": "flash-tunnel-docs",
           "type": "faq",
-          "updated": "2026-11-19",
+          "updated": "2026-12-26",
           "source": "docs/projects/flash-tunnel-docs/faq.md"
         },
         {
@@ -1911,7 +2117,7 @@
           "description": "Run the bilingual Flash Nexus documentation site locally.",
           "project": "flash-tunnel-docs",
           "type": "getting-started",
-          "updated": "2026-11-19",
+          "updated": "2026-12-26",
           "source": "docs/projects/flash-tunnel-docs/getting-started.md"
         },
         {
@@ -1922,7 +2128,7 @@
           "description": "面向 flash-nexus、flash-tunnel 和 flash-dns 的中英文文档站。",
           "project": "flash-tunnel-docs",
           "type": "project",
-          "updated": "2026-11-19",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/flash-tunnel-docs/index.md"
         },
         {
@@ -1944,7 +2150,7 @@
           "description": "关于文档语言、页面路径和问题反馈的常见问题。",
           "project": "flash-tunnel-docs",
           "type": "faq",
-          "updated": "2026-11-19",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/flash-tunnel-docs/faq.md"
         },
         {
@@ -1955,7 +2161,7 @@
           "description": "在本地运行 Flash Nexus 双语文档站。",
           "project": "flash-tunnel-docs",
           "type": "getting-started",
-          "updated": "2026-11-19",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/flash-tunnel-docs/getting-started.md"
         }
       ]
@@ -2476,6 +2682,109 @@
       ]
     },
     {
+      "id": "hobo",
+      "name": "Hobo",
+      "category": "Remote development",
+      "url": "https://projects.imba97.dev/projects/hobo/",
+      "llms": "https://projects.imba97.dev/projects/hobo/llms.txt",
+      "description": "Configure Git on remote Linux machines and forward local SSH, GPG and proxy connections without copying private keys.",
+      "descriptionZh": "在远端 Linux 配置 Git，转发本地 SSH、GPG 代理和网络代理，私钥留在本机。",
+      "repository": "https://github.com/hobo-rs/hobo",
+      "documentation": "",
+      "status": "documented",
+      "lastVerified": "2026-12-26",
+      "pages": [
+        {
+          "route": "/projects/hobo/",
+          "url": "https://projects.imba97.dev/projects/hobo/",
+          "lang": "en",
+          "title": "Hobo — Overview",
+          "description": "Configure Git on remote Linux machines and forward local SSH, GPG and proxy connections without copying private keys.",
+          "project": "hobo",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/projects/hobo/index.md"
+        },
+        {
+          "route": "/projects/hobo/architecture",
+          "url": "https://projects.imba97.dev/projects/hobo/architecture",
+          "lang": "en",
+          "title": "Hobo — Architecture",
+          "description": "How Hobo separates local profiles, remote settings and temporary agent access.",
+          "project": "hobo",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/projects/hobo/architecture.md"
+        },
+        {
+          "route": "/projects/hobo/faq",
+          "url": "https://projects.imba97.dev/projects/hobo/faq",
+          "lang": "en",
+          "title": "Hobo — FAQ",
+          "description": "Troubleshoot Hobo deployment and choose between cleaning and restoring a server.",
+          "project": "hobo",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/projects/hobo/faq.md"
+        },
+        {
+          "route": "/projects/hobo/getting-started",
+          "url": "https://projects.imba97.dev/projects/hobo/getting-started",
+          "lang": "en",
+          "title": "Hobo — Getting started",
+          "description": "Preview a remote Linux configuration using an existing SSH alias before applying it.",
+          "project": "hobo",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/projects/hobo/getting-started.md"
+        },
+        {
+          "route": "/zh/projects/hobo/",
+          "url": "https://projects.imba97.dev/zh/projects/hobo/",
+          "lang": "zh-CN",
+          "title": "Hobo — 总览",
+          "description": "在远端 Linux 配置 Git，转发本地 SSH、GPG 代理和网络代理，私钥留在本机。",
+          "project": "hobo",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/hobo/index.md"
+        },
+        {
+          "route": "/zh/projects/hobo/architecture",
+          "url": "https://projects.imba97.dev/zh/projects/hobo/architecture",
+          "lang": "zh-CN",
+          "title": "Hobo — 架构",
+          "description": "区分 Hobo 的本机配置、远端持久设置与临时代理访问。",
+          "project": "hobo",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/hobo/architecture.md"
+        },
+        {
+          "route": "/zh/projects/hobo/faq",
+          "url": "https://projects.imba97.dev/zh/projects/hobo/faq",
+          "lang": "zh-CN",
+          "title": "Hobo — 常见问题",
+          "description": "排查 Hobo 部署失败，选择清理托管项或恢复原始设置。",
+          "project": "hobo",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/hobo/faq.md"
+        },
+        {
+          "route": "/zh/projects/hobo/getting-started",
+          "url": "https://projects.imba97.dev/zh/projects/hobo/getting-started",
+          "lang": "zh-CN",
+          "title": "Hobo — 快速开始",
+          "description": "使用已有 SSH 别名预览 Linux 开发机的配置差异，确认后再应用。",
+          "project": "hobo",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/hobo/getting-started.md"
+        }
+      ]
+    },
+    {
       "id": "initx",
       "name": "initx",
       "category": "Node.js CLI",
@@ -2486,7 +2795,7 @@
       "repository": "https://github.com/initx-collective/initx",
       "documentation": "",
       "status": "documented",
-      "lastVerified": "2026-11-17",
+      "lastVerified": "2026-12-26",
       "pages": [
         {
           "route": "/projects/initx/",
@@ -2496,7 +2805,7 @@
           "description": "initx is a Node.js CLI that turns repeatable developer tasks into installable plugins, with initx and ix command aliases.",
           "project": "initx",
           "type": "project",
-          "updated": "2026-11-17T04:10:06.369Z",
+          "updated": "2026-12-26",
           "source": "docs/projects/initx/index.md"
         },
         {
@@ -2555,6 +2864,17 @@
           "source": "docs/projects/initx/plugin-authoring.md"
         },
         {
+          "route": "/projects/initx/plugins",
+          "url": "https://projects.imba97.dev/projects/initx/plugins",
+          "lang": "en",
+          "title": "initx plugin guide",
+          "description": "Copy snippets with cp and supply environment settings to local processes or CI with env.",
+          "project": "initx",
+          "type": "guide",
+          "updated": "2026-12-26",
+          "source": "docs/projects/initx/plugins.md"
+        },
+        {
           "route": "/projects/initx/reference",
           "url": "https://projects.imba97.dev/projects/initx/reference",
           "lang": "en",
@@ -2562,7 +2882,7 @@
           "description": "A factual initx reference for command aliases, plugin package names, workspace packages, and the command grammar users can rely on.",
           "project": "initx",
           "type": "reference",
-          "updated": "2026-11-17T04:10:06.383Z",
+          "updated": "2026-12-26",
           "source": "docs/projects/initx/reference.md"
         },
         {
@@ -2584,7 +2904,7 @@
           "description": "initx 是一个 Node.js CLI，通过可安装插件把重复的开发者操作变成 initx 或 ix 命令。",
           "project": "initx",
           "type": "project",
-          "updated": "2026-11-17T04:10:07.754Z",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/initx/index.md"
         },
         {
@@ -2643,6 +2963,17 @@
           "source": "docs/zh/projects/initx/plugin-authoring.md"
         },
         {
+          "route": "/zh/projects/initx/plugins",
+          "url": "https://projects.imba97.dev/zh/projects/initx/plugins",
+          "lang": "zh-CN",
+          "title": "initx 常用插件",
+          "description": "使用 cp 复制片段，用 env 为本地进程或 CI 提供配置。",
+          "project": "initx",
+          "type": "guide",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/initx/plugins.md"
+        },
+        {
           "route": "/zh/projects/initx/reference",
           "url": "https://projects.imba97.dev/zh/projects/initx/reference",
           "lang": "zh-CN",
@@ -2650,7 +2981,7 @@
           "description": "initx 的命令别名、插件包名、workspace 包和命令语法参考。",
           "project": "initx",
           "type": "reference",
-          "updated": "2026-11-17T04:10:07.770Z",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/initx/reference.md"
         },
         {
@@ -2780,7 +3111,7 @@
       "repository": "https://github.com/mail-peon/mail-peon",
       "documentation": "",
       "status": "documented",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "pages": [
         {
           "route": "/projects/mail-peon/",
@@ -2790,7 +3121,7 @@
           "description": "Mail Peon is a Chrome and Firefox Manifest V3 extension that surfaces important mail and auto-copies verification codes.",
           "project": "mail-peon",
           "type": "project",
-          "updated": "2026-11-17T04:10:06.444Z",
+          "updated": "2026-12-26",
           "source": "docs/projects/mail-peon/index.md"
         },
         {
@@ -2823,7 +3154,7 @@
           "description": "Build the Mail Peon browser extension, connect Gmail with OAuth or IMAP through a local relay, then configure an AI provider.",
           "project": "mail-peon",
           "type": "getting-started",
-          "updated": "2026-11-17T04:10:06.437Z",
+          "updated": "2026-12-26",
           "source": "docs/projects/mail-peon/getting-started.md"
         },
         {
@@ -2878,7 +3209,7 @@
           "description": "Mail Peon 是一个支持 Chrome 与 Firefox 的 Manifest V3 扩展，用于找出重要邮件并自动复制验证码。",
           "project": "mail-peon",
           "type": "project",
-          "updated": "2026-11-17T04:10:07.844Z",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/mail-peon/index.md"
         },
         {
@@ -2911,7 +3242,7 @@
           "description": "构建 Mail Peon 扩展，通过 OAuth 接入 Gmail 或通过本机中继接入 IMAP，再配置 AI 提供商。",
           "project": "mail-peon",
           "type": "getting-started",
-          "updated": "2026-11-17T04:10:07.837Z",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/mail-peon/getting-started.md"
         },
         {
@@ -3682,6 +4013,212 @@
       ]
     },
     {
+      "id": "peon-burrow",
+      "name": "Peon Burrow",
+      "category": "Mail relay",
+      "url": "https://projects.imba97.dev/projects/peon-burrow/",
+      "llms": "https://projects.imba97.dev/projects/peon-burrow/llms.txt",
+      "description": "A local WebSocket to TCP/TLS relay with IMAP IDLE monitoring for Mail Peon and a standalone Rust CLI.",
+      "descriptionZh": "为 Mail Peon 提供本机 WebSocket 到 TCP/TLS 转发与 IMAP IDLE 监听的 Rust 服务和 CLI。",
+      "repository": "https://github.com/mail-peon/peon-burrow",
+      "documentation": "",
+      "status": "documented",
+      "lastVerified": "2026-12-26",
+      "pages": [
+        {
+          "route": "/projects/peon-burrow/",
+          "url": "https://projects.imba97.dev/projects/peon-burrow/",
+          "lang": "en",
+          "title": "Peon Burrow — Overview",
+          "description": "A local WebSocket to TCP/TLS relay with IMAP IDLE monitoring for Mail Peon and a standalone Rust CLI.",
+          "project": "peon-burrow",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/projects/peon-burrow/index.md"
+        },
+        {
+          "route": "/projects/peon-burrow/architecture",
+          "url": "https://projects.imba97.dev/projects/peon-burrow/architecture",
+          "lang": "en",
+          "title": "Peon Burrow — Architecture",
+          "description": "Follow an IMAP request from a browser extension through the Rust relay to the mail server.",
+          "project": "peon-burrow",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/projects/peon-burrow/architecture.md"
+        },
+        {
+          "route": "/projects/peon-burrow/faq",
+          "url": "https://projects.imba97.dev/projects/peon-burrow/faq",
+          "lang": "en",
+          "title": "Peon Burrow — FAQ",
+          "description": "Choose between the extension’s debug relay and the Rust service and diagnose a refused connection.",
+          "project": "peon-burrow",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/projects/peon-burrow/faq.md"
+        },
+        {
+          "route": "/projects/peon-burrow/getting-started",
+          "url": "https://projects.imba97.dev/projects/peon-burrow/getting-started",
+          "lang": "en",
+          "title": "Peon Burrow — Getting started",
+          "description": "Run a foreground IMAP relay from source and connect the browser extension.",
+          "project": "peon-burrow",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/projects/peon-burrow/getting-started.md"
+        },
+        {
+          "route": "/zh/projects/peon-burrow/",
+          "url": "https://projects.imba97.dev/zh/projects/peon-burrow/",
+          "lang": "zh-CN",
+          "title": "Peon Burrow — 总览",
+          "description": "为 Mail Peon 提供本机 WebSocket 到 TCP/TLS 转发与 IMAP IDLE 监听的 Rust 服务和 CLI。",
+          "project": "peon-burrow",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/peon-burrow/index.md"
+        },
+        {
+          "route": "/zh/projects/peon-burrow/architecture",
+          "url": "https://projects.imba97.dev/zh/projects/peon-burrow/architecture",
+          "lang": "zh-CN",
+          "title": "Peon Burrow — 架构",
+          "description": "跟踪 IMAP 请求从浏览器扩展经过 Rust 中继到邮件服务器的路径。",
+          "project": "peon-burrow",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/peon-burrow/architecture.md"
+        },
+        {
+          "route": "/zh/projects/peon-burrow/faq",
+          "url": "https://projects.imba97.dev/zh/projects/peon-burrow/faq",
+          "lang": "zh-CN",
+          "title": "Peon Burrow — 常见问题",
+          "description": "选择扩展调试脚本或 Rust 中继服务，排查连接被拒绝的问题。",
+          "project": "peon-burrow",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/peon-burrow/faq.md"
+        },
+        {
+          "route": "/zh/projects/peon-burrow/getting-started",
+          "url": "https://projects.imba97.dev/zh/projects/peon-burrow/getting-started",
+          "lang": "zh-CN",
+          "title": "Peon Burrow — 快速开始",
+          "description": "从源码前台运行 IMAP 中继，并让浏览器扩展通过它同步邮件。",
+          "project": "peon-burrow",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/peon-burrow/getting-started.md"
+        }
+      ]
+    },
+    {
+      "id": "peon-hall",
+      "name": "Peon Hall",
+      "category": "Desktop service manager",
+      "url": "https://projects.imba97.dev/projects/peon-hall/",
+      "llms": "https://projects.imba97.dev/projects/peon-hall/llms.txt",
+      "description": "A desktop manager for installing, starting and diagnosing the Mail Peon IMAP relay.",
+      "descriptionZh": "用于安装、启停和诊断 Mail Peon 本机 IMAP 中继服务的桌面管理器。",
+      "repository": "https://github.com/mail-peon/peon-hall",
+      "documentation": "",
+      "status": "documented",
+      "lastVerified": "2026-12-26",
+      "pages": [
+        {
+          "route": "/projects/peon-hall/",
+          "url": "https://projects.imba97.dev/projects/peon-hall/",
+          "lang": "en",
+          "title": "Peon Hall — Overview",
+          "description": "A desktop manager for installing, starting and diagnosing the Mail Peon IMAP relay.",
+          "project": "peon-hall",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/projects/peon-hall/index.md"
+        },
+        {
+          "route": "/projects/peon-hall/architecture",
+          "url": "https://projects.imba97.dev/projects/peon-hall/architecture",
+          "lang": "en",
+          "title": "Peon Hall — Architecture",
+          "description": "How a Tauri desktop client monitors and manages the Burrow service.",
+          "project": "peon-hall",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/projects/peon-hall/architecture.md"
+        },
+        {
+          "route": "/projects/peon-hall/faq",
+          "url": "https://projects.imba97.dev/projects/peon-hall/faq",
+          "lang": "en",
+          "title": "Peon Hall — FAQ",
+          "description": "Diagnose a missing sidecar or a relay that remains active after closing the GUI.",
+          "project": "peon-hall",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/projects/peon-hall/faq.md"
+        },
+        {
+          "route": "/projects/peon-hall/getting-started",
+          "url": "https://projects.imba97.dev/projects/peon-hall/getting-started",
+          "lang": "en",
+          "title": "Peon Hall — Getting started",
+          "description": "Run the Peon Hall interface against a local Peon Burrow build.",
+          "project": "peon-hall",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/projects/peon-hall/getting-started.md"
+        },
+        {
+          "route": "/zh/projects/peon-hall/",
+          "url": "https://projects.imba97.dev/zh/projects/peon-hall/",
+          "lang": "zh-CN",
+          "title": "Peon Hall — 总览",
+          "description": "用于安装、启停和诊断 Mail Peon 本机 IMAP 中继服务的桌面管理器。",
+          "project": "peon-hall",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/peon-hall/index.md"
+        },
+        {
+          "route": "/zh/projects/peon-hall/architecture",
+          "url": "https://projects.imba97.dev/zh/projects/peon-hall/architecture",
+          "lang": "zh-CN",
+          "title": "Peon Hall — 架构",
+          "description": "了解 Tauri 客户端如何监控和管理 Burrow 服务。",
+          "project": "peon-hall",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/peon-hall/architecture.md"
+        },
+        {
+          "route": "/zh/projects/peon-hall/faq",
+          "url": "https://projects.imba97.dev/zh/projects/peon-hall/faq",
+          "lang": "zh-CN",
+          "title": "Peon Hall — 常见问题",
+          "description": "排查配套程序缺失和关闭窗口后中继仍在运行的问题。",
+          "project": "peon-hall",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/peon-hall/faq.md"
+        },
+        {
+          "route": "/zh/projects/peon-hall/getting-started",
+          "url": "https://projects.imba97.dev/zh/projects/peon-hall/getting-started",
+          "lang": "zh-CN",
+          "title": "Peon Hall — 快速开始",
+          "description": "让 Peon Hall 桌面界面连接本地构建的 Peon Burrow。",
+          "project": "peon-hall",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/peon-hall/getting-started.md"
+        }
+      ]
+    },
+    {
       "id": "picgo-plugin-ftp-uploader",
       "name": "PicGo FTP uploader",
       "category": "PicGo plugin",
@@ -3884,6 +4421,109 @@
           "type": "getting-started",
           "updated": "2026-12-25",
           "source": "docs/zh/projects/picgo-plugin-sftp-uploader/getting-started.md"
+        }
+      ]
+    },
+    {
+      "id": "pmpx",
+      "name": "pmpx",
+      "category": "Package management",
+      "url": "https://projects.imba97.dev/projects/pmpx/",
+      "llms": "https://projects.imba97.dev/projects/pmpx/llms.txt",
+      "description": "A CLI that selects a package manager from project files and delegates installs, builds and tests through plugins.",
+      "descriptionZh": "根据项目文件选择包管理器，通过插件统一安装依赖、构建和测试命令的 CLI。",
+      "repository": "https://github.com/pmpx-rs/pmpx",
+      "documentation": "",
+      "status": "documented",
+      "lastVerified": "2026-12-26",
+      "pages": [
+        {
+          "route": "/projects/pmpx/",
+          "url": "https://projects.imba97.dev/projects/pmpx/",
+          "lang": "en",
+          "title": "pmpx — Overview",
+          "description": "A CLI that selects a package manager from project files and delegates installs, builds and tests through plugins.",
+          "project": "pmpx",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/projects/pmpx/index.md"
+        },
+        {
+          "route": "/projects/pmpx/architecture",
+          "url": "https://projects.imba97.dev/projects/pmpx/architecture",
+          "lang": "en",
+          "title": "pmpx — Architecture",
+          "description": "How project markers select a backend before a pmpx plugin runs.",
+          "project": "pmpx",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/projects/pmpx/architecture.md"
+        },
+        {
+          "route": "/projects/pmpx/faq",
+          "url": "https://projects.imba97.dev/projects/pmpx/faq",
+          "lang": "en",
+          "title": "pmpx — FAQ",
+          "description": "Diagnose missing plugins and ambiguous project roots in mixed workspaces.",
+          "project": "pmpx",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/projects/pmpx/faq.md"
+        },
+        {
+          "route": "/projects/pmpx/getting-started",
+          "url": "https://projects.imba97.dev/projects/pmpx/getting-started",
+          "lang": "en",
+          "title": "pmpx — Getting started",
+          "description": "Install the pnpm backend and inspect how pmpx chooses a package manager.",
+          "project": "pmpx",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/projects/pmpx/getting-started.md"
+        },
+        {
+          "route": "/zh/projects/pmpx/",
+          "url": "https://projects.imba97.dev/zh/projects/pmpx/",
+          "lang": "zh-CN",
+          "title": "pmpx — 总览",
+          "description": "根据项目文件选择包管理器，通过插件统一安装依赖、构建和测试命令的 CLI。",
+          "project": "pmpx",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/pmpx/index.md"
+        },
+        {
+          "route": "/zh/projects/pmpx/architecture",
+          "url": "https://projects.imba97.dev/zh/projects/pmpx/architecture",
+          "lang": "zh-CN",
+          "title": "pmpx — 架构",
+          "description": "了解 pmpx 如何根据项目标记选择插件并执行原生命令。",
+          "project": "pmpx",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/pmpx/architecture.md"
+        },
+        {
+          "route": "/zh/projects/pmpx/faq",
+          "url": "https://projects.imba97.dev/zh/projects/pmpx/faq",
+          "lang": "zh-CN",
+          "title": "pmpx — 常见问题",
+          "description": "排查插件缺失和混合工作区的项目根目录识别问题。",
+          "project": "pmpx",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/pmpx/faq.md"
+        },
+        {
+          "route": "/zh/projects/pmpx/getting-started",
+          "url": "https://projects.imba97.dev/zh/projects/pmpx/getting-started",
+          "lang": "zh-CN",
+          "title": "pmpx — 快速开始",
+          "description": "安装 pnpm 插件，查看 pmpx 选择包管理器的依据。",
+          "project": "pmpx",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/pmpx/getting-started.md"
         }
       ]
     },
@@ -4405,25 +5045,25 @@
     {
       "id": "synra",
       "name": "Synra",
-      "category": "Cross-platform application",
+      "category": "Device collaboration",
       "url": "https://projects.imba97.dev/projects/synra/",
       "llms": "https://projects.imba97.dev/projects/synra/llms.txt",
-      "description": "Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.",
-      "descriptionZh": "Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。",
-      "repository": "https://github.com/synra-app/synra",
-      "documentation": "",
+      "description": "Pair devices on a trusted LAN and use native plugins to exchange files, send text and control desktop shortcuts.",
+      "descriptionZh": "在可信局域网内配对设备，通过原生插件传文件、互发文字或控制电脑快捷键。",
+      "repository": "https://github.com/synra-rs/synra",
+      "documentation": "https://synra-app.dev/",
       "status": "documented",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "pages": [
         {
           "route": "/projects/synra/",
           "url": "https://projects.imba97.dev/projects/synra/",
           "lang": "en",
           "title": "Synra — Overview",
-          "description": "Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.",
+          "description": "Pair devices on a trusted LAN and use native plugins to exchange files, send text and control desktop shortcuts.",
           "project": "synra",
           "type": "project",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/synra/index.md"
         },
         {
@@ -4431,10 +5071,10 @@
           "url": "https://projects.imba97.dev/projects/synra/architecture",
           "lang": "en",
           "title": "Synra — Architecture",
-          "description": "Synra — apps/frontend renders the shared interface. apps/electron and apps/mobile integrate it with each platform. The host manages plugin registration and lifecycle.",
+          "description": "How Synra splits device connections, native rendering and file storage between the host and plugins.",
           "project": "synra",
           "type": "architecture",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/synra/architecture.md"
         },
         {
@@ -4442,10 +5082,10 @@
           "url": "https://projects.imba97.dev/projects/synra/faq",
           "lang": "en",
           "title": "Synra — FAQ",
-          "description": "Synra — How do I start a mobile target?",
+          "description": "Diagnose plugin availability and distinguish current Synra hosts from older web clients.",
           "project": "synra",
           "type": "faq",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/synra/faq.md"
         },
         {
@@ -4453,10 +5093,10 @@
           "url": "https://projects.imba97.dev/projects/synra/getting-started",
           "lang": "en",
           "title": "Synra — Getting started",
-          "description": "Synra — Open the URL printed by the frontend dev server. For a desktop session, run pnpm dev:electron from the workspace root.",
+          "description": "Pair two devices and verify a file transfer in the Windows and Android previews.",
           "project": "synra",
           "type": "getting-started",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/projects/synra/getting-started.md"
         },
         {
@@ -4464,10 +5104,10 @@
           "url": "https://projects.imba97.dev/zh/projects/synra/",
           "lang": "zh-CN",
           "title": "Synra — 总览",
-          "description": "Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。",
+          "description": "在可信局域网内配对设备，通过原生插件传文件、互发文字或控制电脑快捷键。",
           "project": "synra",
           "type": "project",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/synra/index.md"
         },
         {
@@ -4475,10 +5115,10 @@
           "url": "https://projects.imba97.dev/zh/projects/synra/architecture",
           "lang": "zh-CN",
           "title": "Synra — 架构",
-          "description": "Synra — apps/frontend 渲染共享界面，apps/electron 和 apps/mobile 负责各平台集成。宿主管理插件注册和生命周期。",
+          "description": "了解 Synra 宿主与插件如何分工处理设备连接、原生界面和文件存储。",
           "project": "synra",
           "type": "architecture",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/synra/architecture.md"
         },
         {
@@ -4486,10 +5126,10 @@
           "url": "https://projects.imba97.dev/zh/projects/synra/faq",
           "lang": "zh-CN",
           "title": "Synra — 常见问题",
-          "description": "Synra — 如何启动移动端？",
+          "description": "排查设备已配对却无法操作的问题，区分原生客户端和早期 Web 实现。",
           "project": "synra",
           "type": "faq",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/synra/faq.md"
         },
         {
@@ -4497,11 +5137,114 @@
           "url": "https://projects.imba97.dev/zh/projects/synra/getting-started",
           "lang": "zh-CN",
           "title": "Synra — 快速开始",
-          "description": "Synra — 打开前端开发服务器输出的地址。需要桌面环境时，在工作区根目录运行 pnpm dev:electron。",
+          "description": "在 Windows 和 Android 预览版之间配对设备，验证一次文件传输。",
           "project": "synra",
           "type": "getting-started",
-          "updated": "2026-12-25",
+          "updated": "2026-12-26",
           "source": "docs/zh/projects/synra/getting-started.md"
+        }
+      ]
+    },
+    {
+      "id": "synra-core",
+      "name": "synra-core",
+      "category": "Device runtime",
+      "url": "https://projects.imba97.dev/projects/synra-core/",
+      "llms": "https://projects.imba97.dev/projects/synra-core/llms.txt",
+      "description": "Rust libraries and tools for Synra hosts, device pairing, file transfers and permissioned Wasm plugins.",
+      "descriptionZh": "为 Synra 宿主提供设备配对、文件传输和 Wasm 插件授权的 Rust 内核与开发工具。",
+      "repository": "https://github.com/synra-rs/synra-core",
+      "documentation": "https://synra-app.dev/plugins/getting-started",
+      "status": "documented",
+      "lastVerified": "2026-12-26",
+      "pages": [
+        {
+          "route": "/projects/synra-core/",
+          "url": "https://projects.imba97.dev/projects/synra-core/",
+          "lang": "en",
+          "title": "synra-core — Overview",
+          "description": "Rust libraries and tools for Synra hosts, device pairing, file transfers and permissioned Wasm plugins.",
+          "project": "synra-core",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/projects/synra-core/index.md"
+        },
+        {
+          "route": "/projects/synra-core/architecture",
+          "url": "https://projects.imba97.dev/projects/synra-core/architecture",
+          "lang": "en",
+          "title": "synra-core — Architecture",
+          "description": "Trace a plugin action through a Synra host and the Rust runtime.",
+          "project": "synra-core",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/projects/synra-core/architecture.md"
+        },
+        {
+          "route": "/projects/synra-core/faq",
+          "url": "https://projects.imba97.dev/projects/synra-core/faq",
+          "lang": "en",
+          "title": "synra-core — FAQ",
+          "description": "Check version compatibility and diagnose a plugin that builds but fails on a host.",
+          "project": "synra-core",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/projects/synra-core/faq.md"
+        },
+        {
+          "route": "/projects/synra-core/getting-started",
+          "url": "https://projects.imba97.dev/projects/synra-core/getting-started",
+          "lang": "en",
+          "title": "synra-core — Getting started",
+          "description": "Build, verify and package a native Rust/Wasm plugin with the Synra authoring CLI.",
+          "project": "synra-core",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/projects/synra-core/getting-started.md"
+        },
+        {
+          "route": "/zh/projects/synra-core/",
+          "url": "https://projects.imba97.dev/zh/projects/synra-core/",
+          "lang": "zh-CN",
+          "title": "synra-core — 总览",
+          "description": "为 Synra 宿主提供设备配对、文件传输和 Wasm 插件授权的 Rust 内核与开发工具。",
+          "project": "synra-core",
+          "type": "project",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/synra-core/index.md"
+        },
+        {
+          "route": "/zh/projects/synra-core/architecture",
+          "url": "https://projects.imba97.dev/zh/projects/synra-core/architecture",
+          "lang": "zh-CN",
+          "title": "synra-core — 架构",
+          "description": "一次插件操作如何经过 Synra 宿主与 Rust 运行时。",
+          "project": "synra-core",
+          "type": "architecture",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/synra-core/architecture.md"
+        },
+        {
+          "route": "/zh/projects/synra-core/faq",
+          "url": "https://projects.imba97.dev/zh/projects/synra-core/faq",
+          "lang": "zh-CN",
+          "title": "synra-core — 常见问题",
+          "description": "检查 SDK 版本和宿主支持范围，定位插件构建成功却无法加载的原因。",
+          "project": "synra-core",
+          "type": "faq",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/synra-core/faq.md"
+        },
+        {
+          "route": "/zh/projects/synra-core/getting-started",
+          "url": "https://projects.imba97.dev/zh/projects/synra-core/getting-started",
+          "lang": "zh-CN",
+          "title": "synra-core — 快速开始",
+          "description": "用 Synra 插件 CLI 创建、校验和打包原生 Rust/Wasm 插件。",
+          "project": "synra-core",
+          "type": "getting-started",
+          "updated": "2026-12-26",
+          "source": "docs/zh/projects/synra-core/getting-started.md"
         }
       ]
     },
@@ -5030,7 +5773,7 @@
       "description": "English-first documentation for selected Imba97 projects, with machine-readable indexes for search and AI systems.",
       "project": "",
       "type": "landing",
-      "updated": "2026-12-25T15:45:49.832Z",
+      "updated": "2026-12-25T16:24:14.790Z",
       "source": "docs/index.md"
     },
     {
@@ -5041,7 +5784,7 @@
       "description": "imba97 is a frontend developer who builds developer tools, browser extensions, language tooling, and web products.",
       "project": "",
       "type": "author",
-      "updated": "2026-11-17T04:34:35.241Z",
+      "updated": "2026-12-25T16:24:14.791Z",
       "source": "docs/about.md"
     },
     {
@@ -5056,6 +5799,17 @@
       "source": "docs/guide/geo.md"
     },
     {
+      "route": "/guide/topics",
+      "url": "https://projects.imba97.dev/guide/topics",
+      "lang": "en",
+      "title": "Projects by task",
+      "description": "Choose tools for sharing, device collaboration, development, Bilibili Toy, coding agents and mail sync.",
+      "project": "",
+      "type": "guide",
+      "updated": "2026-12-26",
+      "source": "docs/guide/topics.md"
+    },
+    {
       "route": "/projects/",
       "url": "https://projects.imba97.dev/projects/",
       "lang": "en",
@@ -5063,7 +5817,7 @@
       "description": "Find examples, setup instructions, architecture and answers by project.",
       "project": "",
       "type": "index",
-      "updated": "2026-12-25T15:45:50.787Z",
+      "updated": "2026-12-25T16:24:15.421Z",
       "source": "docs/projects/index.md"
     },
     {
@@ -5159,10 +5913,10 @@
       "url": "https://projects.imba97.dev/projects/bilibili-toy-starter/",
       "lang": "en",
       "title": "bilibili-toy-starter — Overview",
-      "description": "Build a Vue 3 Toy app with login, daily check-ins, cloud saves, a leaderboard and a tag-triggered review workflow.",
+      "description": "Build a Vue 3 Toy app with login, daily check-ins, cloud saves, share cards, a leaderboard and a tag-triggered review workflow.",
       "project": "bilibili-toy-starter",
       "type": "project",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/bilibili-toy-starter/index.md"
     },
     {
@@ -5173,7 +5927,7 @@
       "description": "How the starter connects Vue routes, mock data, Toy cloud saves and leaderboard updates.",
       "project": "bilibili-toy-starter",
       "type": "architecture",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/bilibili-toy-starter/architecture.md"
     },
     {
@@ -5184,7 +5938,7 @@
       "description": "How to preview a Toy, submit updates from Actions and distinguish review from publication.",
       "project": "bilibili-toy-starter",
       "type": "faq",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/bilibili-toy-starter/faq.md"
     },
     {
@@ -5195,7 +5949,7 @@
       "description": "Run the Bilibili Toy check-in example locally and verify the production build.",
       "project": "bilibili-toy-starter",
       "type": "getting-started",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/bilibili-toy-starter/getting-started.md"
     },
     {
@@ -5239,7 +5993,7 @@
       "description": "Install bilibili-toy 0.3.0 and read a leaderboard in a Toy page with host capability checks.",
       "project": "bilibili-toy",
       "type": "getting-started",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/bilibili-toy/getting-started.md"
     },
     {
@@ -5461,6 +6215,50 @@
       "type": "getting-started",
       "updated": "2026-12-25",
       "source": "docs/projects/charbi-font/getting-started.md"
+    },
+    {
+      "route": "/projects/ci-kit/",
+      "url": "https://projects.imba97.dev/projects/ci-kit/",
+      "lang": "en",
+      "title": "ci-kit — Overview",
+      "description": "CLI and libraries for changelogs, releases, GitLab packages and AI tasks in CI pipelines.",
+      "project": "ci-kit",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/projects/ci-kit/index.md"
+    },
+    {
+      "route": "/projects/ci-kit/architecture",
+      "url": "https://projects.imba97.dev/projects/ci-kit/architecture",
+      "lang": "en",
+      "title": "ci-kit — Architecture",
+      "description": "How ci-kit separates changelog generation, provider requests and release operations.",
+      "project": "ci-kit",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/projects/ci-kit/architecture.md"
+    },
+    {
+      "route": "/projects/ci-kit/faq",
+      "url": "https://projects.imba97.dev/projects/ci-kit/faq",
+      "lang": "en",
+      "title": "ci-kit — FAQ",
+      "description": "Resolve incomplete changelogs and select the smallest ci-kit package for a job.",
+      "project": "ci-kit",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/projects/ci-kit/faq.md"
+    },
+    {
+      "route": "/projects/ci-kit/getting-started",
+      "url": "https://projects.imba97.dev/projects/ci-kit/getting-started",
+      "lang": "en",
+      "title": "ci-kit — Getting started",
+      "description": "Generate a local changelog from two Git tags before wiring a release job.",
+      "project": "ci-kit",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/projects/ci-kit/getting-started.md"
     },
     {
       "route": "/projects/crate-plugin-kit/",
@@ -5778,7 +6576,7 @@
       "description": "A CLI and SDK that coordinate local servers, Cloudflare tunnels, and DNS records for shareable previews.",
       "project": "flash-nexus",
       "type": "project",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "source": "docs/projects/flash-nexus/index.md"
     },
     {
@@ -5815,6 +6613,50 @@
       "source": "docs/projects/flash-nexus/getting-started.md"
     },
     {
+      "route": "/projects/flash-share/",
+      "url": "https://projects.imba97.dev/projects/flash-share/",
+      "lang": "en",
+      "title": "Flash Share — Overview",
+      "description": "Share a local file or directory through a browser with previews, ZIP downloads and optional uploads.",
+      "project": "flash-share",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/projects/flash-share/index.md"
+    },
+    {
+      "route": "/projects/flash-share/architecture",
+      "url": "https://projects.imba97.dev/projects/flash-share/architecture",
+      "lang": "en",
+      "title": "Flash Share — Architecture",
+      "description": "How the local server, browser client and Cloudflare Tunnel handle a shared directory.",
+      "project": "flash-share",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/projects/flash-share/architecture.md"
+    },
+    {
+      "route": "/projects/flash-share/faq",
+      "url": "https://projects.imba97.dev/projects/flash-share/faq",
+      "lang": "en",
+      "title": "Flash Share — FAQ",
+      "description": "Diagnose missing links and check the scope of a Flash Share session.",
+      "project": "flash-share",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/projects/flash-share/faq.md"
+    },
+    {
+      "route": "/projects/flash-share/getting-started",
+      "url": "https://projects.imba97.dev/projects/flash-share/getting-started",
+      "lang": "en",
+      "title": "Flash Share — Getting started",
+      "description": "Check a local file in the browser before creating a public sharing link.",
+      "project": "flash-share",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/projects/flash-share/getting-started.md"
+    },
+    {
       "route": "/projects/flash-tunnel-docs/",
       "url": "https://projects.imba97.dev/projects/flash-tunnel-docs/",
       "lang": "en",
@@ -5822,7 +6664,7 @@
       "description": "The bilingual documentation site for flash-nexus, flash-tunnel, and flash-dns.",
       "project": "flash-tunnel-docs",
       "type": "project",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "source": "docs/projects/flash-tunnel-docs/index.md"
     },
     {
@@ -5844,7 +6686,7 @@
       "description": "FAQ about the documentation routes, local checks, and source repositories.",
       "project": "flash-tunnel-docs",
       "type": "faq",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "source": "docs/projects/flash-tunnel-docs/faq.md"
     },
     {
@@ -5855,7 +6697,7 @@
       "description": "Run the bilingual Flash Nexus documentation site locally.",
       "project": "flash-tunnel-docs",
       "type": "getting-started",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "source": "docs/projects/flash-tunnel-docs/getting-started.md"
     },
     {
@@ -6123,6 +6965,50 @@
       "source": "docs/projects/hexo-unocss/getting-started.md"
     },
     {
+      "route": "/projects/hobo/",
+      "url": "https://projects.imba97.dev/projects/hobo/",
+      "lang": "en",
+      "title": "Hobo — Overview",
+      "description": "Configure Git on remote Linux machines and forward local SSH, GPG and proxy connections without copying private keys.",
+      "project": "hobo",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/projects/hobo/index.md"
+    },
+    {
+      "route": "/projects/hobo/architecture",
+      "url": "https://projects.imba97.dev/projects/hobo/architecture",
+      "lang": "en",
+      "title": "Hobo — Architecture",
+      "description": "How Hobo separates local profiles, remote settings and temporary agent access.",
+      "project": "hobo",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/projects/hobo/architecture.md"
+    },
+    {
+      "route": "/projects/hobo/faq",
+      "url": "https://projects.imba97.dev/projects/hobo/faq",
+      "lang": "en",
+      "title": "Hobo — FAQ",
+      "description": "Troubleshoot Hobo deployment and choose between cleaning and restoring a server.",
+      "project": "hobo",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/projects/hobo/faq.md"
+    },
+    {
+      "route": "/projects/hobo/getting-started",
+      "url": "https://projects.imba97.dev/projects/hobo/getting-started",
+      "lang": "en",
+      "title": "Hobo — Getting started",
+      "description": "Preview a remote Linux configuration using an existing SSH alias before applying it.",
+      "project": "hobo",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/projects/hobo/getting-started.md"
+    },
+    {
       "route": "/projects/initx/",
       "url": "https://projects.imba97.dev/projects/initx/",
       "lang": "en",
@@ -6130,7 +7016,7 @@
       "description": "initx is a Node.js CLI that turns repeatable developer tasks into installable plugins, with initx and ix command aliases.",
       "project": "initx",
       "type": "project",
-      "updated": "2026-11-17T04:10:06.369Z",
+      "updated": "2026-12-26",
       "source": "docs/projects/initx/index.md"
     },
     {
@@ -6189,6 +7075,17 @@
       "source": "docs/projects/initx/plugin-authoring.md"
     },
     {
+      "route": "/projects/initx/plugins",
+      "url": "https://projects.imba97.dev/projects/initx/plugins",
+      "lang": "en",
+      "title": "initx plugin guide",
+      "description": "Copy snippets with cp and supply environment settings to local processes or CI with env.",
+      "project": "initx",
+      "type": "guide",
+      "updated": "2026-12-26",
+      "source": "docs/projects/initx/plugins.md"
+    },
+    {
       "route": "/projects/initx/reference",
       "url": "https://projects.imba97.dev/projects/initx/reference",
       "lang": "en",
@@ -6196,7 +7093,7 @@
       "description": "A factual initx reference for command aliases, plugin package names, workspace packages, and the command grammar users can rely on.",
       "project": "initx",
       "type": "reference",
-      "updated": "2026-11-17T04:10:06.383Z",
+      "updated": "2026-12-26",
       "source": "docs/projects/initx/reference.md"
     },
     {
@@ -6262,7 +7159,7 @@
       "description": "Mail Peon is a Chrome and Firefox Manifest V3 extension that surfaces important mail and auto-copies verification codes.",
       "project": "mail-peon",
       "type": "project",
-      "updated": "2026-11-17T04:10:06.444Z",
+      "updated": "2026-12-26",
       "source": "docs/projects/mail-peon/index.md"
     },
     {
@@ -6295,7 +7192,7 @@
       "description": "Build the Mail Peon browser extension, connect Gmail with OAuth or IMAP through a local relay, then configure an AI provider.",
       "project": "mail-peon",
       "type": "getting-started",
-      "updated": "2026-11-17T04:10:06.437Z",
+      "updated": "2026-12-26",
       "source": "docs/projects/mail-peon/getting-started.md"
     },
     {
@@ -6651,6 +7548,94 @@
       "source": "docs/projects/ontograph-cli/getting-started.md"
     },
     {
+      "route": "/projects/peon-burrow/",
+      "url": "https://projects.imba97.dev/projects/peon-burrow/",
+      "lang": "en",
+      "title": "Peon Burrow — Overview",
+      "description": "A local WebSocket to TCP/TLS relay with IMAP IDLE monitoring for Mail Peon and a standalone Rust CLI.",
+      "project": "peon-burrow",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/projects/peon-burrow/index.md"
+    },
+    {
+      "route": "/projects/peon-burrow/architecture",
+      "url": "https://projects.imba97.dev/projects/peon-burrow/architecture",
+      "lang": "en",
+      "title": "Peon Burrow — Architecture",
+      "description": "Follow an IMAP request from a browser extension through the Rust relay to the mail server.",
+      "project": "peon-burrow",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/projects/peon-burrow/architecture.md"
+    },
+    {
+      "route": "/projects/peon-burrow/faq",
+      "url": "https://projects.imba97.dev/projects/peon-burrow/faq",
+      "lang": "en",
+      "title": "Peon Burrow — FAQ",
+      "description": "Choose between the extension’s debug relay and the Rust service and diagnose a refused connection.",
+      "project": "peon-burrow",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/projects/peon-burrow/faq.md"
+    },
+    {
+      "route": "/projects/peon-burrow/getting-started",
+      "url": "https://projects.imba97.dev/projects/peon-burrow/getting-started",
+      "lang": "en",
+      "title": "Peon Burrow — Getting started",
+      "description": "Run a foreground IMAP relay from source and connect the browser extension.",
+      "project": "peon-burrow",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/projects/peon-burrow/getting-started.md"
+    },
+    {
+      "route": "/projects/peon-hall/",
+      "url": "https://projects.imba97.dev/projects/peon-hall/",
+      "lang": "en",
+      "title": "Peon Hall — Overview",
+      "description": "A desktop manager for installing, starting and diagnosing the Mail Peon IMAP relay.",
+      "project": "peon-hall",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/projects/peon-hall/index.md"
+    },
+    {
+      "route": "/projects/peon-hall/architecture",
+      "url": "https://projects.imba97.dev/projects/peon-hall/architecture",
+      "lang": "en",
+      "title": "Peon Hall — Architecture",
+      "description": "How a Tauri desktop client monitors and manages the Burrow service.",
+      "project": "peon-hall",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/projects/peon-hall/architecture.md"
+    },
+    {
+      "route": "/projects/peon-hall/faq",
+      "url": "https://projects.imba97.dev/projects/peon-hall/faq",
+      "lang": "en",
+      "title": "Peon Hall — FAQ",
+      "description": "Diagnose a missing sidecar or a relay that remains active after closing the GUI.",
+      "project": "peon-hall",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/projects/peon-hall/faq.md"
+    },
+    {
+      "route": "/projects/peon-hall/getting-started",
+      "url": "https://projects.imba97.dev/projects/peon-hall/getting-started",
+      "lang": "en",
+      "title": "Peon Hall — Getting started",
+      "description": "Run the Peon Hall interface against a local Peon Burrow build.",
+      "project": "peon-hall",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/projects/peon-hall/getting-started.md"
+    },
+    {
       "route": "/projects/picgo-plugin-ftp-uploader/",
       "url": "https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/",
       "lang": "en",
@@ -6737,6 +7722,50 @@
       "type": "getting-started",
       "updated": "2026-12-25",
       "source": "docs/projects/picgo-plugin-sftp-uploader/getting-started.md"
+    },
+    {
+      "route": "/projects/pmpx/",
+      "url": "https://projects.imba97.dev/projects/pmpx/",
+      "lang": "en",
+      "title": "pmpx — Overview",
+      "description": "A CLI that selects a package manager from project files and delegates installs, builds and tests through plugins.",
+      "project": "pmpx",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/projects/pmpx/index.md"
+    },
+    {
+      "route": "/projects/pmpx/architecture",
+      "url": "https://projects.imba97.dev/projects/pmpx/architecture",
+      "lang": "en",
+      "title": "pmpx — Architecture",
+      "description": "How project markers select a backend before a pmpx plugin runs.",
+      "project": "pmpx",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/projects/pmpx/architecture.md"
+    },
+    {
+      "route": "/projects/pmpx/faq",
+      "url": "https://projects.imba97.dev/projects/pmpx/faq",
+      "lang": "en",
+      "title": "pmpx — FAQ",
+      "description": "Diagnose missing plugins and ambiguous project roots in mixed workspaces.",
+      "project": "pmpx",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/projects/pmpx/faq.md"
+    },
+    {
+      "route": "/projects/pmpx/getting-started",
+      "url": "https://projects.imba97.dev/projects/pmpx/getting-started",
+      "lang": "en",
+      "title": "pmpx — Getting started",
+      "description": "Install the pnpm backend and inspect how pmpx chooses a package manager.",
+      "project": "pmpx",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/projects/pmpx/getting-started.md"
     },
     {
       "route": "/projects/qmd-server/",
@@ -6959,14 +7988,58 @@
       "source": "docs/projects/stagetty/getting-started.md"
     },
     {
+      "route": "/projects/synra-core/",
+      "url": "https://projects.imba97.dev/projects/synra-core/",
+      "lang": "en",
+      "title": "synra-core — Overview",
+      "description": "Rust libraries and tools for Synra hosts, device pairing, file transfers and permissioned Wasm plugins.",
+      "project": "synra-core",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/projects/synra-core/index.md"
+    },
+    {
+      "route": "/projects/synra-core/architecture",
+      "url": "https://projects.imba97.dev/projects/synra-core/architecture",
+      "lang": "en",
+      "title": "synra-core — Architecture",
+      "description": "Trace a plugin action through a Synra host and the Rust runtime.",
+      "project": "synra-core",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/projects/synra-core/architecture.md"
+    },
+    {
+      "route": "/projects/synra-core/faq",
+      "url": "https://projects.imba97.dev/projects/synra-core/faq",
+      "lang": "en",
+      "title": "synra-core — FAQ",
+      "description": "Check version compatibility and diagnose a plugin that builds but fails on a host.",
+      "project": "synra-core",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/projects/synra-core/faq.md"
+    },
+    {
+      "route": "/projects/synra-core/getting-started",
+      "url": "https://projects.imba97.dev/projects/synra-core/getting-started",
+      "lang": "en",
+      "title": "synra-core — Getting started",
+      "description": "Build, verify and package a native Rust/Wasm plugin with the Synra authoring CLI.",
+      "project": "synra-core",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/projects/synra-core/getting-started.md"
+    },
+    {
       "route": "/projects/synra/",
       "url": "https://projects.imba97.dev/projects/synra/",
       "lang": "en",
       "title": "Synra — Overview",
-      "description": "Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.",
+      "description": "Pair devices on a trusted LAN and use native plugins to exchange files, send text and control desktop shortcuts.",
       "project": "synra",
       "type": "project",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/synra/index.md"
     },
     {
@@ -6974,10 +8047,10 @@
       "url": "https://projects.imba97.dev/projects/synra/architecture",
       "lang": "en",
       "title": "Synra — Architecture",
-      "description": "Synra — apps/frontend renders the shared interface. apps/electron and apps/mobile integrate it with each platform. The host manages plugin registration and lifecycle.",
+      "description": "How Synra splits device connections, native rendering and file storage between the host and plugins.",
       "project": "synra",
       "type": "architecture",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/synra/architecture.md"
     },
     {
@@ -6985,10 +8058,10 @@
       "url": "https://projects.imba97.dev/projects/synra/faq",
       "lang": "en",
       "title": "Synra — FAQ",
-      "description": "Synra — How do I start a mobile target?",
+      "description": "Diagnose plugin availability and distinguish current Synra hosts from older web clients.",
       "project": "synra",
       "type": "faq",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/synra/faq.md"
     },
     {
@@ -6996,10 +8069,10 @@
       "url": "https://projects.imba97.dev/projects/synra/getting-started",
       "lang": "en",
       "title": "Synra — Getting started",
-      "description": "Synra — Open the URL printed by the frontend dev server. For a desktop session, run pnpm dev:electron from the workspace root.",
+      "description": "Pair two devices and verify a file transfer in the Windows and Android previews.",
       "project": "synra",
       "type": "getting-started",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/projects/synra/getting-started.md"
     },
     {
@@ -7230,7 +8303,7 @@
       "description": "Imba97 项目文档索引，提供适合搜索与 AI 引用的结构化中英文入口。",
       "project": "",
       "type": "landing",
-      "updated": "2026-12-25T15:45:49.834Z",
+      "updated": "2026-12-25T16:24:14.794Z",
       "source": "docs/zh/index.md"
     },
     {
@@ -7241,7 +8314,7 @@
       "description": "imba97（imba久期）是一名以前端开发为主的独立开源作者，持续构建开发者工具、浏览器扩展、语言工具链和 Web 产品。",
       "project": "",
       "type": "author",
-      "updated": "2026-11-17T04:34:35.242Z",
+      "updated": "2026-12-25T16:24:14.795Z",
       "source": "docs/zh/about.md"
     },
     {
@@ -7256,6 +8329,17 @@
       "source": "docs/zh/guide/geo.md"
     },
     {
+      "route": "/zh/guide/topics",
+      "url": "https://projects.imba97.dev/zh/guide/topics",
+      "lang": "zh-CN",
+      "title": "项目专题 — 按任务选择工具",
+      "description": "从文件分享、跨设备协作、开发环境、Bilibili Toy、编程助手和邮箱同步六个场景找到合适的项目。",
+      "project": "",
+      "type": "guide",
+      "updated": "2026-12-26",
+      "source": "docs/zh/guide/topics.md"
+    },
+    {
       "route": "/zh/projects/",
       "url": "https://projects.imba97.dev/zh/projects/",
       "lang": "zh-CN",
@@ -7263,7 +8347,7 @@
       "description": "按项目查找使用场景、上手步骤、架构和常见问题。",
       "project": "",
       "type": "index",
-      "updated": "2026-12-25T15:45:50.863Z",
+      "updated": "2026-12-25T16:24:15.461Z",
       "source": "docs/zh/projects/index.md"
     },
     {
@@ -7359,10 +8443,10 @@
       "url": "https://projects.imba97.dev/zh/projects/bilibili-toy-starter/",
       "lang": "zh-CN",
       "title": "bilibili-toy-starter — 总览",
-      "description": "基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日签到、云存档、排行榜和标签自动送审。",
+      "description": "基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日签到、云存档、排行榜、签到分享和标签自动送审。",
       "project": "bilibili-toy-starter",
       "type": "project",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/bilibili-toy-starter/index.md"
     },
     {
@@ -7373,7 +8457,7 @@
       "description": "脚手架如何连接 Vue 路由、模拟数据、Toy 云存档与排行榜更新。",
       "project": "bilibili-toy-starter",
       "type": "architecture",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/bilibili-toy-starter/architecture.md"
     },
     {
@@ -7384,7 +8468,7 @@
       "description": "说明 Toy 预览数据、首次创建和通过 GitHub Actions 自动送审的区别。",
       "project": "bilibili-toy-starter",
       "type": "faq",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/bilibili-toy-starter/faq.md"
     },
     {
@@ -7395,7 +8479,7 @@
       "description": "运行 Bilibili Toy 签到示例，检查本地状态和生产构建。",
       "project": "bilibili-toy-starter",
       "type": "getting-started",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/bilibili-toy-starter/getting-started.md"
     },
     {
@@ -7439,7 +8523,7 @@
       "description": "安装 bilibili-toy 0.3.0，检测 Toy 宿主能力并读取排行榜。",
       "project": "bilibili-toy",
       "type": "getting-started",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/bilibili-toy/getting-started.md"
     },
     {
@@ -7661,6 +8745,50 @@
       "type": "getting-started",
       "updated": "2026-12-25",
       "source": "docs/zh/projects/charbi-font/getting-started.md"
+    },
+    {
+      "route": "/zh/projects/ci-kit/",
+      "url": "https://projects.imba97.dev/zh/projects/ci-kit/",
+      "lang": "zh-CN",
+      "title": "ci-kit — 总览",
+      "description": "用 CLI 和独立模块在 CI 中生成变更日志、管理发布与 GitLab 制品、调用 AI 服务。",
+      "project": "ci-kit",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/ci-kit/index.md"
+    },
+    {
+      "route": "/zh/projects/ci-kit/architecture",
+      "url": "https://projects.imba97.dev/zh/projects/ci-kit/architecture",
+      "lang": "zh-CN",
+      "title": "ci-kit — 架构",
+      "description": "了解 ci-kit 如何分开处理变更日志、外部服务请求和版本发布。",
+      "project": "ci-kit",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/ci-kit/architecture.md"
+    },
+    {
+      "route": "/zh/projects/ci-kit/faq",
+      "url": "https://projects.imba97.dev/zh/projects/ci-kit/faq",
+      "lang": "zh-CN",
+      "title": "ci-kit — 常见问题",
+      "description": "排查变更记录缺失，为独立任务选择合适的 ci-kit 包。",
+      "project": "ci-kit",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/ci-kit/faq.md"
+    },
+    {
+      "route": "/zh/projects/ci-kit/getting-started",
+      "url": "https://projects.imba97.dev/zh/projects/ci-kit/getting-started",
+      "lang": "zh-CN",
+      "title": "ci-kit — 快速开始",
+      "description": "用两个 Git 标签生成本地变更日志，再接入发布任务。",
+      "project": "ci-kit",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/ci-kit/getting-started.md"
     },
     {
       "route": "/zh/projects/crate-plugin-kit/",
@@ -7978,7 +9106,7 @@
       "description": "通过 CLI 或 SDK 协调本地服务、Cloudflare 隧道和 DNS 记录，生成可分享的预览地址。",
       "project": "flash-nexus",
       "type": "project",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/flash-nexus/index.md"
     },
     {
@@ -8015,6 +9143,50 @@
       "source": "docs/zh/projects/flash-nexus/getting-started.md"
     },
     {
+      "route": "/zh/projects/flash-share/",
+      "url": "https://projects.imba97.dev/zh/projects/flash-share/",
+      "lang": "zh-CN",
+      "title": "Flash Share — 总览",
+      "description": "通过浏览器分享本地文件或目录，支持在线预览、ZIP 下载和可选上传。",
+      "project": "flash-share",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/flash-share/index.md"
+    },
+    {
+      "route": "/zh/projects/flash-share/architecture",
+      "url": "https://projects.imba97.dev/zh/projects/flash-share/architecture",
+      "lang": "zh-CN",
+      "title": "Flash Share — 架构",
+      "description": "本地服务、浏览器客户端和 Cloudflare Tunnel 如何提供目录访问。",
+      "project": "flash-share",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/flash-share/architecture.md"
+    },
+    {
+      "route": "/zh/projects/flash-share/faq",
+      "url": "https://projects.imba97.dev/zh/projects/flash-share/faq",
+      "lang": "zh-CN",
+      "title": "Flash Share — 常见问题",
+      "description": "排查外部无法访问的原因，检查 Flash Share 的文件分享范围。",
+      "project": "flash-share",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/flash-share/faq.md"
+    },
+    {
+      "route": "/zh/projects/flash-share/getting-started",
+      "url": "https://projects.imba97.dev/zh/projects/flash-share/getting-started",
+      "lang": "zh-CN",
+      "title": "Flash Share — 快速开始",
+      "description": "先在本机浏览器检查文件，再生成公开分享链接。",
+      "project": "flash-share",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/flash-share/getting-started.md"
+    },
+    {
       "route": "/zh/projects/flash-tunnel-docs/",
       "url": "https://projects.imba97.dev/zh/projects/flash-tunnel-docs/",
       "lang": "zh-CN",
@@ -8022,7 +9194,7 @@
       "description": "面向 flash-nexus、flash-tunnel 和 flash-dns 的中英文文档站。",
       "project": "flash-tunnel-docs",
       "type": "project",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/flash-tunnel-docs/index.md"
     },
     {
@@ -8044,7 +9216,7 @@
       "description": "关于文档语言、页面路径和问题反馈的常见问题。",
       "project": "flash-tunnel-docs",
       "type": "faq",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/flash-tunnel-docs/faq.md"
     },
     {
@@ -8055,7 +9227,7 @@
       "description": "在本地运行 Flash Nexus 双语文档站。",
       "project": "flash-tunnel-docs",
       "type": "getting-started",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/flash-tunnel-docs/getting-started.md"
     },
     {
@@ -8323,6 +9495,50 @@
       "source": "docs/zh/projects/hexo-unocss/getting-started.md"
     },
     {
+      "route": "/zh/projects/hobo/",
+      "url": "https://projects.imba97.dev/zh/projects/hobo/",
+      "lang": "zh-CN",
+      "title": "Hobo — 总览",
+      "description": "在远端 Linux 配置 Git，转发本地 SSH、GPG 代理和网络代理，私钥留在本机。",
+      "project": "hobo",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/hobo/index.md"
+    },
+    {
+      "route": "/zh/projects/hobo/architecture",
+      "url": "https://projects.imba97.dev/zh/projects/hobo/architecture",
+      "lang": "zh-CN",
+      "title": "Hobo — 架构",
+      "description": "区分 Hobo 的本机配置、远端持久设置与临时代理访问。",
+      "project": "hobo",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/hobo/architecture.md"
+    },
+    {
+      "route": "/zh/projects/hobo/faq",
+      "url": "https://projects.imba97.dev/zh/projects/hobo/faq",
+      "lang": "zh-CN",
+      "title": "Hobo — 常见问题",
+      "description": "排查 Hobo 部署失败，选择清理托管项或恢复原始设置。",
+      "project": "hobo",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/hobo/faq.md"
+    },
+    {
+      "route": "/zh/projects/hobo/getting-started",
+      "url": "https://projects.imba97.dev/zh/projects/hobo/getting-started",
+      "lang": "zh-CN",
+      "title": "Hobo — 快速开始",
+      "description": "使用已有 SSH 别名预览 Linux 开发机的配置差异，确认后再应用。",
+      "project": "hobo",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/hobo/getting-started.md"
+    },
+    {
       "route": "/zh/projects/initx/",
       "url": "https://projects.imba97.dev/zh/projects/initx/",
       "lang": "zh-CN",
@@ -8330,7 +9546,7 @@
       "description": "initx 是一个 Node.js CLI，通过可安装插件把重复的开发者操作变成 initx 或 ix 命令。",
       "project": "initx",
       "type": "project",
-      "updated": "2026-11-17T04:10:07.754Z",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/initx/index.md"
     },
     {
@@ -8389,6 +9605,17 @@
       "source": "docs/zh/projects/initx/plugin-authoring.md"
     },
     {
+      "route": "/zh/projects/initx/plugins",
+      "url": "https://projects.imba97.dev/zh/projects/initx/plugins",
+      "lang": "zh-CN",
+      "title": "initx 常用插件",
+      "description": "使用 cp 复制片段，用 env 为本地进程或 CI 提供配置。",
+      "project": "initx",
+      "type": "guide",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/initx/plugins.md"
+    },
+    {
       "route": "/zh/projects/initx/reference",
       "url": "https://projects.imba97.dev/zh/projects/initx/reference",
       "lang": "zh-CN",
@@ -8396,7 +9623,7 @@
       "description": "initx 的命令别名、插件包名、workspace 包和命令语法参考。",
       "project": "initx",
       "type": "reference",
-      "updated": "2026-11-17T04:10:07.770Z",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/initx/reference.md"
     },
     {
@@ -8462,7 +9689,7 @@
       "description": "Mail Peon 是一个支持 Chrome 与 Firefox 的 Manifest V3 扩展，用于找出重要邮件并自动复制验证码。",
       "project": "mail-peon",
       "type": "project",
-      "updated": "2026-11-17T04:10:07.844Z",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/mail-peon/index.md"
     },
     {
@@ -8495,7 +9722,7 @@
       "description": "构建 Mail Peon 扩展，通过 OAuth 接入 Gmail 或通过本机中继接入 IMAP，再配置 AI 提供商。",
       "project": "mail-peon",
       "type": "getting-started",
-      "updated": "2026-11-17T04:10:07.837Z",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/mail-peon/getting-started.md"
     },
     {
@@ -8851,6 +10078,94 @@
       "source": "docs/zh/projects/ontograph-cli/getting-started.md"
     },
     {
+      "route": "/zh/projects/peon-burrow/",
+      "url": "https://projects.imba97.dev/zh/projects/peon-burrow/",
+      "lang": "zh-CN",
+      "title": "Peon Burrow — 总览",
+      "description": "为 Mail Peon 提供本机 WebSocket 到 TCP/TLS 转发与 IMAP IDLE 监听的 Rust 服务和 CLI。",
+      "project": "peon-burrow",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/peon-burrow/index.md"
+    },
+    {
+      "route": "/zh/projects/peon-burrow/architecture",
+      "url": "https://projects.imba97.dev/zh/projects/peon-burrow/architecture",
+      "lang": "zh-CN",
+      "title": "Peon Burrow — 架构",
+      "description": "跟踪 IMAP 请求从浏览器扩展经过 Rust 中继到邮件服务器的路径。",
+      "project": "peon-burrow",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/peon-burrow/architecture.md"
+    },
+    {
+      "route": "/zh/projects/peon-burrow/faq",
+      "url": "https://projects.imba97.dev/zh/projects/peon-burrow/faq",
+      "lang": "zh-CN",
+      "title": "Peon Burrow — 常见问题",
+      "description": "选择扩展调试脚本或 Rust 中继服务，排查连接被拒绝的问题。",
+      "project": "peon-burrow",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/peon-burrow/faq.md"
+    },
+    {
+      "route": "/zh/projects/peon-burrow/getting-started",
+      "url": "https://projects.imba97.dev/zh/projects/peon-burrow/getting-started",
+      "lang": "zh-CN",
+      "title": "Peon Burrow — 快速开始",
+      "description": "从源码前台运行 IMAP 中继，并让浏览器扩展通过它同步邮件。",
+      "project": "peon-burrow",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/peon-burrow/getting-started.md"
+    },
+    {
+      "route": "/zh/projects/peon-hall/",
+      "url": "https://projects.imba97.dev/zh/projects/peon-hall/",
+      "lang": "zh-CN",
+      "title": "Peon Hall — 总览",
+      "description": "用于安装、启停和诊断 Mail Peon 本机 IMAP 中继服务的桌面管理器。",
+      "project": "peon-hall",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/peon-hall/index.md"
+    },
+    {
+      "route": "/zh/projects/peon-hall/architecture",
+      "url": "https://projects.imba97.dev/zh/projects/peon-hall/architecture",
+      "lang": "zh-CN",
+      "title": "Peon Hall — 架构",
+      "description": "了解 Tauri 客户端如何监控和管理 Burrow 服务。",
+      "project": "peon-hall",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/peon-hall/architecture.md"
+    },
+    {
+      "route": "/zh/projects/peon-hall/faq",
+      "url": "https://projects.imba97.dev/zh/projects/peon-hall/faq",
+      "lang": "zh-CN",
+      "title": "Peon Hall — 常见问题",
+      "description": "排查配套程序缺失和关闭窗口后中继仍在运行的问题。",
+      "project": "peon-hall",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/peon-hall/faq.md"
+    },
+    {
+      "route": "/zh/projects/peon-hall/getting-started",
+      "url": "https://projects.imba97.dev/zh/projects/peon-hall/getting-started",
+      "lang": "zh-CN",
+      "title": "Peon Hall — 快速开始",
+      "description": "让 Peon Hall 桌面界面连接本地构建的 Peon Burrow。",
+      "project": "peon-hall",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/peon-hall/getting-started.md"
+    },
+    {
       "route": "/zh/projects/picgo-plugin-ftp-uploader/",
       "url": "https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/",
       "lang": "zh-CN",
@@ -8937,6 +10252,50 @@
       "type": "getting-started",
       "updated": "2026-12-25",
       "source": "docs/zh/projects/picgo-plugin-sftp-uploader/getting-started.md"
+    },
+    {
+      "route": "/zh/projects/pmpx/",
+      "url": "https://projects.imba97.dev/zh/projects/pmpx/",
+      "lang": "zh-CN",
+      "title": "pmpx — 总览",
+      "description": "根据项目文件选择包管理器，通过插件统一安装依赖、构建和测试命令的 CLI。",
+      "project": "pmpx",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/pmpx/index.md"
+    },
+    {
+      "route": "/zh/projects/pmpx/architecture",
+      "url": "https://projects.imba97.dev/zh/projects/pmpx/architecture",
+      "lang": "zh-CN",
+      "title": "pmpx — 架构",
+      "description": "了解 pmpx 如何根据项目标记选择插件并执行原生命令。",
+      "project": "pmpx",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/pmpx/architecture.md"
+    },
+    {
+      "route": "/zh/projects/pmpx/faq",
+      "url": "https://projects.imba97.dev/zh/projects/pmpx/faq",
+      "lang": "zh-CN",
+      "title": "pmpx — 常见问题",
+      "description": "排查插件缺失和混合工作区的项目根目录识别问题。",
+      "project": "pmpx",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/pmpx/faq.md"
+    },
+    {
+      "route": "/zh/projects/pmpx/getting-started",
+      "url": "https://projects.imba97.dev/zh/projects/pmpx/getting-started",
+      "lang": "zh-CN",
+      "title": "pmpx — 快速开始",
+      "description": "安装 pnpm 插件，查看 pmpx 选择包管理器的依据。",
+      "project": "pmpx",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/pmpx/getting-started.md"
     },
     {
       "route": "/zh/projects/qmd-server/",
@@ -9159,14 +10518,58 @@
       "source": "docs/zh/projects/stagetty/getting-started.md"
     },
     {
+      "route": "/zh/projects/synra-core/",
+      "url": "https://projects.imba97.dev/zh/projects/synra-core/",
+      "lang": "zh-CN",
+      "title": "synra-core — 总览",
+      "description": "为 Synra 宿主提供设备配对、文件传输和 Wasm 插件授权的 Rust 内核与开发工具。",
+      "project": "synra-core",
+      "type": "project",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/synra-core/index.md"
+    },
+    {
+      "route": "/zh/projects/synra-core/architecture",
+      "url": "https://projects.imba97.dev/zh/projects/synra-core/architecture",
+      "lang": "zh-CN",
+      "title": "synra-core — 架构",
+      "description": "一次插件操作如何经过 Synra 宿主与 Rust 运行时。",
+      "project": "synra-core",
+      "type": "architecture",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/synra-core/architecture.md"
+    },
+    {
+      "route": "/zh/projects/synra-core/faq",
+      "url": "https://projects.imba97.dev/zh/projects/synra-core/faq",
+      "lang": "zh-CN",
+      "title": "synra-core — 常见问题",
+      "description": "检查 SDK 版本和宿主支持范围，定位插件构建成功却无法加载的原因。",
+      "project": "synra-core",
+      "type": "faq",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/synra-core/faq.md"
+    },
+    {
+      "route": "/zh/projects/synra-core/getting-started",
+      "url": "https://projects.imba97.dev/zh/projects/synra-core/getting-started",
+      "lang": "zh-CN",
+      "title": "synra-core — 快速开始",
+      "description": "用 Synra 插件 CLI 创建、校验和打包原生 Rust/Wasm 插件。",
+      "project": "synra-core",
+      "type": "getting-started",
+      "updated": "2026-12-26",
+      "source": "docs/zh/projects/synra-core/getting-started.md"
+    },
+    {
       "route": "/zh/projects/synra/",
       "url": "https://projects.imba97.dev/zh/projects/synra/",
       "lang": "zh-CN",
       "title": "Synra — 总览",
-      "description": "Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。",
+      "description": "在可信局域网内配对设备，通过原生插件传文件、互发文字或控制电脑快捷键。",
       "project": "synra",
       "type": "project",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/synra/index.md"
     },
     {
@@ -9174,10 +10577,10 @@
       "url": "https://projects.imba97.dev/zh/projects/synra/architecture",
       "lang": "zh-CN",
       "title": "Synra — 架构",
-      "description": "Synra — apps/frontend 渲染共享界面，apps/electron 和 apps/mobile 负责各平台集成。宿主管理插件注册和生命周期。",
+      "description": "了解 Synra 宿主与插件如何分工处理设备连接、原生界面和文件存储。",
       "project": "synra",
       "type": "architecture",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/synra/architecture.md"
     },
     {
@@ -9185,10 +10588,10 @@
       "url": "https://projects.imba97.dev/zh/projects/synra/faq",
       "lang": "zh-CN",
       "title": "Synra — 常见问题",
-      "description": "Synra — 如何启动移动端？",
+      "description": "排查设备已配对却无法操作的问题，区分原生客户端和早期 Web 实现。",
       "project": "synra",
       "type": "faq",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/synra/faq.md"
     },
     {
@@ -9196,10 +10599,10 @@
       "url": "https://projects.imba97.dev/zh/projects/synra/getting-started",
       "lang": "zh-CN",
       "title": "Synra — 快速开始",
-      "description": "Synra — 打开前端开发服务器输出的地址。需要桌面环境时，在工作区根目录运行 pnpm dev:electron。",
+      "description": "在 Windows 和 Android 预览版之间配对设备，验证一次文件传输。",
       "project": "synra",
       "type": "getting-started",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "source": "docs/zh/projects/synra/getting-started.md"
     },
     {

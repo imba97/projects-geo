@@ -1,0 +1,18 @@
+﻿# synra-core
+> Rust libraries and tools for Synra hosts, device pairing, file transfers and permissioned Wasm plugins.
+> 为 Synra 宿主提供设备配对、文件传输和 Wasm 插件授权的 Rust 内核与开发工具。
+Canonical project page: https://projects.imba97.dev/projects/synra-core/
+GitHub: https://github.com/synra-rs/synra-core
+Documentation: https://synra-app.dev/plugins/getting-started
+Status: documented
+Last verified: 2026-12-26
+## English documentation
+- [synra-core — Overview](https://projects.imba97.dev/projects/synra-core/): Rust libraries and tools for Synra hosts, device pairing, file transfers and permissioned Wasm plugins.
+- [synra-core — Architecture](https://projects.imba97.dev/projects/synra-core/architecture): Trace a plugin action through a Synra host and the Rust runtime.
+- [synra-core — FAQ](https://projects.imba97.dev/projects/synra-core/faq): Check version compatibility and diagnose a plugin that builds but fails on a host.
+- [synra-core — Getting started](https://projects.imba97.dev/projects/synra-core/getting-started): Build, verify and package a native Rust/Wasm plugin with the Synra authoring CLI.
+## 中文文档
+- [synra-core — 总览](https://projects.imba97.dev/zh/projects/synra-core/): 为 Synra 宿主提供设备配对、文件传输和 Wasm 插件授权的 Rust 内核与开发工具。
+- [synra-core — 架构](https://projects.imba97.dev/zh/projects/synra-core/architecture): 一次插件操作如何经过 Synra 宿主与 Rust 运行时。
+- [synra-core — 常见问题](https://projects.imba97.dev/zh/projects/synra-core/faq): 检查 SDK 版本和宿主支持范围，定位插件构建成功却无法加载的原因。
+- [synra-core — 快速开始](https://projects.imba97.dev/zh/projects/synra-core/getting-started): 用 Synra 插件 CLI 创建、校验和打包原生 Rust/Wasm 插件。

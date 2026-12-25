@@ -28,8 +28,10 @@ import { VPButton } from 'vitepress/theme'
 - [Inspect device logs](/projects/flash-debug/getting-started) or [share a local preview](/projects/flash-nexus/getting-started).
 - [Build a Bilibili Toy app](/projects/bilibili-toy-starter/) or [use the SDK in an existing page](/projects/bilibili-toy/).
 - [Turn a public repository into a WeChat draft](/projects/draft-flow/getting-started) and review it locally.
+- [Transfer a file between devices](/projects/synra/getting-started) or [share a folder in a browser](/projects/flash-share/).
+- [Prepare a remote Linux machine](/projects/hobo/getting-started) and review changes before deploying.
 
-Browse [all projects](/projects/) for setup instructions, architecture and FAQs. Local experiments are labeled separately from released features.
+[Explore six guides by task](/guide/topics) or browse [all projects](/projects/) for setup instructions, architecture and FAQs. Local experiments are labeled separately from released features.
 
 ## Language and indexes
 

@@ -4,6 +4,7 @@ description: Mail Peon is a Chrome and Firefox Manifest V3 extension that surfac
 project: mail-peon
 type: project
 lang: en
+updated: 2026-12-26
 ---
 
 # Mail Peon
@@ -51,6 +52,7 @@ Mail Peon remains an assistant around an existing mailbox. It does not send mail
 
 - [Getting started](/projects/mail-peon/getting-started) — build the extension and connect Gmail or IMAP.
 - [Architecture](/projects/mail-peon/architecture) — see the MV3 service worker, relay, UI, and storage boundaries.
+- [Peon Hall](/projects/peon-hall/) manages the desktop service. [Peon Burrow](/projects/peon-burrow/) relays IMAP traffic and listens for IDLE notifications.
 - [Reference](/projects/mail-peon/reference) — modes, settings, providers, and message lifecycle terms.
 - [Privacy and security](/projects/mail-peon/privacy) — local data, AI input, credentials, and relay trust.
 - [Providers and sync](/projects/mail-peon/providers-and-sync) — Gmail, IMAP, cursors, and incremental fetch behavior.

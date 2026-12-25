@@ -4,7 +4,7 @@
 Canonical project page: https://projects.imba97.dev/projects/mail-peon/
 GitHub: https://github.com/mail-peon/mail-peon
 Status: documented
-Last verified: 2026-12-25
+Last verified: 2026-12-26
 ## English documentation
 - [Mail Peon — local-first AI mail assistant](https://projects.imba97.dev/projects/mail-peon/): Mail Peon is a Chrome and Firefox Manifest V3 extension that surfaces important mail and auto-copies verification codes.
 - [Mail Peon architecture — MV3, relay, AI, and IndexedDB](https://projects.imba97.dev/projects/mail-peon/architecture): Mail Peon separates the MV3 background service worker, browser UI, local relay, content script, AI providers, and IndexedDB storage.

@@ -29,6 +29,7 @@ const pageLabels = {
     architecture: 'Architecture',
     reference: 'Reference',
     'plugin-authoring': 'Plugin authoring',
+    plugins: 'Plugin guide',
     'design-decisions': 'Design decisions',
     troubleshooting: 'Troubleshooting',
     privacy: 'Privacy and security',
@@ -43,6 +44,7 @@ const pageLabels = {
     architecture: '架构',
     reference: '参考手册',
     'plugin-authoring': '插件开发',
+    plugins: '常用插件',
     'design-decisions': '设计决策',
     troubleshooting: '故障排查',
     privacy: '隐私与安全',
@@ -91,6 +93,7 @@ const projectMeta = new Map(projectCandidates.map(project => [project.id, {
 const enSidebar = [
   { text: 'Projects', items: [
     { text: 'All projects', link: '/projects/' },
+    { text: 'Projects by task', link: '/guide/topics' },
     ...projectGroupsEn
   ] },
   { text: 'Site guide', items: [
@@ -102,6 +105,7 @@ const enSidebar = [
 const zhSidebar = [
   { text: '项目', items: [
     { text: '全部项目', link: '/zh/projects/' },
+    { text: '项目专题', link: '/zh/guide/topics' },
     ...projectGroupsZh
   ] },
   { text: '站点说明', items: [

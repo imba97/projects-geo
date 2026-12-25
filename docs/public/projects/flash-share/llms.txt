@@ -1,0 +1,17 @@
+﻿# Flash Share
+> Share a local file or directory through a browser with previews, ZIP downloads and optional uploads.
+> 通过浏览器分享本地文件或目录，支持在线预览、ZIP 下载和可选上传。
+Canonical project page: https://projects.imba97.dev/projects/flash-share/
+GitHub: https://github.com/flash-share/flash-share
+Status: documented
+Last verified: 2026-12-26
+## English documentation
+- [Flash Share — Overview](https://projects.imba97.dev/projects/flash-share/): Share a local file or directory through a browser with previews, ZIP downloads and optional uploads.
+- [Flash Share — Architecture](https://projects.imba97.dev/projects/flash-share/architecture): How the local server, browser client and Cloudflare Tunnel handle a shared directory.
+- [Flash Share — FAQ](https://projects.imba97.dev/projects/flash-share/faq): Diagnose missing links and check the scope of a Flash Share session.
+- [Flash Share — Getting started](https://projects.imba97.dev/projects/flash-share/getting-started): Check a local file in the browser before creating a public sharing link.
+## 中文文档
+- [Flash Share — 总览](https://projects.imba97.dev/zh/projects/flash-share/): 通过浏览器分享本地文件或目录，支持在线预览、ZIP 下载和可选上传。
+- [Flash Share — 架构](https://projects.imba97.dev/zh/projects/flash-share/architecture): 本地服务、浏览器客户端和 Cloudflare Tunnel 如何提供目录访问。
+- [Flash Share — 常见问题](https://projects.imba97.dev/zh/projects/flash-share/faq): 排查外部无法访问的原因，检查 Flash Share 的文件分享范围。
+- [Flash Share — 快速开始](https://projects.imba97.dev/zh/projects/flash-share/getting-started): 先在本机浏览器检查文件，再生成公开分享链接。

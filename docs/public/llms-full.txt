@@ -1,6 +1,6 @@
 ﻿# Imba97 Projects — full Markdown dump
 
-Generated: 2026-12-25T15:45:53.557Z
+Generated: 2026-12-25T16:24:20.808Z
 
 ## Site documentation
 
@@ -34,8 +34,10 @@ import { VPButton } from 'vitepress/theme'
 - [Inspect device logs](/projects/flash-debug/getting-started) or [share a local preview](/projects/flash-nexus/getting-started).
 - [Build a Bilibili Toy app](/projects/bilibili-toy-starter/) or [use the SDK in an existing page](/projects/bilibili-toy/).
 - [Turn a public repository into a WeChat draft](/projects/draft-flow/getting-started) and review it locally.
+- [Transfer a file between devices](/projects/synra/getting-started) or [share a folder in a browser](/projects/flash-share/).
+- [Prepare a remote Linux machine](/projects/hobo/getting-started) and review changes before deploying.
 
-Browse [all projects](/projects/) for setup instructions, architecture and FAQs. Local experiments are labeled separately from released features.
+[Explore six guides by task](/guide/topics) or browse [all projects](/projects/) for setup instructions, architecture and FAQs. Local experiments are labeled separately from released features.
 
 ## Language and indexes
 
@@ -77,6 +79,8 @@ The projects on this site cover several independent areas:
 - Developer infrastructure, build plugins, and runtime utilities such as [flash-tunnel](/projects/flash-tunnel/), [ext-kit](/projects/ext-kit/), and [unplugin-build-stamp](/projects/unplugin-build-stamp/).
 
 Each project has its own scope, repository, runtime boundary, and documentation set. The author relationship identifies who maintains or explores the project; it does not merge the projects into one product.
+
+Several projects live in GitHub organizations. Follow [Synra](/projects/synra/), [Hobo](/projects/hobo/) and [Flash Share](/projects/flash-share/) to their source repositories, or [explore projects by task](/guide/topics).
 
 ## Source and maintenance
 
@@ -131,6 +135,49 @@ Register each project once in `scripts/projects/`. Supply an overview, getting s
 
 Run `pnpm generate:project-pages`, `pnpm generate:geo`, `pnpm check:geo` and `pnpm build`. Only directory indexes end in a slash. The same path is used for canonical links, translations, discovery files and the sitemap.
 
+# Projects by task
+
+URL: https://projects.imba97.dev/guide/topics
+Language: en
+Project: site
+Description: Choose tools for sharing, device collaboration, development, Bilibili Toy, coding agents and mail sync.
+
+# Projects by task
+
+## Flash tools for sharing and debugging {#flash}
+
+| What do you have? | Where to start |
+| --- | --- |
+| A file or directory | [Flash Share](/projects/flash-share/getting-started) serves browser previews and downloads. |
+| A running application | [Flash Nexus](/projects/flash-nexus/) creates a temporary or named preview URL. |
+| A domain and tunnel to manage | [Flash Tunnel](/projects/flash-tunnel/) forwards requests and [Flash DNS](/projects/flash-dns/) manages records. |
+| Mobile or server logs | [Flash Debug](/projects/flash-debug/) collects events from devices, [Flutter](/projects/flash-debug-flutter-sdk/) and [Nitro](/projects/nitro-flash-debug/). |
+
+## Synra device collaboration {#synra}
+
+[Pair a phone and a computer](/projects/synra/getting-started), then choose the [base plugin, Hotkey or Touchpad](/projects/synra/). For a custom action, follow the [synra-core packaging example](/projects/synra-core/getting-started).
+
+## Development and release tools {#tools}
+
+Prepare a remote Linux machine with [Hobo](/projects/hobo/) and manage snippets and environment stores with [initx plugins](/projects/initx/plugins). When switching projects, let [pmpx](/projects/pmpx/) select a package manager. Before a release, use [ci-kit](/projects/ci-kit/getting-started) to draft notes from Git history.
+
+## Bilibili Toy development {#toy}
+
+Start a new project with the [Starter check-in example](/projects/bilibili-toy-starter/). Add the [SDK](/projects/bilibili-toy/) to an existing page for cloud saves, rankings and playback. Check the [preview and review requirements](/projects/bilibili-toy-starter/faq) before submitting an update.
+
+## AI assistants and skills {#skills}
+
+- Use [Flash Debug skills](https://github.com/flash-debug-js/skills) to help an agent [send application logs](/projects/flash-debug/getting-started).
+- Use [Flash Share skills](https://github.com/flash-share/skills) to select files. Confirm the folder contents before creating a [public link](/projects/flash-share/).
+- Use [Hobo skills](https://github.com/hobo-rs/skills) to prepare a development machine. Review the [remote diff](/projects/hobo/getting-started) before deployment.
+- [Draft Flow](/projects/draft-flow/) turns public projects and blog posts into WeChat drafts with local previews and review steps.
+
+## Mail Peon account sync {#mail}
+
+[Mail Peon](/projects/mail-peon/getting-started) connects to Gmail via OAuth. For IMAP, run [Peon Burrow](/projects/peon-burrow/) as the local relay and use [Peon Hall](/projects/peon-hall/) to check it and manage autostart.
+
+[Browse all projects](/projects/)
+
 # Projects — Imba97 Projects
 
 URL: https://projects.imba97.dev/projects/
@@ -142,16 +189,19 @@ Description: Find examples, setup instructions, architecture and answers by proj
 
 Find examples, setup instructions, architecture and answers by project.
 
+[Explore six guides by task](/guide/topics)
+
 ## All projects
 
 - [bigseek](/projects/bigseek/) — A CJK-aware bigram full-text index with a native builder and WebAssembly query runtime.
 - [bigseek-js](/projects/bigseek-js/) — The bigseek npm package queries Bigseek indexes in the browser using WebAssembly, with an optional MiniSearch fallback.
 - [bilibili-toy](/projects/bilibili-toy/) — A TypeScript wrapper for the Bilibili Toy JavaScript SDK with typed calls, event subscriptions and local mocks.
-- [bilibili-toy-starter](/projects/bilibili-toy-starter/) — A Vue 3 and Vite starter for Bilibili Toy with login, daily check-ins, leaderboards and automated review submissions.
+- [bilibili-toy-starter](/projects/bilibili-toy-starter/) — A Vue 3 and Vite starter for Bilibili Toy with login, check-in cards, leaderboards and automated review submissions.
 - [btools-vitesse](/projects/btools-vitesse/) — A Bilibili-focused browser enhancement extension built around the Vitesse web extension stack.
 - [Btools-vue](/projects/btools-vue/) — A Vue-based rewrite of the Btools browser extension.
 - [cargo-bumpp](/projects/cargo-bumpp/) — An interactive, zero-dependency release version bumping tool for Cargo projects.
 - [charbi-font](/projects/charbi-font/) — The @uiron/charbi package scans source text and builds smaller Chinese fonts from the characters in use.
+- [ci-kit](/projects/ci-kit/) — CLI and libraries for changelogs, releases, GitLab packages and AI tasks in CI pipelines.
 - [crate-plugin-kit](/projects/crate-plugin-kit/) — A Cargo-based plugin system that installs cdylib plugins from crates.io and loads them at runtime.
 - [cross-craft](/projects/cross-craft/) — A Vite+ monorepo starter for Web, Capacitor, and Electron applications.
 - [Draft Flow](/projects/draft-flow/) — Draft Flow turns public repositories and blog posts into illustrated drafts for WeChat Official Accounts.
@@ -160,6 +210,7 @@ Find examples, setup instructions, architecture and answers by project.
 - [Flash Debug Flutter SDK](/projects/flash-debug-flutter-sdk/) — The flash_debug package for sending structured Dart and Flutter logs to Flash Debug.
 - [flash-dns](/projects/flash-dns/) — A CLI and SDK for naming, planning, and managing DNS records with explicit ownership.
 - [flash-nexus](/projects/flash-nexus/) — A CLI and SDK that coordinate local servers, Cloudflare tunnels, and DNS records for shareable previews.
+- [Flash Share](/projects/flash-share/) — Share a local file or directory through a browser with previews, ZIP downloads and optional uploads.
 - [flash-tunnel](/projects/flash-tunnel/) — A Cloudflare Tunnel CLI and SDK for forwarding traffic to a local service.
 - [flash-tunnel-docs](/projects/flash-tunnel-docs/) — The bilingual documentation site for flash-nexus, flash-tunnel, and flash-dns.
 - [fs-ctx](/projects/fs-ctx/) — A Node.js library for sharing reactive state across processes through files.
@@ -167,6 +218,7 @@ Find examples, setup instructions, architecture and answers by project.
 - [h2l-ranking-web](/projects/h2l-ranking-web/) — A browser app for dragging local images or images from URLs into ranked tiers and saving the board locally.
 - [Harbor](/projects/harbor/) — Harbor plans Cargo workspace releases, checks tags and publishes crates in dependency order.
 - [hexo-unocss](/projects/hexo-unocss/) — UnoCSS support for writing Hexo articles with utility classes.
+- [Hobo](/projects/hobo/) — Configure Git on remote Linux machines and forward local SSH, GPG and proxy connections without copying private keys.
 - [initx](/projects/initx/) — A plugin-powered scripting engine for repeatable developer tasks.
 - [lodash-imports](/projects/lodash-imports/) — Options for automatically importing Lodash APIs in an unplugin-auto-import setup.
 - [Mail Peon](/projects/mail-peon/) — A local-first AI mail assistant for important mail and verification codes.
@@ -177,14 +229,18 @@ Find examples, setup instructions, architecture and answers by project.
 - [npm-plugin-kit](/projects/npm-plugin-kit/) — A simple npm-based plugin system for installing and loading JavaScript or TypeScript capabilities.
 - [Offer Hunter](/projects/offer-hunter/) — An AI browser extension that matches resumes to job descriptions and generates tailored outreach when the fit is high.
 - [ontograph-cli](/projects/ontograph-cli/) — An entity-relationship knowledge graph CLI for adding entities, relating them, and querying the graph.
+- [Peon Burrow](/projects/peon-burrow/) — A local WebSocket to TCP/TLS relay with IMAP IDLE monitoring for Mail Peon and a standalone Rust CLI.
+- [Peon Hall](/projects/peon-hall/) — A desktop manager for installing, starting and diagnosing the Mail Peon IMAP relay.
 - [PicGo FTP uploader](/projects/picgo-plugin-ftp-uploader/) — A PicGo uploader plugin for sending images through FTP.
 - [PicGo SFTP uploader](/projects/picgo-plugin-sftp-uploader/) — A PicGo uploader plugin for sending images through SFTP.
+- [pmpx](/projects/pmpx/) — A CLI that selects a package manager from project files and delegates installs, builds and tests through plugins.
 - [qmd-server](/projects/qmd-server/) — A local H3 prototype for querying an existing qmd index over HTTP. No public source revision is available.
 - [simple-sftp-uploader](/projects/simple-sftp-uploader/) — A bundler-agnostic plugin for uploading a project dist directory to a remote server over SFTP.
 - [Sonar](/projects/sonar/) — Sonar is a HarmonyOS music player for Navidrome and other SonicAPI or Subsonic servers, with offline downloads and automatic address selection.
 - [Spotlight](/projects/spotlight/) — Spotlight lets an AI assistant highlight a clickable region on a Windows desktop and guide users through a sequence of steps.
 - [stagetty](/projects/stagetty/) — A TTY stage renderer with rolling log output for CLI tools.
-- [Synra](/projects/synra/) — Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.
+- [Synra](/projects/synra/) — Pair devices on a trusted LAN and use native plugins to exchange files, send text and control desktop shortcuts.
+- [synra-core](/projects/synra-core/) — Rust libraries and tools for Synra hosts, device pairing, file transfers and permissioned Wasm plugins.
 - [Triggerix](/projects/triggerix/) — Triggerix defines, validates, edits and runs event-condition-action rules as data.
 - [uni-routefinity](/projects/uni-routefinity/) — Infinite logical history with a bounded page stack for uni-app routing.
 - [uno-colors](/projects/uno-colors/) — A generator for UnoCSS color gradients.
@@ -208,8 +264,10 @@ Description: Imba97 项目文档索引，提供适合搜索与 AI 引用的结�
 - [查看设备日志](/zh/projects/flash-debug/getting-started)，或[分享本地服务的预览地址](/zh/projects/flash-nexus/getting-started)。
 - [搭建哔哩哔哩 Toy 应用](/zh/projects/bilibili-toy-starter/)，或[将 SDK 接入现有页面](/zh/projects/bilibili-toy/)。
 - [将公开仓库整理成公众号草稿](/zh/projects/draft-flow/getting-started)，在本地预览与审核。
+- [在手机和电脑间传文件](/zh/projects/synra/getting-started)，或[用浏览器分享文件夹](/zh/projects/flash-share/)。
+- [配置远端 Linux 开发机](/zh/projects/hobo/getting-started)，在部署前检查差异。
 
-浏览[全部项目](/zh/projects/)，查找上手步骤、架构与常见问题。尚未发布的本地实验功能会单独标注。
+[按任务浏览六个专题](/zh/guide/topics)，或浏览[全部项目](/zh/projects/)，查找上手步骤、架构与常见问题。尚未发布的本地实验功能会单独标注。
 
 ## 语言与索引
 
@@ -251,6 +309,8 @@ Description: imba97（imba久期）是一名以前端开发为主的独立开源
 - 开发者基础设施、构建插件和运行时工具，例如 [flash-tunnel](/zh/projects/flash-tunnel/)、[ext-kit](/zh/projects/ext-kit/) 和 [unplugin-build-stamp](/zh/projects/unplugin-build-stamp/)。
 
 每个项目都有自己的范围、仓库、运行边界和文档集合。作者关系只说明维护者或探索者，不把这些项目合并成一个产品。
+
+这些项目也分布在多个 GitHub 组织中。可以从 [Synra](/zh/projects/synra/)、[Hobo](/zh/projects/hobo/) 和 [Flash Share](/zh/projects/flash-share/) 查看对应的源码与协作方式，或[按任务探索项目](/zh/guide/topics)。
 
 ## 来源与维护
 
@@ -305,6 +365,49 @@ CI 中可以执行 `pnpm check:geo`，校验现有 `summary.json` 和 `llms.txt`
 
 依次运行 `pnpm generate:project-pages`、`pnpm generate:geo`、`pnpm check:geo` 和 `pnpm build`。只有目录首页地址以斜杠结尾。规范链接、语言版本、机器索引和站点地图共用同一套路径规则。
 
+# 项目专题 — 按任务选择工具
+
+URL: https://projects.imba97.dev/zh/guide/topics
+Language: zh-CN
+Project: site
+Description: 从文件分享、跨设备协作、开发环境、Bilibili Toy、编程助手和邮箱同步六个场景找到合适的项目。
+
+# 按任务选择工具
+
+## Flash 系列 · 分享与调试 {#flash}
+
+| 手头有什么？ | 从哪里开始？ |
+| --- | --- |
+| 文件或目录 | [Flash Share](/zh/projects/flash-share/getting-started) 提供浏览器预览和下载。 |
+| 本地运行的应用 | [Flash Nexus](/zh/projects/flash-nexus/) 生成临时或固定的预览地址。 |
+| 自己管理的域名和隧道 | [Flash Tunnel](/zh/projects/flash-tunnel/) 转发请求，[Flash DNS](/zh/projects/flash-dns/) 管理记录。 |
+| 手机或服务端日志 | [Flash Debug](/zh/projects/flash-debug/) 汇集日志，可接入 [Flutter](/zh/projects/flash-debug-flutter-sdk/) 和 [Nitro](/zh/projects/nitro-flash-debug/)。 |
+
+## Synra · 跨设备协作 {#synra}
+
+先[配对手机和电脑](/zh/projects/synra/getting-started)，再按任务选择[基础插件、Hotkey 或 Touchpad](/zh/projects/synra/)。编写自己的插件时，从 [synra-core 的打包示例](/zh/projects/synra-core/getting-started)开始。
+
+## 开发环境与工程效率 {#tools}
+
+用 [Hobo](/zh/projects/hobo/) 准备远端 Linux 开发机，用 [initx 插件](/zh/projects/initx/plugins)管理片段和环境变量。切换仓库时让 [pmpx](/zh/projects/pmpx/) 选择包管理器，发布前用 [ci-kit](/zh/projects/ci-kit/getting-started) 从 Git 历史生成变更日志。
+
+## Bilibili Toy · 从示例到送审 {#toy}
+
+新项目从 [Starter 签到示例](/zh/projects/bilibili-toy-starter/) 开始。已有页面通过 [SDK](/zh/projects/bilibili-toy/) 调用存档、榜单和播放器接口。准备提交更新时，核对[预览环境和送审条件](/zh/projects/bilibili-toy-starter/faq)。
+
+## AI 助手与技能 {#skills}
+
+- [Flash Debug 技能](https://github.com/flash-debug-js/skills)帮助助手接入[日志上报](/zh/projects/flash-debug/getting-started)。
+- [Flash Share 技能](https://github.com/flash-share/skills)帮助选择文件。创建[分享链接](/zh/projects/flash-share/)前先核对目录范围。
+- [Hobo 技能](https://github.com/hobo-rs/skills)辅助配置开发机。应用变更前查看[远端差异](/zh/projects/hobo/getting-started)。
+- [Draft Flow](/zh/projects/draft-flow/) 将公开项目与博客整理成公众号草稿，支持本地预览和审核。
+
+## Mail Peon · 邮箱同步 {#mail}
+
+[Mail Peon](/zh/projects/mail-peon/getting-started) 通过 OAuth 连接 Gmail。接入 IMAP 时，用 [Peon Burrow](/zh/projects/peon-burrow/) 维持本机中继，用 [Peon Hall](/zh/projects/peon-hall/) 查看状态和管理自启动。
+
+[查看全部项目](/zh/projects/)
+
 # 项目 — Imba97 Projects
 
 URL: https://projects.imba97.dev/zh/projects/
@@ -316,16 +419,19 @@ Description: 按项目查找使用场景、上手步骤、架构和常见问题�
 
 按项目查找使用场景、上手步骤、架构和常见问题。
 
+[按使用场景浏览六个专题](/zh/guide/topics)
+
 ## 全部项目
 
 - [bigseek](/zh/projects/bigseek/) — 面向中日韩文本的二元组全文索引，包含原生构建器和 WebAssembly 查询运行时。
 - [bigseek-js](/zh/projects/bigseek-js/) — 浏览器端的 bigseek npm 包通过 WebAssembly 查询 Bigseek 索引，可选用 MiniSearch 回退。
 - [bilibili-toy](/zh/projects/bilibili-toy/) — Bilibili Toy 官方 JavaScript SDK 的 TypeScript 封装，支持类型检查、事件订阅和本地模拟。
-- [bilibili-toy-starter](/zh/projects/bilibili-toy-starter/) — 基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、每日签到、排行榜和自动送审流程。
+- [bilibili-toy-starter](/zh/projects/bilibili-toy-starter/) — 基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、签到分享、排行榜和自动送审流程。
 - [btools-vitesse](/zh/projects/btools-vitesse/) — 基于 Vitesse WebExtension 技术栈、面向哔哩哔哩的浏览器增强扩展。
 - [Btools-vue](/zh/projects/btools-vue/) — Btools 浏览器扩展的 Vue 重构版本。
 - [cargo-bumpp](/zh/projects/cargo-bumpp/) — 为 Cargo 项目交互式更新版本号的零依赖工具。
 - [charbi-font](/zh/projects/charbi-font/) — @uiron/charbi 扫描源码中使用的字符，按需生成精简的中文字体。
+- [ci-kit](/zh/projects/ci-kit/) — 用 CLI 和独立模块在 CI 中生成变更日志、管理发布与 GitLab 制品、调用 AI 服务。
 - [crate-plugin-kit](/zh/projects/crate-plugin-kit/) — 基于 Cargo 的插件系统，可从 crates.io 安装 cdylib 插件并在运行时加载。
 - [cross-craft](/zh/projects/cross-craft/) — 基于 Vite+ 的跨端项目脚手架，在同一仓库开发 Web、Capacitor 和 Electron 应用。
 - [Draft Flow](/zh/projects/draft-flow/) — Draft Flow 根据公开仓库和博客文章选题、查证、撰稿和配图，生成微信公众号草稿。
@@ -334,6 +440,7 @@ Description: 按项目查找使用场景、上手步骤、架构和常见问题�
 - [Flash Debug Flutter SDK](/zh/projects/flash-debug-flutter-sdk/) — 通过 flash_debug 包将 Flutter 和 Dart 的结构化日志发送到 Flash Debug。
 - [flash-dns](/zh/projects/flash-dns/) — 支持域名命名、变更预览和记录归属校验的 DNS 管理 CLI 与 SDK。
 - [flash-nexus](/zh/projects/flash-nexus/) — 通过 CLI 或 SDK 协调本地服务、Cloudflare 隧道和 DNS 记录，生成可分享的预览地址。
+- [Flash Share](/zh/projects/flash-share/) — 通过浏览器分享本地文件或目录，支持在线预览、ZIP 下载和可选上传。
 - [flash-tunnel](/zh/projects/flash-tunnel/) — 通过 Cloudflare Tunnel 将公网流量转发到本地服务的 CLI 与 SDK。
 - [flash-tunnel-docs](/zh/projects/flash-tunnel-docs/) — 面向 flash-nexus、flash-tunnel 和 flash-dns 的中英文文档站。
 - [fs-ctx](/zh/projects/fs-ctx/) — 用于跨进程共享数据的响应式文件系统上下文库。
@@ -341,6 +448,7 @@ Description: 按项目查找使用场景、上手步骤、架构和常见问题�
 - [h2l-ranking-web](/zh/projects/h2l-ranking-web/) — 将本地图片或网络图片拖到不同等级、在浏览器中保存结果的排行应用。
 - [Harbor](/zh/projects/harbor/) — Harbor 按依赖顺序编排 Cargo 工作区的发布，支持标签预检和中断后续发。
 - [hexo-unocss](/zh/projects/hexo-unocss/) — 让 Hexo 文章可以使用 UnoCSS 工具类。
+- [Hobo](/zh/projects/hobo/) — 在远端 Linux 配置 Git，转发本地 SSH、GPG 代理和网络代理，私钥留在本机。
 - [initx](/zh/projects/initx/) — 通过插件执行常用开发任务的 Node.js 脚本引擎。
 - [lodash-imports](/zh/projects/lodash-imports/) — 为 unplugin-auto-import 提供 Lodash 自动导入配置。
 - [Mail Peon](/zh/projects/mail-peon/) — 面向 Chrome 与 Firefox 的本地优先 AI 邮件助手，提取验证码并整理重要邮件。
@@ -351,14 +459,18 @@ Description: 按项目查找使用场景、上手步骤、架构和常见问题�
 - [npm-plugin-kit](/zh/projects/npm-plugin-kit/) — 简单的 npm 插件系统，用于安装和加载 JavaScript 或 TypeScript 能力。
 - [Offer Hunter](/zh/projects/offer-hunter/) — AI 浏览器扩展，用于分析简历与岗位 JD 的匹配度，并在匹配度高时生成定制打招呼语。
 - [ontograph-cli](/zh/projects/ontograph-cli/) — 实体关系知识图谱 CLI，用于添加实体、建立关系并查询图谱。
+- [Peon Burrow](/zh/projects/peon-burrow/) — 为 Mail Peon 提供本机 WebSocket 到 TCP/TLS 转发与 IMAP IDLE 监听的 Rust 服务和 CLI。
+- [Peon Hall](/zh/projects/peon-hall/) — 用于安装、启停和诊断 Mail Peon 本机 IMAP 中继服务的桌面管理器。
 - [PicGo FTP uploader](/zh/projects/picgo-plugin-ftp-uploader/) — 通过 FTP 上传图片的 PicGo 插件。
 - [PicGo SFTP uploader](/zh/projects/picgo-plugin-sftp-uploader/) — 通过 SFTP 上传图片的 PicGo 插件。
+- [pmpx](/zh/projects/pmpx/) — 根据项目文件选择包管理器，通过插件统一安装依赖、构建和测试命令的 CLI。
 - [qmd-server](/zh/projects/qmd-server/) — 通过 HTTP 查询已有 qmd 索引的本地 H3 原型，尚无可核验的公开源码版本。
 - [simple-sftp-uploader](/zh/projects/simple-sftp-uploader/) — 适配多种打包工具，通过 SFTP 将构建目录上传到远端服务器。
 - [Sonar](/zh/projects/sonar/) — Sonar 是连接 Navidrome 等 SonicAPI 或 Subsonic 服务器的鸿蒙音乐播放器，支持离线下载和多地址自动切换。
 - [Spotlight](/zh/projects/spotlight/) — Spotlight 让 AI 助手在 Windows 桌面上高亮可点击区域，逐步引导用户操作。
 - [stagetty](/zh/projects/stagetty/) — 在命令行中分阶段展示进度和滚动日志的终端渲染器。
-- [Synra](/zh/projects/synra/) — Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。
+- [Synra](/zh/projects/synra/) — 在可信局域网内配对设备，通过原生插件传文件、互发文字或控制电脑快捷键。
+- [synra-core](/zh/projects/synra-core/) — 为 Synra 宿主提供设备配对、文件传输和 Wasm 插件授权的 Rust 内核与开发工具。
 - [Triggerix](/zh/projects/triggerix/) — Triggerix 将事件、条件和动作组合成可校验、编辑和执行的规则。
 - [uni-routefinity](/zh/projects/uni-routefinity/) — 为 uni-app 提供无限逻辑历史与有界页面栈的路由工具。
 - [uno-colors](/zh/projects/uno-colors/) — UnoCSS 颜色渐变生成器。
@@ -884,6 +996,8 @@ if (await toy.isSupport('getRankInfo')) {
 
 `total` counts all participants even if you limit the returned rows. For an older host, use `rank.list()` if available. In a regular browser, use the starter’s demo data to test the UI.
 
+[Starter v1.4.0](/projects/bilibili-toy-starter/getting-started) shows the total participant count and shares a check-in image.
+
 [Overview](/projects/bilibili-toy/) · [Architecture](/projects/bilibili-toy/architecture) · [FAQ](/projects/bilibili-toy/faq) · [Source](https://github.com/imba97/bilibili-toy)
 
 # bilibili-toy — 总览
@@ -987,6 +1101,8 @@ if (await toy.isSupport('getRankInfo')) {
 
 `total` 表示全部参与人数，不受返回条数限制。旧宿主可在支持时回退到 `rank.list()`。在普通浏览器里调试界面时，可先用脚手架的示例数据。
 
+[Starter v1.4.0](/zh/projects/bilibili-toy-starter/getting-started) 演示如何显示榜单总人数并分享签到图片。
+
 [总览](/zh/projects/bilibili-toy/) · [架构](/zh/projects/bilibili-toy/architecture) · [常见问题](/zh/projects/bilibili-toy/faq) · [源码](https://github.com/imba97/bilibili-toy)
 
 ---
@@ -998,7 +1114,7 @@ if (await toy.isSupport('getRankInfo')) {
 URL: https://projects.imba97.dev/projects/bilibili-toy-starter/
 Language: en
 Project: bilibili-toy-starter
-Description: Build a Vue 3 Toy app with login, daily check-ins, cloud saves, a leaderboard and a tag-triggered review workflow.
+Description: Build a Vue 3 Toy app with login, daily check-ins, cloud saves, share cards, a leaderboard and a tag-triggered review workflow.
 
 # bilibili-toy-starter
 
@@ -1008,7 +1124,7 @@ This Vue 3 and Vite starter demonstrates a complete Bilibili Toy workflow. A use
 - Use the platform SDK in the production Toy container.
 - Test with Vitest and check the source with ESLint and vue-tsc.
 
-[Starter 1.3.0](https://github.com/imba97/bilibili-toy-starter/tree/v1.3.0) uses the 0.2 series of [bilibili-toy](/projects/bilibili-toy/). Check the dependency before using methods introduced in SDK 0.3.0.
+[Starter v1.4.0](https://github.com/imba97/bilibili-toy-starter/tree/v1.4.0) depends on [bilibili-toy](/projects/bilibili-toy/) `^0.3.0`. After login, the app shows your nickname and Bilibili level. The leaderboard includes a participant count. Checking in unlocks a share card with the date and cumulative days.
 
 [Getting started](/projects/bilibili-toy-starter/getting-started) · [Architecture](/projects/bilibili-toy-starter/architecture) · [FAQ](/projects/bilibili-toy-starter/faq) · [Source](https://github.com/imba97/bilibili-toy-starter)
 
@@ -1028,6 +1144,8 @@ Description: How the starter connects Vue routes, mock data, Toy cloud saves and
 3. On a valid check-in, update the saved count and submit the score to the leaderboard.
 
 The handlers in `src/mock/` provide browser data during development and previews. In the production container the same views call the Toy platform. Hiding your own entry changes a display preference while keeping the platform score.
+
+`useRankStore` tracks entries and the total participant count. `CheckinShare.vue` uses `src/composables/checkinCard.ts` to render an image, then chooses native sharing or image saving for the current host.
 
 [Overview](/projects/bilibili-toy-starter/) · [Getting started](/projects/bilibili-toy-starter/getting-started) · [FAQ](/projects/bilibili-toy-starter/faq) · [Source](https://github.com/imba97/bilibili-toy-starter)
 
@@ -1051,6 +1169,10 @@ The [release workflow](https://github.com/imba97/bilibili-toy-starter/blob/main/
 ## What happens when I push a version tag?
 
 With repository secrets `TOY_ID` and `TOY_SESSION_TOKEN` configured, a `v*` tag starts tests and a build, then submits the update for platform review. Keep the deployment token in CI. Publication depends on the review result.
+
+## How do I renew a deployment token?
+
+The v1.4.0 workflow uses Toy CLI v0.9.2. After login, run `toy token create <toy-id>` for the same Toy and update the repository secret `TOY_SESSION_TOKEN`. Rotate it before the default 30-day lifetime expires.
 
 [Overview](/projects/bilibili-toy-starter/) · [Getting started](/projects/bilibili-toy-starter/getting-started) · [Architecture](/projects/bilibili-toy-starter/architecture) · [Source](https://github.com/imba97/bilibili-toy-starter)
 
@@ -1084,6 +1206,12 @@ pnpm build
 
 These commands produce a local `dist/` directory. Review submission is a separate operation.
 
+## Check sharing and preview an update
+
+After checking in, open the share card and verify its date and total. Web and preview sessions can save the image. The production Bilibili app opens the native share panel.
+
+Update an existing CLI with `toy upgrade`. For a new Toy, use `pnpm toy:login` and `pnpm toy:publish`. For an existing Toy run `pnpm toy:update <id>` with its ID and inspect the returned `preview_url`.
+
 [Overview](/projects/bilibili-toy-starter/) · [Architecture](/projects/bilibili-toy-starter/architecture) · [FAQ](/projects/bilibili-toy-starter/faq) · [Source](https://github.com/imba97/bilibili-toy-starter)
 
 # bilibili-toy-starter — 总览
@@ -1091,7 +1219,7 @@ These commands produce a local `dist/` directory. Review submission is a separat
 URL: https://projects.imba97.dev/zh/projects/bilibili-toy-starter/
 Language: zh-CN
 Project: bilibili-toy-starter
-Description: 基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日签到、云存档、排行榜和标签自动送审。
+Description: 基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日签到、云存档、排行榜、签到分享和标签自动送审。
 
 # bilibili-toy-starter
 
@@ -1101,7 +1229,7 @@ Description: 基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日�
 - 正式 Toy 容器调用平台 SDK。
 - 通过 Vitest 测试，使用 ESLint 与 vue-tsc 检查源码。
 
-[脚手架 1.3.0](https://github.com/imba97/bilibili-toy-starter/tree/v1.3.0) 依赖 [bilibili-toy](/zh/projects/bilibili-toy/) 的 0.2 系列。使用 SDK 0.3.0 新增方法前，请先核对依赖版本。
+[脚手架 v1.4.0](https://github.com/imba97/bilibili-toy-starter/tree/v1.4.0) 依赖 [bilibili-toy](/zh/projects/bilibili-toy/) `^0.3.0`。登录后可以查看昵称和 B 站等级，榜单显示参与人数。当天签到后可生成包含日期和累计天数的分享卡片。
 
 [快速开始](/zh/projects/bilibili-toy-starter/getting-started) · [架构](/zh/projects/bilibili-toy-starter/architecture) · [常见问题](/zh/projects/bilibili-toy-starter/faq) · [源码](https://github.com/imba97/bilibili-toy-starter)
 
@@ -1121,6 +1249,8 @@ Description: 脚手架如何连接 Vue 路由、模拟数据、Toy 云存档与�
 3. 本次签到有效时更新存档，并将成绩提交到排行榜。
 
 开发与预览时，`src/mock/` 的处理器提供浏览器中的示例数据。正式容器中的同一组页面调用 Toy 平台。隐藏自己的榜单条目只改变显示偏好，平台成绩仍保留。
+
+`useRankStore` 维护榜单条目和参与总人数。`CheckinShare.vue` 使用 `src/composables/checkinCard.ts` 生成签到图片，再按运行环境调用原生分享或保存图片。
 
 [总览](/zh/projects/bilibili-toy-starter/) · [快速开始](/zh/projects/bilibili-toy-starter/getting-started) · [常见问题](/zh/projects/bilibili-toy-starter/faq) · [源码](https://github.com/imba97/bilibili-toy-starter)
 
@@ -1144,6 +1274,10 @@ Description: 说明 Toy 预览数据、首次创建和通过 GitHub Actions 自�
 ## 推送版本标签后会发生什么？
 
 在仓库 Secrets 中配置 `TOY_ID` 和 `TOY_SESSION_TOKEN` 后，推送 `v*` 标签会触发测试和构建，随后将更新提交给平台审核。部署令牌只放在 CI 中。上线时间由平台审核结果决定。
+
+## 部署令牌到期怎么办？
+
+v1.4.0 的工作流使用 Toy CLI v0.9.2。登录后用 `toy token create <toy-id>` 为同一作品创建新令牌，并更新仓库的 `TOY_SESSION_TOKEN`。令牌默认有效期为 30 天，请在到期前更换。
 
 [总览](/zh/projects/bilibili-toy-starter/) · [快速开始](/zh/projects/bilibili-toy-starter/getting-started) · [架构](/zh/projects/bilibili-toy-starter/architecture) · [源码](https://github.com/imba97/bilibili-toy-starter)
 
@@ -1176,6 +1310,12 @@ pnpm build
 ~~~
 
 上述步骤在本地生成 `dist/` 目录。提交审核需要另外操作。
+
+## 验证分享与更新预览
+
+签到后打开分享卡片，核对日期和累计天数。网页和预览环境可以保存图片，B 站 App 正式容器会调用原生分享面板。
+
+已安装官方 CLI 时可用 `toy upgrade` 更新。首次创建用 `pnpm toy:login` 和 `pnpm toy:publish`。已有作品运行 `pnpm toy:update <id>`，把占位符替换为作品 ID，打开返回的 `preview_url` 检查效果。
 
 [总览](/zh/projects/bilibili-toy-starter/) · [架构](/zh/projects/bilibili-toy-starter/architecture) · [常见问题](/zh/projects/bilibili-toy-starter/faq) · [源码](https://github.com/imba97/bilibili-toy-starter)
 
@@ -2541,6 +2681,166 @@ pnpm test
 [源码与说明](https://github.com/imba97/charbi-font#readme)
 
 [总览](/zh/projects/charbi-font/) · [架构](/zh/projects/charbi-font/architecture) · [常见问题](/zh/projects/charbi-font/faq)
+
+---
+
+## Project: ci-kit
+
+# ci-kit — Overview
+
+URL: https://projects.imba97.dev/projects/ci-kit/
+Language: en
+Project: ci-kit
+Description: CLI and libraries for changelogs, releases, GitLab packages and AI tasks in CI pipelines.
+
+# ci-kit
+
+ci-kit provides small CLI tools and libraries for CI pipelines. Start with a local changelog, then add release publishing or AI tasks as separate jobs.
+
+| Task | Package |
+| --- | --- |
+| Group commits into release notes | `@ci-kit/changelog` |
+| Calculate versions and tags | `@ci-kit/release` |
+| Publish release assets or GitLab packages | `@ci-kit/github` and `@ci-kit/gitlab` |
+| Run text, image or structured review tasks | `@ci-kit/ai` and `@ci-kit/roundtable` |
+
+Use `@ci-kit/core` for the combined CLI. For choosing the native build command across projects, see [pmpx](/projects/pmpx/).
+
+[Getting started](/projects/ci-kit/getting-started) · [Architecture](/projects/ci-kit/architecture) · [FAQ](/projects/ci-kit/faq) · [Source](https://github.com/cikit-js/ci-kit)
+
+# ci-kit — Architecture
+
+URL: https://projects.imba97.dev/projects/ci-kit/architecture
+Language: en
+Project: ci-kit
+Description: How ci-kit separates changelog generation, provider requests and release operations.
+
+# ci-kit — Architecture
+
+The core CLI dispatches to individual packages. A build can save notes as an artifact, have a reviewer check them and pass the same file to a GitHub or GitLab release job.
+
+## Optional AI tasks
+
+`@ci-kit/ai` uses separate provider registries for text and images. A text job can read a prompt file and validate output against a schema. Review which inputs will leave the runner before enabling a provider. Keep release credentials scoped to the publishing job.
+
+[Overview](/projects/ci-kit/) · [Getting started](/projects/ci-kit/getting-started) · [FAQ](/projects/ci-kit/faq) · [Source](https://github.com/cikit-js/ci-kit)
+
+# ci-kit — FAQ
+
+URL: https://projects.imba97.dev/projects/ci-kit/faq
+Language: en
+Project: ci-kit
+Description: Resolve incomplete changelogs and select the smallest ci-kit package for a job.
+
+# ci-kit — FAQ
+
+## Why are commits missing?
+
+Check the tag names and the runner’s checkout depth. Both endpoints and their intervening history must be present. Compare the range with Git before changing the grouping rules.
+
+## Do I need the entire CLI for release notes?
+
+Use `npx @ci-kit/changelog --from v1.0.4 --out notes.md` with a tag from your project. This runs the standalone generator. No AI provider configuration is needed for this example.
+
+[Overview](/projects/ci-kit/) · [Getting started](/projects/ci-kit/getting-started) · [Architecture](/projects/ci-kit/architecture) · [Source](https://github.com/cikit-js/ci-kit)
+
+# ci-kit — Getting started
+
+URL: https://projects.imba97.dev/projects/ci-kit/getting-started
+Language: en
+Project: ci-kit
+Description: Generate a local changelog from two Git tags before wiring a release job.
+
+# ci-kit — Getting started
+
+Run in a checkout with both tags and the commits between them. Replace the example tags with two versions from your repository and choose an unused output path.
+
+~~~bash
+git tag --list
+npx @ci-kit/core changelog --from v1.0.4 --to v1.0.5 --out notes.md
+~~~
+
+Read `notes.md` alongside `git log --oneline v1.0.4..v1.0.5`. This step writes a file locally. Publishing a release requires a separate provider step.
+
+[Overview](/projects/ci-kit/) · [Architecture](/projects/ci-kit/architecture) · [FAQ](/projects/ci-kit/faq) · [Source](https://github.com/cikit-js/ci-kit)
+
+# ci-kit — 总览
+
+URL: https://projects.imba97.dev/zh/projects/ci-kit/
+Language: zh-CN
+Project: ci-kit
+Description: 用 CLI 和独立模块在 CI 中生成变更日志、管理发布与 GitLab 制品、调用 AI 服务。
+
+# ci-kit
+
+ci-kit 提供一组可以单独使用的 CI 命令行工具和库。可以先在本地生成变更日志，再按需要增加发布和 AI 任务。
+
+| 任务 | 使用的包 |
+| --- | --- |
+| 按提交生成分组发布说明 | `@ci-kit/changelog` |
+| 计算版本号与标签 | `@ci-kit/release` |
+| 发布附件或 GitLab 制品 | `@ci-kit/github` 和 `@ci-kit/gitlab` |
+| 生成文字、图片或组织多角色评审 | `@ci-kit/ai` 和 `@ci-kit/roundtable` |
+
+需要统一命令行入口时使用 `@ci-kit/core`。跨项目选择原生构建命令可参考 [pmpx](/zh/projects/pmpx/)。
+
+[快速开始](/zh/projects/ci-kit/getting-started) · [架构](/zh/projects/ci-kit/architecture) · [常见问题](/zh/projects/ci-kit/faq) · [源码](https://github.com/cikit-js/ci-kit)
+
+# ci-kit — 架构
+
+URL: https://projects.imba97.dev/zh/projects/ci-kit/architecture
+Language: zh-CN
+Project: ci-kit
+Description: 了解 ci-kit 如何分开处理变更日志、外部服务请求和版本发布。
+
+# ci-kit — 架构
+
+统一 CLI 把任务交给独立模块。构建任务可以把发布说明保存为制品，经过审核后再将同一份文件交给 GitHub 或 GitLab 发布任务。
+
+## 可选的 AI 任务
+
+`@ci-kit/ai` 分别管理文本与图片服务。文本任务可以读取提示词文件，按指定结构校验结果。启用服务前先确认哪些输入会发到外部，发布凭据只提供给发布任务。
+
+[总览](/zh/projects/ci-kit/) · [快速开始](/zh/projects/ci-kit/getting-started) · [常见问题](/zh/projects/ci-kit/faq) · [源码](https://github.com/cikit-js/ci-kit)
+
+# ci-kit — 常见问题
+
+URL: https://projects.imba97.dev/zh/projects/ci-kit/faq
+Language: zh-CN
+Project: ci-kit
+Description: 排查变更记录缺失，为独立任务选择合适的 ci-kit 包。
+
+# ci-kit — 常见问题
+
+## 为什么日志漏了部分提交？
+
+检查标签名和 CI 拉取历史的深度。构建目录中需要有两个端点及其间的历史。先用 Git 对照范围，再调整分组规则。
+
+## 只写发布说明也要安装整套 CLI 吗？
+
+把 `npx @ci-kit/changelog --from v1.0.4 --out notes.md` 中的标签替换为项目实际版本，即可单独运行变更日志生成器。这个示例无需配置 AI 服务。
+
+[总览](/zh/projects/ci-kit/) · [快速开始](/zh/projects/ci-kit/getting-started) · [架构](/zh/projects/ci-kit/architecture) · [源码](https://github.com/cikit-js/ci-kit)
+
+# ci-kit — 快速开始
+
+URL: https://projects.imba97.dev/zh/projects/ci-kit/getting-started
+Language: zh-CN
+Project: ci-kit
+Description: 用两个 Git 标签生成本地变更日志，再接入发布任务。
+
+# ci-kit — 快速开始
+
+在包含两个标签和中间提交记录的仓库中运行。把示例标签换成项目的实际版本，并选择未占用的输出路径。
+
+~~~bash
+git tag --list
+npx @ci-kit/core changelog --from v1.0.4 --to v1.0.5 --out notes.md
+~~~
+
+将 `notes.md` 与 `git log --oneline v1.0.4..v1.0.5` 对照。这一步只生成本地文件。发布版本需要另外调用对应平台的发布功能。
+
+[总览](/zh/projects/ci-kit/) · [架构](/zh/projects/ci-kit/architecture) · [常见问题](/zh/projects/ci-kit/faq) · [源码](https://github.com/cikit-js/ci-kit)
 
 ---
 
@@ -3969,6 +4269,8 @@ Nexus coordinates the session. [flash-tunnel](/projects/flash-tunnel/) forwards 
 
 [Source on GitHub](https://github.com/flash-nexus/flash-nexus) · [CLI on npm](https://www.npmjs.com/package/flash-nexus)
 
+For files or directories, [Flash Share](/projects/flash-share/) provides previews and downloads. See the [Flash Nexus guide](https://flash-nexus.imba97.dev/) for configuration.
+
 [Getting started](/projects/flash-nexus/getting-started) · [Architecture](/projects/flash-nexus/architecture) · [FAQ](/projects/flash-nexus/faq)
 
 # flash-nexus Architecture
@@ -4071,6 +4373,8 @@ Nexus 负责编排会话。[flash-tunnel](/zh/projects/flash-tunnel/) 转发流�
 
 [GitHub 源码](https://github.com/flash-nexus/flash-nexus) · [npm CLI](https://www.npmjs.com/package/flash-nexus)
 
+已有文件或目录需要分享时，[Flash Share](/zh/projects/flash-share/) 可以直接提供预览和下载。更多配置见 [Flash Nexus 文档](https://flash-nexus.imba97.dev/zh/)。
+
 [快速开始](/zh/projects/flash-nexus/getting-started) · [架构](/zh/projects/flash-nexus/architecture) · [FAQ](/zh/projects/flash-nexus/faq)
 
 # flash-nexus 架构
@@ -4157,6 +4461,168 @@ npx flash-nexus --url http://127.0.0.1:5173
 切换 Cloudflare 账号时先检查选中的环境文件，其中的凭据会覆盖会话继承的同名值。详见[凭据优先级](/zh/projects/flash-nexus/faq)。
 
 [总览](/zh/projects/flash-nexus/) · [架构](/zh/projects/flash-nexus/architecture) · [FAQ](/zh/projects/flash-nexus/faq)
+
+---
+
+## Project: Flash Share
+
+# Flash Share — Overview
+
+URL: https://projects.imba97.dev/projects/flash-share/
+Language: en
+Project: flash-share
+Description: Share a local file or directory through a browser with previews, ZIP downloads and optional uploads.
+
+# Flash Share
+
+Flash Share makes a local file or directory available in a browser. Recipients can search a directory, preview Markdown, code, images, PDFs and media, or download the folder as a ZIP.
+
+## Choose what to share
+
+- For a single report, pass the file path. For several deliverables, prepare a folder containing only those files.
+- For an existing development server, use [Flash Nexus](/projects/flash-nexus/) instead.
+- For an assistant that selects files and returns a link, see [Flash Share skills](https://github.com/flash-share/skills).
+
+The [v0.1.2 release](https://github.com/flash-share/flash-share/tree/v0.1.2) supports optional access tokens and uploads. The [main branch](https://github.com/flash-share/flash-share) also includes keyboard shortcuts.
+
+[Getting started](/projects/flash-share/getting-started) · [Architecture](/projects/flash-share/architecture) · [FAQ](/projects/flash-share/faq) · [Source](https://github.com/flash-share/flash-share)
+
+# Flash Share — Architecture
+
+URL: https://projects.imba97.dev/projects/flash-share/architecture
+Language: en
+Project: flash-share
+Description: How the local server, browser client and Cloudflare Tunnel handle a shared directory.
+
+# Flash Share — Architecture
+
+The CLI selects the share root and starts a local HTTP service on `127.0.0.1:4526` by default. The Vue client requests directory entries, previews and downloads from this service. Folder downloads stream as ZIP archives.
+
+## Public access
+
+[Flash Nexus](/projects/flash-nexus/) coordinates the tunnel and [Flash Tunnel](/projects/flash-tunnel/) forwards requests. Quick mode creates a temporary address. Named mode uses your configured domain. With `--no-tunnel` the CLI skips the public tunnel.
+
+[Overview](/projects/flash-share/) · [Getting started](/projects/flash-share/getting-started) · [FAQ](/projects/flash-share/faq) · [Source](https://github.com/flash-share/flash-share)
+
+# Flash Share — FAQ
+
+URL: https://projects.imba97.dev/projects/flash-share/faq
+Language: en
+Project: flash-share
+Description: Diagnose missing links and check the scope of a Flash Share session.
+
+# Flash Share — FAQ
+
+## Why can I open a local URL but my colleague cannot?
+
+A loopback address works on the host machine. Check whether `--no-tunnel` was used and whether the tunnel is running. Share the public URL and keep the local process alive during the transfer.
+
+## Which files can people access?
+
+With no path argument the CLI selects the current directory. Start with a dedicated folder and inspect its contents before sharing. Dotfiles are hidden from listings by default. Move sensitive files out of the folder entirely.
+
+[Overview](/projects/flash-share/) · [Getting started](/projects/flash-share/getting-started) · [Architecture](/projects/flash-share/architecture) · [Source](https://github.com/flash-share/flash-share)
+
+# Flash Share — Getting started
+
+URL: https://projects.imba97.dev/projects/flash-share/getting-started
+Language: en
+Project: flash-share
+Description: Check a local file in the browser before creating a public sharing link.
+
+# Flash Share — Getting started
+
+Use Node.js 22.14 or later and pnpm. From a directory containing a test PDF, run
+
+~~~bash
+pnpm add -g flash-share
+flash-share ./report.pdf --no-tunnel
+~~~
+
+Open the local URL printed by the CLI. Verify the filename, preview and download, then stop the process. To share the same file publicly, run `flash-share ./report.pdf` and send the generated link only to the intended recipients.
+
+For a shared folder, pass the folder path explicitly. Use `--token <token>` to require a passphrase. Keep `--write` off unless recipients need to upload files.
+
+[Overview](/projects/flash-share/) · [Architecture](/projects/flash-share/architecture) · [FAQ](/projects/flash-share/faq) · [Source](https://github.com/flash-share/flash-share)
+
+# Flash Share — 总览
+
+URL: https://projects.imba97.dev/zh/projects/flash-share/
+Language: zh-CN
+Project: flash-share
+Description: 通过浏览器分享本地文件或目录，支持在线预览、ZIP 下载和可选上传。
+
+# Flash Share
+
+Flash Share 把本地文件或目录分享给浏览器用户。接收方可以搜索目录，预览 Markdown、代码、图片、PDF 和音视频，也可以下载整个目录的 ZIP 压缩包。
+
+## 选择分享方式
+
+- 只发一份报告时，直接指定文件路径。交付多个文件时，新建一个只包含交付物的目录。
+- 已经启动了开发服务器，想让同事访问网页，可以用 [Flash Nexus](/zh/projects/flash-nexus/)。
+- 希望编程助手选择文件并返回链接，可参考 [Flash Share 技能](https://github.com/flash-share/skills)。
+
+[v0.1.2](https://github.com/flash-share/flash-share/tree/v0.1.2) 支持访问口令和可选上传。[主分支](https://github.com/flash-share/flash-share)还增加了键盘快捷键。
+
+[快速开始](/zh/projects/flash-share/getting-started) · [架构](/zh/projects/flash-share/architecture) · [常见问题](/zh/projects/flash-share/faq) · [源码](https://github.com/flash-share/flash-share)
+
+# Flash Share — 架构
+
+URL: https://projects.imba97.dev/zh/projects/flash-share/architecture
+Language: zh-CN
+Project: flash-share
+Description: 本地服务、浏览器客户端和 Cloudflare Tunnel 如何提供目录访问。
+
+# Flash Share — 架构
+
+CLI 选定分享根目录，默认在 `127.0.0.1:4526` 启动 HTTP 服务。Vue 客户端向该服务请求目录列表、预览和下载。下载整个目录时，服务端以流式方式生成 ZIP。
+
+## 公网访问
+
+[Flash Nexus](/zh/projects/flash-nexus/) 协调隧道，[Flash Tunnel](/zh/projects/flash-tunnel/) 转发请求。快速模式创建临时地址，命名模式使用已配置的域名。指定 `--no-tunnel` 后会跳过公网隧道。
+
+[总览](/zh/projects/flash-share/) · [快速开始](/zh/projects/flash-share/getting-started) · [常见问题](/zh/projects/flash-share/faq) · [源码](https://github.com/flash-share/flash-share)
+
+# Flash Share — 常见问题
+
+URL: https://projects.imba97.dev/zh/projects/flash-share/faq
+Language: zh-CN
+Project: flash-share
+Description: 排查外部无法访问的原因，检查 Flash Share 的文件分享范围。
+
+# Flash Share — 常见问题
+
+## 本机能打开，为什么同事打不开？
+
+回环地址只能在本机使用。检查是否指定了 `--no-tunnel`，并确认隧道仍在运行。把公网地址发给同事，传输期间保持本地进程运行。
+
+## 接收人能看到哪些文件？
+
+省略路径时，CLI 选择当前目录。建议准备专门的分享目录并在分享前核对内容。点号开头的文件默认不在列表中显示。敏感文件应直接移出分享目录。
+
+[总览](/zh/projects/flash-share/) · [快速开始](/zh/projects/flash-share/getting-started) · [架构](/zh/projects/flash-share/architecture) · [源码](https://github.com/flash-share/flash-share)
+
+# Flash Share — 快速开始
+
+URL: https://projects.imba97.dev/zh/projects/flash-share/getting-started
+Language: zh-CN
+Project: flash-share
+Description: 先在本机浏览器检查文件，再生成公开分享链接。
+
+# Flash Share — 快速开始
+
+准备 Node.js 22.14 或更高版本和 pnpm。在含有测试 PDF 的目录里运行
+
+~~~bash
+pnpm add -g flash-share
+flash-share ./report.pdf --no-tunnel
+~~~
+
+打开终端输出的本地地址，检查文件名、预览和下载结果，然后停止进程。确认可以对外分享时，运行 `flash-share ./report.pdf`，把生成的链接发给指定接收人。
+
+分享目录时，显式传入目录路径。使用 `--token <token>` 要求访问口令。仅在需要接收上传时开启 `--write`。
+
+[总览](/zh/projects/flash-share/) · [架构](/zh/projects/flash-share/architecture) · [常见问题](/zh/projects/flash-share/faq) · [源码](https://github.com/flash-share/flash-share)
 
 ---
 
@@ -4343,7 +4809,7 @@ Description: The bilingual documentation site for flash-nexus, flash-tunnel, and
 
 Use the [flash-nexus](/projects/flash-nexus/), [flash-tunnel](/projects/flash-tunnel/), and [flash-dns](/projects/flash-dns/) pages in this catalog to choose a tool, then use the documentation site for deeper guides and reference material.
 
-[Documentation site](https://flash-tunnel.imba97.dev/) · [Source on GitHub](https://github.com/flash-tunnel/docs)
+[Documentation site](https://flash-nexus.imba97.dev/) · [Source on GitHub](https://github.com/flash-nexus/docs)
 
 [Getting started](/projects/flash-tunnel-docs/getting-started) · [Architecture](/projects/flash-tunnel-docs/architecture) · [FAQ](/projects/flash-tunnel-docs/faq)
 
@@ -4377,7 +4843,7 @@ English is the default. Simplified Chinese uses the same paths under `/zh/`.
 
 ## Where do I report a tooling issue?
 
-File implementation issues in the relevant [flash-nexus](https://github.com/flash-nexus/flash-nexus/issues), [flash-tunnel](https://github.com/flash-nexus/flash-tunnel/issues), or [flash-dns](https://github.com/flash-nexus/flash-dns/issues) repository. Documentation issues belong in the [site repository](https://github.com/flash-tunnel/docs/issues).
+File implementation issues in the relevant [flash-nexus](https://github.com/flash-nexus/flash-nexus/issues), [flash-tunnel](https://github.com/flash-nexus/flash-tunnel/issues), or [flash-dns](https://github.com/flash-nexus/flash-dns/issues) repository. Documentation issues belong in the [site repository](https://github.com/flash-nexus/docs/issues).
 
 [Overview](/projects/flash-tunnel-docs/) · [Getting started](/projects/flash-tunnel-docs/getting-started) · [Architecture](/projects/flash-tunnel-docs/architecture)
 
@@ -4393,7 +4859,7 @@ Description: Run the bilingual Flash Nexus documentation site locally.
 Install Node.js 22.14 or newer and use the pnpm version declared by the repository.
 
 ~~~bash
-git clone https://github.com/flash-tunnel/docs.git flash-tunnel-docs
+git clone https://github.com/flash-nexus/docs.git flash-tunnel-docs
 cd flash-tunnel-docs
 pnpm install
 pnpm dev
@@ -4416,7 +4882,7 @@ Description: 面向 flash-nexus、flash-tunnel 和 flash-dns 的中英文文档�
 
 可以先通过本目录里的 [flash-nexus](/zh/projects/flash-nexus/)、[flash-tunnel](/zh/projects/flash-tunnel/) 和 [flash-dns](/zh/projects/flash-dns/) 选择合适的工具，再到文档站查看完整指南和参考。
 
-[文档站](https://flash-tunnel.imba97.dev/) · [GitHub 源码](https://github.com/flash-tunnel/docs)
+[文档站](https://flash-nexus.imba97.dev/zh/) · [GitHub 源码](https://github.com/flash-nexus/docs)
 
 [快速开始](/zh/projects/flash-tunnel-docs/getting-started) · [架构](/zh/projects/flash-tunnel-docs/architecture) · [FAQ](/zh/projects/flash-tunnel-docs/faq)
 
@@ -4450,7 +4916,7 @@ Description: 关于文档语言、页面路径和问题反馈的常见问题。
 
 ## 工具和文档的问题应分别提到哪里？
 
-工具行为相关问题可以提交到 [flash-nexus](https://github.com/flash-nexus/flash-nexus/issues)、[flash-tunnel](https://github.com/flash-nexus/flash-tunnel/issues) 或 [flash-dns](https://github.com/flash-nexus/flash-dns/issues)。文档内容和站点问题可以提交到[文档仓库](https://github.com/flash-tunnel/docs/issues)。
+工具行为相关问题可以提交到 [flash-nexus](https://github.com/flash-nexus/flash-nexus/issues)、[flash-tunnel](https://github.com/flash-nexus/flash-tunnel/issues) 或 [flash-dns](https://github.com/flash-nexus/flash-dns/issues)。文档内容和站点问题可以提交到[文档仓库](https://github.com/flash-nexus/docs/issues)。
 
 [总览](/zh/projects/flash-tunnel-docs/) · [快速开始](/zh/projects/flash-tunnel-docs/getting-started) · [架构](/zh/projects/flash-tunnel-docs/architecture)
 
@@ -4466,7 +4932,7 @@ Description: 在本地运行 Flash Nexus 双语文档站。
 使用 Node.js 22.14 或以上版本，以及仓库声明的 pnpm 版本。
 
 ~~~bash
-git clone https://github.com/flash-tunnel/docs.git flash-tunnel-docs
+git clone https://github.com/flash-nexus/docs.git flash-tunnel-docs
 cd flash-tunnel-docs
 pnpm install
 pnpm dev
@@ -5494,6 +5960,192 @@ pnpm build
 
 ---
 
+## Project: Hobo
+
+# Hobo — Overview
+
+URL: https://projects.imba97.dev/projects/hobo/
+Language: en
+Project: hobo
+Description: Configure Git on remote Linux machines and forward local SSH, GPG and proxy connections without copying private keys.
+
+# Hobo
+
+Hobo prepares a remote Linux development environment from your own computer. It reuses your Git identity, forwards SSH and GPG agents for a session and can route a remote proxy port to a local proxy. Private keys stay on your computer.
+
+## When to use it
+
+- Preview the Git settings that would change on a new development server.
+- Authenticate a pull or sign a commit through a local agent.
+- Restore managed settings when a project ends.
+
+See [v0.1.4](https://github.com/hobo-rs/hobo/tree/v0.1.4) for the CLI and [Hobo skills](https://github.com/hobo-rs/skills) for agent-assisted setup.
+
+[Getting started](/projects/hobo/getting-started) · [Architecture](/projects/hobo/architecture) · [FAQ](/projects/hobo/faq) · [Source](https://github.com/hobo-rs/hobo)
+
+# Hobo — Architecture
+
+URL: https://projects.imba97.dev/projects/hobo/architecture
+Language: en
+Project: hobo
+Description: How Hobo separates local profiles, remote settings and temporary agent access.
+
+# Hobo — Architecture
+
+## Profile and deployment
+
+`hobo collect` reads local settings into a profile. `diff` compares it with a registered machine. During deployment a temporary helper runs under the remote home directory. The server needs Bash, Git, awk and GNU coreutils.
+
+## Active connections
+
+Agent forwarding lasts for the SSH session. Proxy forwarding maps a port on the server to a local proxy. Use `hobo doctor dev --check-proxy` to diagnose that path.
+
+Profile synchronization between computers uses `push` and `pull`. Server configuration uses `deploy` or `sync`. See the [architecture diagrams](https://github.com/hobo-rs/design-docs).
+
+[Overview](/projects/hobo/) · [Getting started](/projects/hobo/getting-started) · [FAQ](/projects/hobo/faq) · [Source](https://github.com/hobo-rs/hobo)
+
+# Hobo — FAQ
+
+URL: https://projects.imba97.dev/projects/hobo/faq
+Language: en
+Project: hobo
+Description: Troubleshoot Hobo deployment and choose between cleaning and restoring a server.
+
+# Hobo — FAQ
+
+## SSH works. Why does deployment fail?
+
+Check that the remote Linux machine uses x64 or ARM64 and allows execution under your home directory. Signing also needs GnuPG. Review the output of `hobo diff dev` before retrying.
+
+## How do I undo a deployment?
+
+Close forwarded sessions and stop proxy services first. Preview `hobo restore dev` to restore original managed settings, or `hobo clean dev` to remove managed entries. Repeat the chosen command with `--apply` after review. If the server is offline, reconnect and verify cleanup there.
+
+[Overview](/projects/hobo/) · [Getting started](/projects/hobo/getting-started) · [Architecture](/projects/hobo/architecture) · [Source](https://github.com/hobo-rs/hobo)
+
+# Hobo — Getting started
+
+URL: https://projects.imba97.dev/projects/hobo/getting-started
+Language: en
+Project: hobo
+Description: Preview a remote Linux configuration using an existing SSH alias before applying it.
+
+# Hobo — Getting started
+
+Install a [Hobo release](https://github.com/hobo-rs/hobo/releases) on your computer. Configure your Git name and email. Replace `dev` with a trusted SSH alias, verify its host key and confirm that `ssh dev` works without a password prompt.
+
+~~~bash
+hobo --version
+hobo collect
+hobo add dev
+hobo diff dev
+~~~
+
+Review the files and conflicts. If the changes match your intent, apply them and check the remaining differences.
+
+~~~bash
+hobo deploy dev --apply
+hobo diff dev
+hobo connect dev --no-forward
+~~~
+
+For a session that needs both agents, configure your signing key and run `hobo connect dev --agent --gpg`. Only forward to trusted servers. Remote processes can request authentication and signatures while connected.
+
+[Overview](/projects/hobo/) · [Architecture](/projects/hobo/architecture) · [FAQ](/projects/hobo/faq) · [Source](https://github.com/hobo-rs/hobo)
+
+# Hobo — 总览
+
+URL: https://projects.imba97.dev/zh/projects/hobo/
+Language: zh-CN
+Project: hobo
+Description: 在远端 Linux 配置 Git，转发本地 SSH、GPG 代理和网络代理，私钥留在本机。
+
+# Hobo
+
+Hobo 在本机准备远端 Linux 开发环境。它复用 Git 身份配置，按会话转发 SSH 和 GPG 代理，还可以把远端端口接到本地网络代理。私钥留在自己的电脑上。
+
+## 适合哪些场景？
+
+- 刚拿到开发机，先预览需要修改的 Git 设置。
+- 通过本地代理认证拉取操作，或为远端提交签名。
+- 项目结束后，恢复由 Hobo 管理的配置。
+
+命令行参考 [v0.1.4](https://github.com/hobo-rs/hobo/tree/v0.1.4)，使用编程助手时可查看 [Hobo 技能](https://github.com/hobo-rs/skills)。
+
+[快速开始](/zh/projects/hobo/getting-started) · [架构](/zh/projects/hobo/architecture) · [常见问题](/zh/projects/hobo/faq) · [源码](https://github.com/hobo-rs/hobo)
+
+# Hobo — 架构
+
+URL: https://projects.imba97.dev/zh/projects/hobo/architecture
+Language: zh-CN
+Project: hobo
+Description: 区分 Hobo 的本机配置、远端持久设置与临时代理访问。
+
+# Hobo — 架构
+
+## 本机配置和部署
+
+`hobo collect` 把本地设置收集到配置档案中，`diff` 用它与已登记的服务器做比较。部署期间，Hobo 在远端用户主目录下运行临时辅助程序。服务器需要 Bash、Git、awk 和 GNU coreutils。
+
+## 会话与代理
+
+SSH 会话期间可以转发密钥代理。网络代理功能把远端端口映射到本地代理，可用 `hobo doctor dev --check-proxy` 检查连通性。
+
+多台电脑间同步配置用 `push` 和 `pull`，更新服务器配置用 `deploy` 或 `sync`。详见[架构图](https://github.com/hobo-rs/design-docs)。
+
+[总览](/zh/projects/hobo/) · [快速开始](/zh/projects/hobo/getting-started) · [常见问题](/zh/projects/hobo/faq) · [源码](https://github.com/hobo-rs/hobo)
+
+# Hobo — 常见问题
+
+URL: https://projects.imba97.dev/zh/projects/hobo/faq
+Language: zh-CN
+Project: hobo
+Description: 排查 Hobo 部署失败，选择清理托管项或恢复原始设置。
+
+# Hobo — 常见问题
+
+## SSH 能登录，为什么部署仍然失败？
+
+检查远端 Linux 是否为 x64 或 ARM64，并确认用户主目录允许运行辅助程序。签名还需要 GnuPG。重试前查看 `hobo diff dev` 的输出。
+
+## 如何撤销部署？
+
+先关闭转发会话、停止代理服务。用 `hobo restore dev` 预览恢复原设置，或用 `hobo clean dev` 预览清理托管项。确认后给选中的命令加上 `--apply`。服务器离线时，等恢复连接再核对清理结果。
+
+[总览](/zh/projects/hobo/) · [快速开始](/zh/projects/hobo/getting-started) · [架构](/zh/projects/hobo/architecture) · [源码](https://github.com/hobo-rs/hobo)
+
+# Hobo — 快速开始
+
+URL: https://projects.imba97.dev/zh/projects/hobo/getting-started
+Language: zh-CN
+Project: hobo
+Description: 使用已有 SSH 别名预览 Linux 开发机的配置差异，确认后再应用。
+
+# Hobo — 快速开始
+
+在自己的电脑上安装 [Hobo](https://github.com/hobo-rs/hobo/releases)，配置 Git 用户名和邮箱。把 `dev` 换成可信的 SSH 别名，核对主机密钥，确认 `ssh dev` 无需密码提示即可登录。
+
+~~~bash
+hobo --version
+hobo collect
+hobo add dev
+hobo diff dev
+~~~
+
+检查涉及的文件与冲突。确认符合预期后应用变更，再检查剩余差异。
+
+~~~bash
+hobo deploy dev --apply
+hobo diff dev
+hobo connect dev --no-forward
+~~~
+
+需要同时使用两个代理时，先配置签名密钥，再运行 `hobo connect dev --agent --gpg`。仅向可信服务器转发。连接期间远端进程可以请求认证或签名。
+
+[总览](/zh/projects/hobo/) · [架构](/zh/projects/hobo/architecture) · [常见问题](/zh/projects/hobo/faq) · [源码](https://github.com/hobo-rs/hobo)
+
+---
+
 ## Project: initx
 
 # initx — plugin-powered scripting engine
@@ -5547,6 +6199,7 @@ Use a project-local task runner when the workflow is tied to one repository's bu
 
 - [Getting started](/projects/initx/getting-started) — install the CLI and run the first plugin command.
 - [Architecture](/projects/initx/architecture) — understand the CLI, core, utils, and plugin boundary.
+- [Plugin guide](/projects/initx/plugins) — copy snippets and manage environment stores.
 - [Reference](/projects/initx/reference) — commands, package names, and runtime terms.
 - [Plugin authoring](/projects/initx/plugin-authoring) — create a compatible plugin package.
 - [Design decisions](/projects/initx/design-decisions) — why the host/plugin boundary exists.
@@ -5795,6 +6448,46 @@ pnpm build
 
 Use the same command shape after packaging to verify that the published plugin behaves like the workspace version.
 
+# initx plugin guide
+
+URL: https://projects.imba97.dev/projects/initx/plugins
+Language: en
+Project: initx
+Description: Copy snippets with cp and supply environment settings to local processes or CI with env.
+
+# initx plugin guide
+
+## Copy paths, public keys and snippets
+
+Install [cp](https://github.com/initx-collective/initx-plugin-cp) and start with presets that work without a remote store.
+
+~~~bash
+initx plugin add cp
+ix cp cwd
+ix cp ssh
+ix cp gpg
+~~~
+
+`cwd` copies the working directory. `ssh` and `gpg` copy public keys. On the main branch the `ix cp` picker prioritizes recent successful copies. Use `ix cp-config setup` to connect a private GitHub repository and copy snippets by key. Files are cached under `~/.initx/cp/cache/`.
+
+### Missing a key added on another machine?
+
+Refresh with `ix cp --refresh` or `ix cp-config list`. If a key shares a preset name, `ix cp cwd` still selects the preset directly. Some picker and cache fixes landed after [v0.1.4](https://github.com/initx-collective/initx-plugin-cp/tree/v0.1.4). Check the installed version.
+
+## Supply environment variables to one process
+
+Configure a private GitHub or GitLab repository using the [env instructions](https://github.com/initx-collective/initx-plugin-env). Use `INITX_ENV_TOKEN` to supply credentials. Tokens saved in the local config file are stored in plain text.
+
+~~~bash
+pnpm add -D @initx-plugin/env
+initx env list
+initx env run demo -- npm test
+~~~
+
+Replace `demo` with a store name. `run` injects values into one child process. `pull` writes a local environment file and `apply` updates GitHub Actions secrets in a target repository. Check the destination first.
+
+[Back to initx](/projects/initx/) · [Command reference](/projects/initx/reference)
+
 # initx reference — commands, packages, and naming
 
 URL: https://projects.imba97.dev/projects/initx/reference
@@ -5829,7 +6522,11 @@ ix --help
 | `initx --help` | Show the host CLI help. |
 | `ix ...` | Invoke the same host with the short alias. |
 
-The user-facing workflow commands come from plugins. For example, `initx user ...` belongs to the Git plugin, while `initx cp ...` belongs to the public-key copy plugin.
+The user-facing workflow commands come from plugins. For example, `initx user ...` belongs to the Git plugin, while `initx cp ...` belongs to the clipboard plugin.
+
+## Common plugins
+
+[cp](https://github.com/initx-collective/initx-plugin-cp) copies paths, public keys and private snippets. [env](https://github.com/initx-collective/initx-plugin-env) manages environment stores. See the [plugin guide](/projects/initx/plugins) for the picker, cache and CI injection.
 
 ## Package naming
 
@@ -5960,6 +6657,7 @@ CLI 是稳定宿主；插件负责面向用户的命令和副作用，core 与 u
 
 - [快速开始](/zh/projects/initx/getting-started)
 - [架构](/zh/projects/initx/architecture)
+- [常用插件](/zh/projects/initx/plugins) — 复制片段和管理多环境配置。
 - [参考手册](/zh/projects/initx/reference)
 - [插件开发](/zh/projects/initx/plugin-authoring)
 - [设计决策](/zh/projects/initx/design-decisions)
@@ -6175,6 +6873,46 @@ pnpm build
 
 打包后再用同一组命令验证发布插件与 workspace 版本的行为一致。
 
+# initx 常用插件
+
+URL: https://projects.imba97.dev/zh/projects/initx/plugins
+Language: zh-CN
+Project: initx
+Description: 使用 cp 复制片段，用 env 为本地进程或 CI 提供配置。
+
+# initx 常用插件
+
+## 复制目录、公钥和片段
+
+安装 [cp](https://github.com/initx-collective/initx-plugin-cp) 后，先试不需要远端配置的内置项。
+
+~~~bash
+initx plugin add cp
+ix cp cwd
+ix cp ssh
+ix cp gpg
+~~~
+
+`cwd` 复制当前目录，`ssh` 和 `gpg` 复制公钥。主分支的 `ix cp` 选择器优先显示最近成功复制的项目。使用 `ix cp-config setup` 连接私有 GitHub 仓库后，可按键名复制片段。内容会缓存在 `~/.initx/cp/cache/`。
+
+### 另一台电脑新增的键没有出现？
+
+运行 `ix cp --refresh` 或 `ix cp-config list` 刷新列表。同名键与预设并存时，`ix cp cwd` 仍直接选择预设。选择器和缓存修复有部分晚于 [v0.1.4](https://github.com/initx-collective/initx-plugin-cp/tree/v0.1.4)，请核对安装版本。
+
+## 给一个进程提供环境变量
+
+按 [env 插件说明](https://github.com/initx-collective/initx-plugin-env)配置私有 GitHub 或 GitLab 仓库。凭据可以通过 `INITX_ENV_TOKEN` 提供。本机配置文件中的令牌以明文保存。
+
+~~~bash
+pnpm add -D @initx-plugin/env
+initx env list
+initx env run demo -- npm test
+~~~
+
+把 `demo` 换成实际环境名。`run` 只向本次子进程注入配置。`pull` 会写入本地环境文件，`apply` 会更新指定仓库的 GitHub Actions Secrets。执行前确认目标。
+
+[返回 initx](/zh/projects/initx/) · [命令参考](/zh/projects/initx/reference)
+
 # initx 参考手册 — 命令、包与命名
 
 URL: https://projects.imba97.dev/zh/projects/initx/reference
@@ -6209,7 +6947,11 @@ ix --help
 | `initx --help` | 查看宿主 CLI 帮助。 |
 | `ix ...` | 使用短别名调用同一个宿主。 |
 
-具体工作流命令来自插件。例如 `initx user ...` 属于 Git 插件，`initx cp ...` 属于公钥复制插件。
+具体工作流命令来自插件。例如 `initx user ...` 属于 Git 插件，`initx cp ...` 属于剪贴板插件。
+
+## 常用插件
+
+[cp](https://github.com/initx-collective/initx-plugin-cp) 可以复制目录、公钥或私有片段。[env](https://github.com/initx-collective/initx-plugin-env) 管理环境配置。查看[插件使用指南](/zh/projects/initx/plugins)了解选择器、缓存和 CI 注入。
 
 ## 包命名
 
@@ -6561,6 +7303,7 @@ Mail Peon remains an assistant around an existing mailbox. It does not send mail
 
 - [Getting started](/projects/mail-peon/getting-started) — build the extension and connect Gmail or IMAP.
 - [Architecture](/projects/mail-peon/architecture) — see the MV3 service worker, relay, UI, and storage boundaries.
+- [Peon Hall](/projects/peon-hall/) manages the desktop service. [Peon Burrow](/projects/peon-burrow/) relays IMAP traffic and listens for IDLE notifications.
 - [Reference](/projects/mail-peon/reference) — modes, settings, providers, and message lifecycle terms.
 - [Privacy and security](/projects/mail-peon/privacy) — local data, AI input, credentials, and relay trust.
 - [Providers and sync](/projects/mail-peon/providers-and-sync) — Gmail, IMAP, cursors, and incremental fetch behavior.
@@ -6683,12 +7426,14 @@ Create a Google Cloud OAuth client for a Chrome extension, then enter the client
 
 Run the included relay locally:
 
+For a persistent service use [Peon Burrow](/projects/peon-burrow/getting-started) with [Peon Hall](/projects/peon-hall/). For development choose one of these extension scripts and avoid binding the service port twice.
+
 ```bash
 pnpm relay
 pnpm relay --port 9000 --token xxx --allow-hosts imap.example.com
 ```
 
-Use `ws://127.0.0.1:41316/` in the extension, then enter the IMAP host, username, and password. The relay is required because browser MV3 contexts expose `fetch` and WebSocket, not raw TCP.
+Use the actual listener address in the extension (default `ws://127.0.0.1:41316/`, port `9000` in the second example), then enter the IMAP host, username, and password. The relay is required because browser MV3 contexts expose `fetch` and WebSocket, not raw TCP.
 
 ## 3. Configure AI
 
@@ -6931,6 +7676,7 @@ Mail Peon 仍然是现有邮箱的助手，不负责发信、不替代邮箱搜�
 
 - [快速开始](/zh/projects/mail-peon/getting-started)
 - [架构](/zh/projects/mail-peon/architecture)
+- [Peon Hall](/zh/projects/peon-hall/) 管理桌面服务，[Peon Burrow](/zh/projects/peon-burrow/) 负责 IMAP 中继和 IDLE 监听。
 - [参考手册](/zh/projects/mail-peon/reference)
 - [隐私与安全](/zh/projects/mail-peon/privacy)
 - [邮箱与同步](/zh/projects/mail-peon/providers-and-sync)
@@ -7049,12 +7795,14 @@ pnpm dev
 
 ### IMAP
 
+常驻运行可以使用 [Peon Burrow](/zh/projects/peon-burrow/getting-started)，通过 [Peon Hall](/zh/projects/peon-hall/) 管理。以下两条是扩展仓库的调试方式，任选一条，避免与常驻服务占用同一端口。
+
 ```bash
 pnpm relay
 pnpm relay --port 9000 --token xxx --allow-hosts imap.example.com
 ```
 
-在扩展中填写 `ws://127.0.0.1:41316/`，再填写 IMAP 主机、用户名和密码。MV3 没有裸 TCP，所以 IMAP 必须经过中继。
+在扩展中填写实际地址（默认为 `ws://127.0.0.1:41316/`，第二条命令使用端口 `9000`），再填写 IMAP 主机、用户名和密码。MV3 没有裸 TCP，所以 IMAP 必须经过中继。
 
 ## 3. 配置 AI
 
@@ -8647,6 +9395,308 @@ pnpm test
 
 ---
 
+## Project: Peon Burrow
+
+# Peon Burrow — Overview
+
+URL: https://projects.imba97.dev/projects/peon-burrow/
+Language: en
+Project: peon-burrow
+Description: A local WebSocket to TCP/TLS relay with IMAP IDLE monitoring for Mail Peon and a standalone Rust CLI.
+
+# Peon Burrow
+
+Peon Burrow runs a local relay for [Mail Peon](/projects/mail-peon/). The extension connects over WebSocket. Burrow opens the TCP or TLS connection to the IMAP host and can keep an IMAP IDLE listener active.
+
+The Rust executable is named `burrow`. Run it in a terminal for development or manage the service through [Peon Hall](/projects/peon-hall/).
+
+[Getting started](/projects/peon-burrow/getting-started) · [Architecture](/projects/peon-burrow/architecture) · [FAQ](/projects/peon-burrow/faq) · [Source](https://github.com/mail-peon/peon-burrow)
+
+# Peon Burrow — Architecture
+
+URL: https://projects.imba97.dev/projects/peon-burrow/architecture
+Language: en
+Project: peon-burrow
+Description: Follow an IMAP request from a browser extension through the Rust relay to the mail server.
+
+# Peon Burrow — Architecture
+
+1. The extension opens a WebSocket to the loopback listener.
+2. The relay checks access rules, connects to the target and moves bytes in both directions with backpressure.
+3. An optional IDLE watcher keeps a mailbox connection open for notifications.
+
+The management channel exposes service status and diagnostics to [Peon Hall](/projects/peon-hall/). The relay, IPC and service crates have separate [stability notes](https://github.com/mail-peon/peon-burrow/blob/main/STABILITY.md).
+
+[Overview](/projects/peon-burrow/) · [Getting started](/projects/peon-burrow/getting-started) · [FAQ](/projects/peon-burrow/faq) · [Source](https://github.com/mail-peon/peon-burrow)
+
+# Peon Burrow — FAQ
+
+URL: https://projects.imba97.dev/projects/peon-burrow/faq
+Language: en
+Project: peon-burrow
+Description: Choose between the extension’s debug relay and the Rust service and diagnose a refused connection.
+
+# Peon Burrow — FAQ
+
+## Do I run both relays?
+
+Choose one. `pnpm relay` runs the TypeScript development script in the extension checkout. Burrow runs separately and supports service installation. Starting both on the same address causes a port conflict.
+
+## Why does the extension report a refused connection?
+
+Compare the actual listening port with the extension setting. For an installed CLI run `burrow status` and `burrow doctor`. Once the local connection works, check the IMAP hostname and TLS settings.
+
+[Overview](/projects/peon-burrow/) · [Getting started](/projects/peon-burrow/getting-started) · [Architecture](/projects/peon-burrow/architecture) · [Source](https://github.com/mail-peon/peon-burrow)
+
+# Peon Burrow — Getting started
+
+URL: https://projects.imba97.dev/projects/peon-burrow/getting-started
+Language: en
+Project: peon-burrow
+Description: Run a foreground IMAP relay from source and connect the browser extension.
+
+# Peon Burrow — Getting started
+
+Stop any existing development relay using the same port. With Rust and Cargo installed, run
+
+~~~bash
+git clone https://github.com/mail-peon/peon-burrow.git
+cd peon-burrow
+cargo run -p peon-burrow -- run --foreground
+~~~
+
+Check the listener address in the terminal. Enter it in [Mail Peon’s IMAP settings](/projects/mail-peon/getting-started). The default is `ws://127.0.0.1:41316/`. Configure the mail server separately and test a sync. Stop the foreground process with Ctrl+C.
+
+[Overview](/projects/peon-burrow/) · [Architecture](/projects/peon-burrow/architecture) · [FAQ](/projects/peon-burrow/faq) · [Source](https://github.com/mail-peon/peon-burrow)
+
+# Peon Burrow — 总览
+
+URL: https://projects.imba97.dev/zh/projects/peon-burrow/
+Language: zh-CN
+Project: peon-burrow
+Description: 为 Mail Peon 提供本机 WebSocket 到 TCP/TLS 转发与 IMAP IDLE 监听的 Rust 服务和 CLI。
+
+# Peon Burrow
+
+Peon Burrow 为 [Mail Peon](/zh/projects/mail-peon/) 提供本机中继。扩展通过 WebSocket 连接它，Burrow 再通过 TCP 或 TLS 连接 IMAP 服务器，还能维持 IMAP IDLE 监听。
+
+Rust 可执行程序名为 `burrow`。开发时可以在终端运行，也可以用 [Peon Hall](/zh/projects/peon-hall/) 管理系统服务。
+
+[快速开始](/zh/projects/peon-burrow/getting-started) · [架构](/zh/projects/peon-burrow/architecture) · [常见问题](/zh/projects/peon-burrow/faq) · [源码](https://github.com/mail-peon/peon-burrow)
+
+# Peon Burrow — 架构
+
+URL: https://projects.imba97.dev/zh/projects/peon-burrow/architecture
+Language: zh-CN
+Project: peon-burrow
+Description: 跟踪 IMAP 请求从浏览器扩展经过 Rust 中继到邮件服务器的路径。
+
+# Peon Burrow — 架构
+
+1. 扩展通过 WebSocket 连接本机回环地址。
+2. 中继检查访问规则，连接目标服务器，并通过背压控制双向字节流。
+3. 可选的 IDLE 监听维持邮箱长连接，等待新消息通知。
+
+管理通道向 [Peon Hall](/zh/projects/peon-hall/) 提供服务状态和诊断结果。中继、进程通信和服务组件各有对应的[稳定性说明](https://github.com/mail-peon/peon-burrow/blob/main/STABILITY.md)。
+
+[总览](/zh/projects/peon-burrow/) · [快速开始](/zh/projects/peon-burrow/getting-started) · [常见问题](/zh/projects/peon-burrow/faq) · [源码](https://github.com/mail-peon/peon-burrow)
+
+# Peon Burrow — 常见问题
+
+URL: https://projects.imba97.dev/zh/projects/peon-burrow/faq
+Language: zh-CN
+Project: peon-burrow
+Description: 选择扩展调试脚本或 Rust 中继服务，排查连接被拒绝的问题。
+
+# Peon Burrow — 常见问题
+
+## 需要同时运行两个中继吗？
+
+选择一种即可。`pnpm relay` 在扩展仓库运行 TypeScript 调试脚本。Burrow 可以独立运行和安装为服务。两者监听同一个地址时会发生端口冲突。
+
+## 为什么扩展提示连接被拒绝？
+
+先对照中继实际监听的端口和扩展设置。已经安装 CLI 时，可运行 `burrow status` 和 `burrow doctor`。本机连接成功后，再检查 IMAP 主机名和 TLS 设置。
+
+[总览](/zh/projects/peon-burrow/) · [快速开始](/zh/projects/peon-burrow/getting-started) · [架构](/zh/projects/peon-burrow/architecture) · [源码](https://github.com/mail-peon/peon-burrow)
+
+# Peon Burrow — 快速开始
+
+URL: https://projects.imba97.dev/zh/projects/peon-burrow/getting-started
+Language: zh-CN
+Project: peon-burrow
+Description: 从源码前台运行 IMAP 中继，并让浏览器扩展通过它同步邮件。
+
+# Peon Burrow — 快速开始
+
+先关闭占用同一端口的调试中继。准备好 Rust 和 Cargo 后运行
+
+~~~bash
+git clone https://github.com/mail-peon/peon-burrow.git
+cd peon-burrow
+cargo run -p peon-burrow -- run --foreground
+~~~
+
+查看终端显示的监听地址，填入 [Mail Peon 的 IMAP 设置](/zh/projects/mail-peon/getting-started)。默认地址为 `ws://127.0.0.1:41316/`。单独配置邮件服务器后，测试一次同步。按 Ctrl+C 停止前台进程。
+
+[总览](/zh/projects/peon-burrow/) · [架构](/zh/projects/peon-burrow/architecture) · [常见问题](/zh/projects/peon-burrow/faq) · [源码](https://github.com/mail-peon/peon-burrow)
+
+---
+
+## Project: Peon Hall
+
+# Peon Hall — Overview
+
+URL: https://projects.imba97.dev/projects/peon-hall/
+Language: en
+Project: peon-hall
+Description: A desktop manager for installing, starting and diagnosing the Mail Peon IMAP relay.
+
+# Peon Hall
+
+Peon Hall is the desktop control panel for [Peon Burrow](/projects/peon-burrow/), the IMAP relay used by [Mail Peon](/projects/mail-peon/). Use it to install or remove the service, check its status, change autostart and run diagnostics.
+
+Account setup and AI preferences stay in the browser extension. Gmail accounts connected by OAuth can skip the relay.
+
+[Getting started](/projects/peon-hall/getting-started) · [Architecture](/projects/peon-hall/architecture) · [FAQ](/projects/peon-hall/faq) · [Source](https://github.com/mail-peon/peon-hall)
+
+# Peon Hall — Architecture
+
+URL: https://projects.imba97.dev/projects/peon-hall/architecture
+Language: en
+Project: peon-hall
+Description: How a Tauri desktop client monitors and manages the Burrow service.
+
+# Peon Hall — Architecture
+
+The Vue interface shows status, version, port and diagnostics. Tauri queries Burrow over a local control channel such as a named pipe, Unix socket or loopback connection.
+
+Service changes use the bundled Burrow binary. Its `service` subcommands handle registration, requesting elevation when needed. Mail traffic goes through [Burrow](/projects/peon-burrow/architecture) independently of the GUI.
+
+[Overview](/projects/peon-hall/) · [Getting started](/projects/peon-hall/getting-started) · [FAQ](/projects/peon-hall/faq) · [Source](https://github.com/mail-peon/peon-hall)
+
+# Peon Hall — FAQ
+
+URL: https://projects.imba97.dev/projects/peon-hall/faq
+Language: en
+Project: peon-hall
+Description: Diagnose a missing sidecar or a relay that remains active after closing the GUI.
+
+# Peon Hall — FAQ
+
+## Why does the web preview lack service controls?
+
+`pnpm dev` starts the frontend. Use `pnpm tauri dev` for native operations. If the sidecar is missing, rebuild Burrow and repeat the platform-specific sync step.
+
+## Does closing the window stop the relay?
+
+An installed service has its own lifecycle. Use the stop control and confirm the reported state. Check autostart separately if it returns after login.
+
+[Overview](/projects/peon-hall/) · [Getting started](/projects/peon-hall/getting-started) · [Architecture](/projects/peon-hall/architecture) · [Source](https://github.com/mail-peon/peon-hall)
+
+# Peon Hall — Getting started
+
+URL: https://projects.imba97.dev/projects/peon-hall/getting-started
+Language: en
+Project: peon-hall
+Description: Run the Peon Hall interface against a local Peon Burrow build.
+
+# Peon Hall — Getting started
+
+For a desktop build, follow the [upstream prerequisites](https://github.com/mail-peon/peon-hall#readme) for Tauri 2, Rust and pnpm. Clone both repositories into the same parent directory. On Windows run
+
+~~~powershell
+git clone https://github.com/mail-peon/peon-burrow.git
+git clone https://github.com/mail-peon/peon-hall.git
+cd peon-burrow
+cargo build -p peon-burrow
+cd ../peon-hall
+pnpm install
+pwsh scripts/sync-sidecar.ps1
+pnpm tauri dev
+~~~
+
+On macOS or Linux replace the PowerShell step with `./scripts/sync-sidecar.sh`. To check a running relay, start [Burrow in the foreground](/projects/peon-burrow/getting-started) in another terminal and compare the port and status.
+
+[Overview](/projects/peon-hall/) · [Architecture](/projects/peon-hall/architecture) · [FAQ](/projects/peon-hall/faq) · [Source](https://github.com/mail-peon/peon-hall)
+
+# Peon Hall — 总览
+
+URL: https://projects.imba97.dev/zh/projects/peon-hall/
+Language: zh-CN
+Project: peon-hall
+Description: 用于安装、启停和诊断 Mail Peon 本机 IMAP 中继服务的桌面管理器。
+
+# Peon Hall
+
+Peon Hall 是 [Peon Burrow](/zh/projects/peon-burrow/) 的桌面控制面板，负责管理 [Mail Peon](/zh/projects/mail-peon/) 使用的 IMAP 中继。可以安装或卸载服务、查看状态、启停服务、切换自启动和运行诊断。
+
+邮箱账号与 AI 偏好在浏览器扩展中配置。通过 OAuth 连接 Gmail 时可以跳过中继。
+
+[快速开始](/zh/projects/peon-hall/getting-started) · [架构](/zh/projects/peon-hall/architecture) · [常见问题](/zh/projects/peon-hall/faq) · [源码](https://github.com/mail-peon/peon-hall)
+
+# Peon Hall — 架构
+
+URL: https://projects.imba97.dev/zh/projects/peon-hall/architecture
+Language: zh-CN
+Project: peon-hall
+Description: 了解 Tauri 客户端如何监控和管理 Burrow 服务。
+
+# Peon Hall — 架构
+
+Vue 界面显示状态、版本、端口和诊断结果。Tauri 通过命名管道、Unix 套接字或回环连接等本地控制通道查询 Burrow。
+
+变更服务时，桌面端调用随附的 Burrow 程序。它的 `service` 子命令负责注册服务，需要时请求提权。邮件流量由 [Burrow](/zh/projects/peon-burrow/architecture) 独立转发。
+
+[总览](/zh/projects/peon-hall/) · [快速开始](/zh/projects/peon-hall/getting-started) · [常见问题](/zh/projects/peon-hall/faq) · [源码](https://github.com/mail-peon/peon-hall)
+
+# Peon Hall — 常见问题
+
+URL: https://projects.imba97.dev/zh/projects/peon-hall/faq
+Language: zh-CN
+Project: peon-hall
+Description: 排查配套程序缺失和关闭窗口后中继仍在运行的问题。
+
+# Peon Hall — 常见问题
+
+## 为什么网页预览无法控制系统服务？
+
+`pnpm dev` 启动前端。使用原生功能需要运行 `pnpm tauri dev`。若提示缺少配套程序，重新构建 Burrow 并按当前平台执行同步脚本。
+
+## 关闭窗口会停止中继吗？
+
+已安装的服务独立运行。请在面板中停止服务并核对状态。如果重新登录后又启动，检查自启动设置。
+
+[总览](/zh/projects/peon-hall/) · [快速开始](/zh/projects/peon-hall/getting-started) · [架构](/zh/projects/peon-hall/architecture) · [源码](https://github.com/mail-peon/peon-hall)
+
+# Peon Hall — 快速开始
+
+URL: https://projects.imba97.dev/zh/projects/peon-hall/getting-started
+Language: zh-CN
+Project: peon-hall
+Description: 让 Peon Hall 桌面界面连接本地构建的 Peon Burrow。
+
+# Peon Hall — 快速开始
+
+按照[上游准备说明](https://github.com/mail-peon/peon-hall#readme)安装 Tauri 2 所需环境、Rust 和 pnpm。把两个仓库放在同一个父目录下。在 Windows 运行
+
+~~~powershell
+git clone https://github.com/mail-peon/peon-burrow.git
+git clone https://github.com/mail-peon/peon-hall.git
+cd peon-burrow
+cargo build -p peon-burrow
+cd ../peon-hall
+pnpm install
+pwsh scripts/sync-sidecar.ps1
+pnpm tauri dev
+~~~
+
+macOS 或 Linux 将 PowerShell 同步步骤换成 `./scripts/sync-sidecar.sh`。在另一个终端[前台运行 Burrow](/zh/projects/peon-burrow/getting-started)，对照面板中的端口和状态。
+
+[总览](/zh/projects/peon-hall/) · [架构](/zh/projects/peon-hall/architecture) · [常见问题](/zh/projects/peon-hall/faq) · [源码](https://github.com/mail-peon/peon-hall)
+
+---
+
 ## Project: PicGo FTP uploader
 
 # PicGo FTP uploader — Overview
@@ -9036,6 +10086,170 @@ pnpm build
 [源码与说明](https://github.com/imba97/picgo-plugin-sftp-uploader#readme)
 
 [总览](/zh/projects/picgo-plugin-sftp-uploader/) · [架构](/zh/projects/picgo-plugin-sftp-uploader/architecture) · [常见问题](/zh/projects/picgo-plugin-sftp-uploader/faq)
+
+---
+
+## Project: pmpx
+
+# pmpx — Overview
+
+URL: https://projects.imba97.dev/projects/pmpx/
+Language: en
+Project: pmpx
+Description: A CLI that selects a package manager from project files and delegates installs, builds and tests through plugins.
+
+# pmpx
+
+pmpx translates common project commands into calls to the package manager already used by a repository. The same `pmpx install` command can call pnpm in a frontend project and a different tool in another workspace.
+
+## Choose a backend
+
+The CLI ships without backends. Install the native tool and a matching plugin.
+
+- Rust projects use [Cargo](https://github.com/pmpx-rs/pmpx-plugin-cargo).
+- JavaScript projects can use [pnpm](https://github.com/pmpx-rs/pmpx-plugin-pnpm), [npm](https://github.com/pmpx-rs/pmpx-plugin-npm), [Yarn](https://github.com/pmpx-rs/pmpx-plugin-yarn) or [Bun](https://github.com/pmpx-rs/pmpx-plugin-bun).
+
+For unrelated tasks such as copying a public key, see [initx](/projects/initx/).
+
+[Getting started](/projects/pmpx/getting-started) · [Architecture](/projects/pmpx/architecture) · [FAQ](/projects/pmpx/faq) · [Source](https://github.com/pmpx-rs/pmpx)
+
+# pmpx — Architecture
+
+URL: https://projects.imba97.dev/projects/pmpx/architecture
+Language: en
+Project: pmpx
+Description: How project markers select a backend before a pmpx plugin runs.
+
+# pmpx — Architecture
+
+Detection reads installed plugin manifests before loading plugin code. A lockfile or workspace marker carries more weight than a generic manifest. The resolver picks a project family, then a backend within it.
+
+## Command execution
+
+The selected plugin translates the verb and arguments. pmpx launches the native command and returns its exit status. Arguments after `--` pass through, so `pmpx run dev -- --port 3000` forwards the port to the development script.
+
+[Overview](/projects/pmpx/) · [Getting started](/projects/pmpx/getting-started) · [FAQ](/projects/pmpx/faq) · [Source](https://github.com/pmpx-rs/pmpx)
+
+# pmpx — FAQ
+
+URL: https://projects.imba97.dev/projects/pmpx/faq
+Language: en
+Project: pmpx
+Description: Diagnose missing plugins and ambiguous project roots in mixed workspaces.
+
+# pmpx — FAQ
+
+## Why did pmpx return exit code 3?
+
+Check `pmpx plugin ls`, the project markers and the native executable on PATH. Installing pmpx alone leaves the plugin list empty.
+
+## Why did it choose a parent project?
+
+Run `pmpx --no-walk-up --explain install` in the intended directory. Use `-C` to choose a directory, `--plugin pnpm` for a single invocation or `.pmpx.toml` for a project preference.
+
+[Overview](/projects/pmpx/) · [Getting started](/projects/pmpx/getting-started) · [Architecture](/projects/pmpx/architecture) · [Source](https://github.com/pmpx-rs/pmpx)
+
+# pmpx — Getting started
+
+URL: https://projects.imba97.dev/projects/pmpx/getting-started
+Language: en
+Project: pmpx
+Description: Install the pnpm backend and inspect how pmpx chooses a package manager.
+
+# pmpx — Getting started
+
+With Rust 1.88 or newer and pnpm on your PATH, open a project with `pnpm-lock.yaml` and run
+
+~~~bash
+cargo install pmpx
+pmpx plugin add pnpm
+pmpx plugin ls
+pmpx --explain install
+~~~
+
+The last command reports the selection without installing dependencies. Confirm pnpm was selected. Run `pmpx install` to install project dependencies. Adding an argument changes the operation. For example, `pmpx install lodash` maps to `pnpm add lodash`.
+
+[Overview](/projects/pmpx/) · [Architecture](/projects/pmpx/architecture) · [FAQ](/projects/pmpx/faq) · [Source](https://github.com/pmpx-rs/pmpx)
+
+# pmpx — 总览
+
+URL: https://projects.imba97.dev/zh/projects/pmpx/
+Language: zh-CN
+Project: pmpx
+Description: 根据项目文件选择包管理器，通过插件统一安装依赖、构建和测试命令的 CLI。
+
+# pmpx
+
+pmpx 把常用项目命令翻译成仓库实际使用的包管理器命令。同一条 `pmpx install` 在前端项目中可以调用 pnpm，切换工作区后可以交给其他工具。
+
+## 选择适配插件
+
+CLI 本身不内置后端。需要同时安装原生工具和对应插件。
+
+- Rust 项目使用 [Cargo](https://github.com/pmpx-rs/pmpx-plugin-cargo)。
+- JavaScript 项目可选 [pnpm](https://github.com/pmpx-rs/pmpx-plugin-pnpm)、[npm](https://github.com/pmpx-rs/pmpx-plugin-npm)、[Yarn](https://github.com/pmpx-rs/pmpx-plugin-yarn) 或 [Bun](https://github.com/pmpx-rs/pmpx-plugin-bun)。
+
+需要复制公钥等日常操作时，可以使用 [initx](/zh/projects/initx/)。
+
+[快速开始](/zh/projects/pmpx/getting-started) · [架构](/zh/projects/pmpx/architecture) · [常见问题](/zh/projects/pmpx/faq) · [源码](https://github.com/pmpx-rs/pmpx)
+
+# pmpx — 架构
+
+URL: https://projects.imba97.dev/zh/projects/pmpx/architecture
+Language: zh-CN
+Project: pmpx
+Description: 了解 pmpx 如何根据项目标记选择插件并执行原生命令。
+
+# pmpx — 架构
+
+检测阶段先读取已安装插件的清单，无需加载插件代码。锁文件和工作区标记的权重高于通用清单。解析器先判断项目所属生态，再在其中选择具体工具。
+
+## 执行命令
+
+选中的插件翻译操作名和参数。pmpx 启动原生命令并返回它的退出码。`--` 后的内容原样传递，例如 `pmpx run dev -- --port 3000` 会把端口传给开发脚本。
+
+[总览](/zh/projects/pmpx/) · [快速开始](/zh/projects/pmpx/getting-started) · [常见问题](/zh/projects/pmpx/faq) · [源码](https://github.com/pmpx-rs/pmpx)
+
+# pmpx — 常见问题
+
+URL: https://projects.imba97.dev/zh/projects/pmpx/faq
+Language: zh-CN
+Project: pmpx
+Description: 排查插件缺失和混合工作区的项目根目录识别问题。
+
+# pmpx — 常见问题
+
+## 为什么返回退出码 3？
+
+检查 `pmpx plugin ls`、项目标记和 PATH 中的原生程序。只安装 pmpx 时，插件列表仍为空。
+
+## 为什么选中了上层项目？
+
+在目标目录运行 `pmpx --no-walk-up --explain install`。用 `-C` 指定目录，用 `--plugin pnpm` 覆盖本次选择，或在 `.pmpx.toml` 里保存项目偏好。
+
+[总览](/zh/projects/pmpx/) · [快速开始](/zh/projects/pmpx/getting-started) · [架构](/zh/projects/pmpx/architecture) · [源码](https://github.com/pmpx-rs/pmpx)
+
+# pmpx — 快速开始
+
+URL: https://projects.imba97.dev/zh/projects/pmpx/getting-started
+Language: zh-CN
+Project: pmpx
+Description: 安装 pnpm 插件，查看 pmpx 选择包管理器的依据。
+
+# pmpx — 快速开始
+
+准备 Rust 1.88 或更高版本，并确认 PATH 中能找到 pnpm。在包含 `pnpm-lock.yaml` 的项目中运行
+
+~~~bash
+cargo install pmpx
+pmpx plugin add pnpm
+pmpx plugin ls
+pmpx --explain install
+~~~
+
+最后一条命令只解释选择结果。确认选中 pnpm 后，运行 `pmpx install` 安装项目依赖。带上包名会改变操作，例如 `pmpx install lodash` 会调用 `pnpm add lodash`。
+
+[总览](/zh/projects/pmpx/) · [架构](/zh/projects/pmpx/architecture) · [常见问题](/zh/projects/pmpx/faq) · [源码](https://github.com/pmpx-rs/pmpx)
 
 ---
 
@@ -9992,200 +11206,356 @@ await runStageCommand('Build', 'pnpm', ['build'], {
 URL: https://projects.imba97.dev/projects/synra/
 Language: en
 Project: synra
-Description: Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.
+Description: Pair devices on a trusted LAN and use native plugins to exchange files, send text and control desktop shortcuts.
 
 # Synra
 
-Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.
+Synra connects devices on a trusted local network. Pair a phone and a computer once, then choose which plugins can exchange data or request input. The current [native application](https://github.com/synra-rs/synra) is in development. The desktop uses Rust and GPUI. Android is a Kotlin and Compose preview.
 
-| Project detail | Value |
-| --- | --- |
-| Stack | TypeScript |
-| Input | User opens a feature |
-| Output | Web, Electron or mobile view |
-| Maintainer | [imba97](/about) |
+## What can I do after pairing?
 
-[How do I start a mobile target?](/projects/synra/faq)
+| Task | Plugin | What to check |
+| --- | --- | --- |
+| Send text or fetch a selected file | [Synra](https://github.com/synra-rs/synra-plugin-synra) | Confirm the receiving device and plugin. |
+| Trigger Save or Undo on the computer | [Hotkey](https://github.com/synra-rs/synra-plugin-hotkey) | Focus the target window first. |
+| Use the phone as a touchpad | [Touchpad](https://github.com/synra-rs/synra-plugin-touchpad) | Physical pointer control still needs device testing. |
+| Build a native plugin | [Starter](https://github.com/synra-rs/synra-plugin-starter) | Match the SDK and host revisions. |
 
-[Source and README](https://github.com/synra-app/synra#readme)
+Follow the [device guide](https://synra-app.dev/guide/introduction) or explore the [Rust kernel](/projects/synra-core/).
 
-[Getting started](/projects/synra/getting-started) · [Architecture](/projects/synra/architecture) · [FAQ](/projects/synra/faq)
+[Getting started](/projects/synra/getting-started) · [Architecture](/projects/synra/architecture) · [FAQ](/projects/synra/faq) · [Source](https://github.com/synra-rs/synra)
 
 # Synra — Architecture
 
 URL: https://projects.imba97.dev/projects/synra/architecture
 Language: en
 Project: synra
-Description: Synra — apps/frontend renders the shared interface. apps/electron and apps/mobile integrate it with each platform. The host manages plugin registration and lifecycle.
+Description: How Synra splits device connections, native rendering and file storage between the host and plugins.
 
 # Synra — Architecture
 
-`apps/frontend` renders the shared interface. `apps/electron` and `apps/mobile` integrate it with each platform. The host manages plugin registration and lifecycle.
+[Synra Core](/projects/synra-core/architecture) handles discovery, pairing, permissions and transfer tasks. The desktop and Android hosts draw native controls from the plugin view and mediate local OS operations.
 
-## Data flow
+## Where files go
 
-~~~text
-User opens a feature
-  ↓
-Vue frontend and plugin host
-  ↓
-Web, Electron or mobile view
-~~~
+A sender addresses the enabled plugin with the same ID on the paired device. The receiver checks its file capability and asks for approval. After verification the host commits a copy to plugin-private storage. Files with identical names remain separate.
 
-## Local development preview (unreleased)
+The base plugin presents progress, recent tasks and saved files. Restarting clears session history while keeping completed copies. Windows can locate a file and Android can export a copy.
 
-The plugin SDK prototype adds `ctx.page.register` on entry and `useSynraNavigate()` for switching pages by path or key. Both depend on a matching host.
+See the [host implementation](https://github.com/synra-rs/synra#readme) for transfer limits and permission rules.
 
-[Source and README](https://github.com/synra-app/synra#readme)
-
-[Overview](/projects/synra/) · [Getting started](/projects/synra/getting-started) · [FAQ](/projects/synra/faq)
+[Overview](/projects/synra/) · [Getting started](/projects/synra/getting-started) · [FAQ](/projects/synra/faq) · [Source](https://github.com/synra-rs/synra)
 
 # Synra — FAQ
 
 URL: https://projects.imba97.dev/projects/synra/faq
 Language: en
 Project: synra
-Description: Synra — How do I start a mobile target?
+Description: Diagnose plugin availability and distinguish current Synra hosts from older web clients.
 
 # Synra — FAQ
 
-## How do I start a mobile target?
+## The device is paired. Why is the action unavailable?
 
-Use `pnpm dev:android` or `pnpm dev:ios` with the corresponding native toolchain. Start with the web target to check shared UI changes.
+Check whether the same plugin is installed and enabled on both ends. Review its capabilities. A timeout leaves the remote state unknown. For Hotkey, also check the foreground window and the target app’s privileges.
 
-## How do I check a local build?
+## Which repository should I use?
 
-Follow [Getting started](/projects/synra/getting-started) to prepare the checkout, then run `pnpm dev`.
+Start with the [native host](https://github.com/synra-rs/synra). The [Vue/Electron project](https://github.com/synra-app/synra) describes an earlier implementation. The [Tauri client](https://github.com/synra-rs/synra-app) and [JavaScript packages](https://github.com/synra-rs/synra-js) are marked unmaintained. New plugins use the [Rust/Wasm toolchain](/projects/synra-core/getting-started).
 
-[Source and README](https://github.com/synra-app/synra#readme)
+## Can I use an untrusted network?
 
-[Overview](/projects/synra/) · [Getting started](/projects/synra/getting-started) · [Architecture](/projects/synra/architecture)
+Keep devices on a trusted LAN. The current host documents protected attachment transfers separately from text and plugin synchronization. Pairing alone provides no general guarantee of encrypted traffic.
+
+[Overview](/projects/synra/) · [Getting started](/projects/synra/getting-started) · [Architecture](/projects/synra/architecture) · [Source](https://github.com/synra-rs/synra)
 
 # Synra — Getting started
 
 URL: https://projects.imba97.dev/projects/synra/getting-started
 Language: en
 Project: synra
-Description: Synra — Open the URL printed by the frontend dev server. For a desktop session, run pnpm dev:electron from the workspace root.
+Description: Pair two devices and verify a file transfer in the Windows and Android previews.
 
 # Synra — Getting started
 
-## Work from source
+## Pair and transfer
 
-~~~bash
-git clone https://github.com/synra-app/synra.git
-cd synra
-pnpm install
-pnpm dev
+1. Open Synra on two devices on a trusted LAN. Select the other device and approve the pairing request there. Pairing works before any plugin is installed.
+2. On Windows, review and enable the [base plugin](https://github.com/synra-rs/synra-plugin-synra). Sync it to the Android preview and approve installation on the phone.
+3. Select a small test file in Explorer. On the phone, choose the text and file action, select the computer and request the file.
+4. Check the request and the progress indicator. Open **My Files** in the plugin to verify the copy. On Android, save it elsewhere if another app needs it.
+
+## Build the desktop preview
+
+Use MSVC and the Windows SDK. Check out [synra-core](https://github.com/synra-rs/synra-core) beside the app at the `core` revision listed in [native-revisions.ps1](https://github.com/synra-rs/synra/blob/main/scripts/native-revisions.ps1). From the application checkout run
+
+~~~powershell
+cargo run --locked -p synra-desktop
 ~~~
 
-## Try it in practice
+See the [Android build instructions](https://github.com/synra-rs/synra/tree/main/android) for the mobile host.
 
-Open the URL printed by the frontend dev server. For a desktop session, run `pnpm dev:electron` from the workspace root.
-
-[Source and README](https://github.com/synra-app/synra#readme)
-
-[Overview](/projects/synra/) · [Architecture](/projects/synra/architecture) · [FAQ](/projects/synra/faq)
+[Overview](/projects/synra/) · [Architecture](/projects/synra/architecture) · [FAQ](/projects/synra/faq) · [Source](https://github.com/synra-rs/synra)
 
 # Synra — 总览
 
 URL: https://projects.imba97.dev/zh/projects/synra/
 Language: zh-CN
 Project: synra
-Description: Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。
+Description: 在可信局域网内配对设备，通过原生插件传文件、互发文字或控制电脑快捷键。
 
 # Synra
 
-Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。
+Synra 让可信局域网内的设备通过插件协作。手机和电脑配对后，可以分别授权插件传输数据或操作电脑。[原生应用](https://github.com/synra-rs/synra)仍在开发中，桌面端使用 Rust 和 GPUI，Android 预览版使用 Kotlin 和 Compose。
 
-| 项目信息 | 说明 |
-| --- | --- |
-| 技术栈 | TypeScript |
-| 输入 | 用户打开功能 |
-| 输出 | Web、Electron 或移动端界面 |
-| 维护者 | [imba97](/zh/about) |
+## 配对后能做什么？
 
-[如何启动移动端？](/zh/projects/synra/faq)
+| 任务 | 插件 | 使用条件 |
+| --- | --- | --- |
+| 互传文字、获取电脑选中的文件 | [Synra 基础插件](https://github.com/synra-rs/synra-plugin-synra) | 核对接收设备和目标插件 |
+| 用手机触发电脑上的保存、撤销等快捷键 | [Hotkey](https://github.com/synra-rs/synra-plugin-hotkey) | 先把目标窗口放到前台 |
+| 把手机当作触控板 | [Touchpad](https://github.com/synra-rs/synra-plugin-touchpad) | 实际指针操作仍待真机验证 |
+| 开发原生插件 | [Starter](https://github.com/synra-rs/synra-plugin-starter) | 核对 SDK 与宿主版本 |
 
-[源码与说明](https://github.com/synra-app/synra#readme)
+使用设备请看[官方指南](https://synra-app.dev/zh/guide/introduction)，开发和集成请看 [Rust 内核](/zh/projects/synra-core/)。
 
-[快速开始](/zh/projects/synra/getting-started) · [架构](/zh/projects/synra/architecture) · [常见问题](/zh/projects/synra/faq)
+[快速开始](/zh/projects/synra/getting-started) · [架构](/zh/projects/synra/architecture) · [常见问题](/zh/projects/synra/faq) · [源码](https://github.com/synra-rs/synra)
 
 # Synra — 架构
 
 URL: https://projects.imba97.dev/zh/projects/synra/architecture
 Language: zh-CN
 Project: synra
-Description: Synra — apps/frontend 渲染共享界面，apps/electron 和 apps/mobile 负责各平台集成。宿主管理插件注册和生命周期。
+Description: 了解 Synra 宿主与插件如何分工处理设备连接、原生界面和文件存储。
 
 # Synra — 架构
 
-`apps/frontend` 渲染共享界面，`apps/electron` 和 `apps/mobile` 负责各平台集成。宿主管理插件注册和生命周期。
+[Synra 内核](/zh/projects/synra-core/architecture)管理发现、配对、权限和传输任务。桌面端和 Android 宿主根据插件提供的界面描述绘制原生控件，负责调用本机系统能力。
 
-## 数据流
+## 文件存到哪里？
 
-~~~text
-用户打开功能
-  ↓
-Vue 前端与插件宿主
-  ↓
-Web、Electron 或移动端界面
-~~~
+发送方把附件投递给配对设备上已启用的同 ID 插件。接收端检查文件权限并请求确认。文件通过校验后，宿主把副本写入插件私有空间，同名文件分开存放。
 
-## 本地开发中，尚未发布
+基础插件负责显示进度、近期任务和已保存的文件。重启后本次运行的记录会清空，已接收的文件仍然保留。Windows 可以定位文件，Android 可以另存。
 
-插件 SDK 原型支持在进入插件时调用 `ctx.page.register` 注册页面，并通过 `useSynraNavigate()` 按路径或键名切换页面。两者均需配套宿主。
+容量限制和授权规则见[宿主说明](https://github.com/synra-rs/synra#readme)。
 
-[源码与说明](https://github.com/synra-app/synra#readme)
-
-[总览](/zh/projects/synra/) · [快速开始](/zh/projects/synra/getting-started) · [常见问题](/zh/projects/synra/faq)
+[总览](/zh/projects/synra/) · [快速开始](/zh/projects/synra/getting-started) · [常见问题](/zh/projects/synra/faq) · [源码](https://github.com/synra-rs/synra)
 
 # Synra — 常见问题
 
 URL: https://projects.imba97.dev/zh/projects/synra/faq
 Language: zh-CN
 Project: synra
-Description: Synra — 如何启动移动端？
+Description: 排查设备已配对却无法操作的问题，区分原生客户端和早期 Web 实现。
 
 # Synra — 常见问题
 
-## 如何启动移动端？
+## 已经配对，为什么操作仍然不可用？
 
-安装相应的原生工具链后使用 `pnpm dev:android` 或 `pnpm dev:ios`。共享界面改动可先在 Web 端验证。
+检查两端是否安装并启用同一插件，再核对权限。检查超时时，对端状态仍然未知。使用 Hotkey 时还要检查前台窗口和目标应用的权限等级。
 
-## 如何在本地验证？
+## 应该从哪个仓库开始？
 
-按[快速开始](/zh/projects/synra/getting-started)准备源码，然后运行 `pnpm dev`。
+当前入口是[原生宿主](https://github.com/synra-rs/synra)。[Vue/Electron 项目](https://github.com/synra-app/synra)保留了早期实现。[Tauri 客户端](https://github.com/synra-rs/synra-app)和 [JavaScript 包](https://github.com/synra-rs/synra-js)已注明停止维护。新插件使用 [Rust/Wasm 工具链](/zh/projects/synra-core/getting-started)。
 
-[源码与说明](https://github.com/synra-app/synra#readme)
+## 能在陌生网络上使用吗？
 
-[总览](/zh/projects/synra/) · [快速开始](/zh/projects/synra/getting-started) · [架构](/zh/projects/synra/architecture)
+请使用可信局域网。当前宿主对附件传输有单独的保护机制，文字和插件同步仍依赖可信网络。仅凭配对无法判断所有流量都已加密。
+
+[总览](/zh/projects/synra/) · [快速开始](/zh/projects/synra/getting-started) · [架构](/zh/projects/synra/architecture) · [源码](https://github.com/synra-rs/synra)
 
 # Synra — 快速开始
 
 URL: https://projects.imba97.dev/zh/projects/synra/getting-started
 Language: zh-CN
 Project: synra
-Description: Synra — 打开前端开发服务器输出的地址。需要桌面环境时，在工作区根目录运行 pnpm dev:electron。
+Description: 在 Windows 和 Android 预览版之间配对设备，验证一次文件传输。
 
 # Synra — 快速开始
 
-## 从源码运行
+## 配对和传文件
 
-~~~bash
-git clone https://github.com/synra-app/synra.git
-cd synra
-pnpm install
-pnpm dev
+1. 在可信局域网内的两台设备上启动 Synra。选择对方设备，在接收端确认配对。配对前无需安装插件。
+2. 在 Windows 审核并启用[基础插件](https://github.com/synra-rs/synra-plugin-synra)，同步到 Android 预览版，在手机确认安装。
+3. 在资源管理器选中一个小型测试文件。手机打开「传文字和文件」，选择电脑，再点「获取电脑文件」。
+4. 核对请求和传输进度，在插件的「我的文件」中查看副本。若要交给其他应用使用，可在 Android 上另存。
+
+## 从源码启动桌面预览版
+
+准备 MSVC 和 Windows SDK。在应用目录旁放置 [synra-core](https://github.com/synra-rs/synra-core)，按[联调版本表](https://github.com/synra-rs/synra/blob/main/scripts/native-revisions.ps1)选择 `core` 对应的提交。在应用仓库根目录运行
+
+~~~powershell
+cargo run --locked -p synra-desktop
 ~~~
 
-## 实际用法
+手机端参阅 [Android 构建说明](https://github.com/synra-rs/synra/tree/main/android)。
 
-打开前端开发服务器输出的地址。需要桌面环境时，在工作区根目录运行 `pnpm dev:electron`。
+[总览](/zh/projects/synra/) · [架构](/zh/projects/synra/architecture) · [常见问题](/zh/projects/synra/faq) · [源码](https://github.com/synra-rs/synra)
 
-[源码与说明](https://github.com/synra-app/synra#readme)
+---
 
-[总览](/zh/projects/synra/) · [架构](/zh/projects/synra/architecture) · [常见问题](/zh/projects/synra/faq)
+## Project: synra-core
+
+# synra-core — Overview
+
+URL: https://projects.imba97.dev/projects/synra-core/
+Language: en
+Project: synra-core
+Description: Rust libraries and tools for Synra hosts, device pairing, file transfers and permissioned Wasm plugins.
+
+# synra-core
+
+synra-core provides the Rust runtime shared by [Synra](/projects/synra/) hosts. It manages pairing, permissions, file transfers and Wasm execution. The workspace is under development.
+
+- **Host developers** integrate the workspace libraries or inspect the headless `synra` and `synra-daemon` entry points.
+- **Plugin authors** use `synra-plugin-sdk` and the `synra-plugin` CLI. Start with the [authoring guide](https://synra-app.dev/plugins/getting-started).
+- **Device users** can [pair devices in the application](/projects/synra/getting-started) without building the kernel.
+
+[Getting started](/projects/synra-core/getting-started) · [Architecture](/projects/synra-core/architecture) · [FAQ](/projects/synra-core/faq) · [Source](https://github.com/synra-rs/synra-core)
+
+# synra-core — Architecture
+
+URL: https://projects.imba97.dev/projects/synra-core/architecture
+Language: en
+Project: synra-core
+Description: Trace a plugin action through a Synra host and the Rust runtime.
+
+# synra-core — Architecture
+
+## From discovery to execution
+
+1. UDP discovery locates a peer. The receiving device confirms pairing.
+2. The host loads a Wasm component and renders its view using platform controls.
+3. The runtime checks capabilities and execution budgets. A host adapter performs approved platform operations.
+4. Transfer tasks report progress and verify chunks before the receiver can use the file.
+
+See the [capability reference](https://synra-app.dev/reference/capabilities) for host support and [design records](https://github.com/synra-rs/design-docs) for background.
+
+[Overview](/projects/synra-core/) · [Getting started](/projects/synra-core/getting-started) · [FAQ](/projects/synra-core/faq) · [Source](https://github.com/synra-rs/synra-core)
+
+# synra-core — FAQ
+
+URL: https://projects.imba97.dev/projects/synra-core/faq
+Language: en
+Project: synra-core
+Description: Check version compatibility and diagnose a plugin that builds but fails on a host.
+
+# synra-core — FAQ
+
+## Why does the host reject a valid package?
+
+Verification checks the package. A host also checks the supported contract, permissions and available adapters. Compare the SDK, CLI and host revisions with the [compatibility notes](https://github.com/synra-rs/synra-core/blob/main/STABILITY.md).
+
+## Can I reuse a Web plugin?
+
+Native plugins expose views through Rust/Wasm. Rebuild the interaction with [Starter](https://github.com/synra-rs/synra-plugin-starter). The current renderer does not inject `window.synra`.
+
+[Overview](/projects/synra-core/) · [Getting started](/projects/synra-core/getting-started) · [Architecture](/projects/synra-core/architecture) · [Source](https://github.com/synra-rs/synra-core)
+
+# synra-core — Getting started
+
+URL: https://projects.imba97.dev/projects/synra-core/getting-started
+Language: en
+Project: synra-core
+Description: Build, verify and package a native Rust/Wasm plugin with the Synra authoring CLI.
+
+# synra-core — Getting started
+
+Follow the [host toolchain instructions](https://github.com/synra-rs/synra#readme) to install the matching `synra-plugin` CLI and Wasm target. In an empty working directory run
+
+~~~bash
+synra-plugin new @acme/native-demo --template native --dir native-demo
+cd native-demo
+cargo test
+synra-plugin build
+synra-plugin verify --dir dist
+synra-plugin pack --dir dist --out plugin.synra
+~~~
+
+Review the requested permissions before importing `plugin.synra` into a test host. Compare the page and event handlers with [Starter](https://github.com/synra-rs/synra-plugin-starter).
+
+[Overview](/projects/synra-core/) · [Architecture](/projects/synra-core/architecture) · [FAQ](/projects/synra-core/faq) · [Source](https://github.com/synra-rs/synra-core)
+
+# synra-core — 总览
+
+URL: https://projects.imba97.dev/zh/projects/synra-core/
+Language: zh-CN
+Project: synra-core
+Description: 为 Synra 宿主提供设备配对、文件传输和 Wasm 插件授权的 Rust 内核与开发工具。
+
+# synra-core
+
+synra-core 是 [Synra 应用](/zh/projects/synra/)各端共用的 Rust 运行时，管理配对、权限、文件传输和 Wasm 执行。当前工作区仍处于开发阶段。
+
+- **宿主开发者**可以集成工作区内的库，或查看无界面的 `synra` 与 `synra-daemon` 入口。
+- **插件作者**使用 `synra-plugin-sdk` 和 `synra-plugin` CLI，详见[插件开发指南](https://synra-app.dev/zh/plugins/getting-started)。
+- **设备用户**可以直接[在应用里配对](/zh/projects/synra/getting-started)，无需构建内核。
+
+[快速开始](/zh/projects/synra-core/getting-started) · [架构](/zh/projects/synra-core/architecture) · [常见问题](/zh/projects/synra-core/faq) · [源码](https://github.com/synra-rs/synra-core)
+
+# synra-core — 架构
+
+URL: https://projects.imba97.dev/zh/projects/synra-core/architecture
+Language: zh-CN
+Project: synra-core
+Description: 一次插件操作如何经过 Synra 宿主与 Rust 运行时。
+
+# synra-core — 架构
+
+## 从发现设备到执行操作
+
+1. 设备通过 UDP 发现对端，接收方确认配对。
+2. 宿主加载 Wasm 组件，使用平台控件渲染插件界面。
+3. 运行时检查能力授权和执行预算。平台适配器执行已获授权的系统操作。
+4. 传输任务报告分块传输进度，接收端通过校验后才能使用文件。
+
+各端支持范围见[能力参考](https://synra-app.dev/zh/reference/capabilities)，设计背景见[设计记录](https://github.com/synra-rs/design-docs)。
+
+[总览](/zh/projects/synra-core/) · [快速开始](/zh/projects/synra-core/getting-started) · [常见问题](/zh/projects/synra-core/faq) · [源码](https://github.com/synra-rs/synra-core)
+
+# synra-core — 常见问题
+
+URL: https://projects.imba97.dev/zh/projects/synra-core/faq
+Language: zh-CN
+Project: synra-core
+Description: 检查 SDK 版本和宿主支持范围，定位插件构建成功却无法加载的原因。
+
+# synra-core — 常见问题
+
+## 插件包通过校验，为什么宿主仍然拒绝？
+
+包校验只覆盖产物。宿主还要检查支持的契约、权限和平台能力。对照[兼容性说明](https://github.com/synra-rs/synra-core/blob/main/STABILITY.md)核对 SDK、CLI 和宿主版本。
+
+## 能复用原来的 Web 插件吗？
+
+原生插件通过 Rust/Wasm 提供界面，可以参照 [Starter](https://github.com/synra-rs/synra-plugin-starter) 重建交互。当前渲染器不再注入 `window.synra`。
+
+[总览](/zh/projects/synra-core/) · [快速开始](/zh/projects/synra-core/getting-started) · [架构](/zh/projects/synra-core/architecture) · [源码](https://github.com/synra-rs/synra-core)
+
+# synra-core — 快速开始
+
+URL: https://projects.imba97.dev/zh/projects/synra-core/getting-started
+Language: zh-CN
+Project: synra-core
+Description: 用 Synra 插件 CLI 创建、校验和打包原生 Rust/Wasm 插件。
+
+# synra-core — 快速开始
+
+按[宿主工具链说明](https://github.com/synra-rs/synra#readme)安装匹配版本的 `synra-plugin` CLI 和 Wasm 编译目标。在空工作目录运行
+
+~~~bash
+synra-plugin new @acme/native-demo --template native --dir native-demo
+cd native-demo
+cargo test
+synra-plugin build
+synra-plugin verify --dir dist
+synra-plugin pack --dir dist --out plugin.synra
+~~~
+
+将 `plugin.synra` 导入测试宿主前，先核对申请的权限。可以对照 [Starter](https://github.com/synra-rs/synra-plugin-starter) 查看页面与事件的处理方式。
+
+[总览](/zh/projects/synra-core/) · [架构](/zh/projects/synra-core/architecture) · [常见问题](/zh/projects/synra-core/faq) · [源码](https://github.com/synra-rs/synra-core)
 
 ---
 

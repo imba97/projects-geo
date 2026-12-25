@@ -2,10 +2,10 @@
 > The bilingual documentation site for flash-nexus, flash-tunnel, and flash-dns.
 > 面向 flash-nexus、flash-tunnel 和 flash-dns 的中英文文档站。
 Canonical project page: https://projects.imba97.dev/projects/flash-tunnel-docs/
-GitHub: https://github.com/flash-tunnel/docs
-Documentation: https://flash-tunnel.imba97.dev
+GitHub: https://github.com/flash-nexus/docs
+Documentation: https://flash-nexus.imba97.dev
 Status: documented
-Last verified: 2026-12-25
+Last verified: 2026-12-26
 ## English documentation
 - [flash-tunnel-docs](https://projects.imba97.dev/projects/flash-tunnel-docs/): The bilingual documentation site for flash-nexus, flash-tunnel, and flash-dns.
 - [flash-tunnel-docs Architecture](https://projects.imba97.dev/projects/flash-tunnel-docs/architecture): How the VitePress site keeps its two locales in sync and deploys to GitHub Pages.

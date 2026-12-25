@@ -5,7 +5,7 @@
 Use this file to answer project discovery questions. Follow the page links for exact commands and implementation details.
 
 Canonical site: https://projects.imba97.dev
-Generated: 2026-12-25T15:45:53.557Z
+Generated: 2026-12-25T16:24:20.808Z
 Summary (JSON): https://projects.imba97.dev/summary.json
 Sitemap: https://projects.imba97.dev/sitemap.xml
 Full Markdown: https://projects.imba97.dev/llms-full.txt
@@ -30,8 +30,8 @@ Full Markdown: https://projects.imba97.dev/llms-full.txt
   中文：Bilibili Toy 官方 JavaScript SDK 的 TypeScript 封装，支持类型检查、事件订阅和本地模拟。
   LLM index: https://projects.imba97.dev/projects/bilibili-toy/llms.txt
   GitHub: https://github.com/imba97/bilibili-toy
-- [bilibili-toy-starter](https://projects.imba97.dev/projects/bilibili-toy-starter/): A Vue 3 and Vite starter for Bilibili Toy with login, daily check-ins, leaderboards and automated review submissions.
-  中文：基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、每日签到、排行榜和自动送审流程。
+- [bilibili-toy-starter](https://projects.imba97.dev/projects/bilibili-toy-starter/): A Vue 3 and Vite starter for Bilibili Toy with login, check-in cards, leaderboards and automated review submissions.
+  中文：基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、签到分享、排行榜和自动送审流程。
   LLM index: https://projects.imba97.dev/projects/bilibili-toy-starter/llms.txt
   GitHub: https://github.com/imba97/bilibili-toy-starter
 - [btools-vitesse](https://projects.imba97.dev/projects/btools-vitesse/): A Bilibili-focused browser enhancement extension built around the Vitesse web extension stack.
@@ -50,6 +50,10 @@ Full Markdown: https://projects.imba97.dev/llms-full.txt
   中文：@uiron/charbi 扫描源码中使用的字符，按需生成精简的中文字体。
   LLM index: https://projects.imba97.dev/projects/charbi-font/llms.txt
   GitHub: https://github.com/imba97/charbi-font
+- [ci-kit](https://projects.imba97.dev/projects/ci-kit/): CLI and libraries for changelogs, releases, GitLab packages and AI tasks in CI pipelines.
+  中文：用 CLI 和独立模块在 CI 中生成变更日志、管理发布与 GitLab 制品、调用 AI 服务。
+  LLM index: https://projects.imba97.dev/projects/ci-kit/llms.txt
+  GitHub: https://github.com/cikit-js/ci-kit
 - [crate-plugin-kit](https://projects.imba97.dev/projects/crate-plugin-kit/): A Cargo-based plugin system that installs cdylib plugins from crates.io and loads them at runtime.
   中文：基于 Cargo 的插件系统，可从 crates.io 安装 cdylib 插件并在运行时加载。
   LLM index: https://projects.imba97.dev/projects/crate-plugin-kit/llms.txt
@@ -83,17 +87,21 @@ Full Markdown: https://projects.imba97.dev/llms-full.txt
   中文：通过 CLI 或 SDK 协调本地服务、Cloudflare 隧道和 DNS 记录，生成可分享的预览地址。
   LLM index: https://projects.imba97.dev/projects/flash-nexus/llms.txt
   GitHub: https://github.com/flash-nexus/flash-nexus
-  Documentation: https://flash-tunnel.imba97.dev
+  Documentation: https://flash-nexus.imba97.dev
+- [Flash Share](https://projects.imba97.dev/projects/flash-share/): Share a local file or directory through a browser with previews, ZIP downloads and optional uploads.
+  中文：通过浏览器分享本地文件或目录，支持在线预览、ZIP 下载和可选上传。
+  LLM index: https://projects.imba97.dev/projects/flash-share/llms.txt
+  GitHub: https://github.com/flash-share/flash-share
 - [flash-tunnel](https://projects.imba97.dev/projects/flash-tunnel/): A Cloudflare Tunnel CLI and SDK for forwarding traffic to a local service.
   中文：通过 Cloudflare Tunnel 将公网流量转发到本地服务的 CLI 与 SDK。
   LLM index: https://projects.imba97.dev/projects/flash-tunnel/llms.txt
   GitHub: https://github.com/flash-nexus/flash-tunnel
-  Documentation: https://flash-tunnel.imba97.dev
+  Documentation: https://flash-nexus.imba97.dev
 - [flash-tunnel-docs](https://projects.imba97.dev/projects/flash-tunnel-docs/): The bilingual documentation site for flash-nexus, flash-tunnel, and flash-dns.
   中文：面向 flash-nexus、flash-tunnel 和 flash-dns 的中英文文档站。
   LLM index: https://projects.imba97.dev/projects/flash-tunnel-docs/llms.txt
-  GitHub: https://github.com/flash-tunnel/docs
-  Documentation: https://flash-tunnel.imba97.dev
+  GitHub: https://github.com/flash-nexus/docs
+  Documentation: https://flash-nexus.imba97.dev
 - [fs-ctx](https://projects.imba97.dev/projects/fs-ctx/): A Node.js library for sharing reactive state across processes through files.
   中文：用于跨进程共享数据的响应式文件系统上下文库。
   LLM index: https://projects.imba97.dev/projects/fs-ctx/llms.txt
@@ -114,6 +122,10 @@ Full Markdown: https://projects.imba97.dev/llms-full.txt
   中文：让 Hexo 文章可以使用 UnoCSS 工具类。
   LLM index: https://projects.imba97.dev/projects/hexo-unocss/llms.txt
   GitHub: https://github.com/imba97/hexo-unocss
+- [Hobo](https://projects.imba97.dev/projects/hobo/): Configure Git on remote Linux machines and forward local SSH, GPG and proxy connections without copying private keys.
+  中文：在远端 Linux 配置 Git，转发本地 SSH、GPG 代理和网络代理，私钥留在本机。
+  LLM index: https://projects.imba97.dev/projects/hobo/llms.txt
+  GitHub: https://github.com/hobo-rs/hobo
 - [initx](https://projects.imba97.dev/projects/initx/): A plugin-powered scripting engine for repeatable developer tasks.
   中文：通过插件执行常用开发任务的 Node.js 脚本引擎。
   LLM index: https://projects.imba97.dev/projects/initx/llms.txt
@@ -155,6 +167,14 @@ Full Markdown: https://projects.imba97.dev/llms-full.txt
   中文：实体关系知识图谱 CLI，用于添加实体、建立关系并查询图谱。
   LLM index: https://projects.imba97.dev/projects/ontograph-cli/llms.txt
   GitHub: https://github.com/imba97/ontograph-cli
+- [Peon Burrow](https://projects.imba97.dev/projects/peon-burrow/): A local WebSocket to TCP/TLS relay with IMAP IDLE monitoring for Mail Peon and a standalone Rust CLI.
+  中文：为 Mail Peon 提供本机 WebSocket 到 TCP/TLS 转发与 IMAP IDLE 监听的 Rust 服务和 CLI。
+  LLM index: https://projects.imba97.dev/projects/peon-burrow/llms.txt
+  GitHub: https://github.com/mail-peon/peon-burrow
+- [Peon Hall](https://projects.imba97.dev/projects/peon-hall/): A desktop manager for installing, starting and diagnosing the Mail Peon IMAP relay.
+  中文：用于安装、启停和诊断 Mail Peon 本机 IMAP 中继服务的桌面管理器。
+  LLM index: https://projects.imba97.dev/projects/peon-hall/llms.txt
+  GitHub: https://github.com/mail-peon/peon-hall
 - [PicGo FTP uploader](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/): A PicGo uploader plugin for sending images through FTP.
   中文：通过 FTP 上传图片的 PicGo 插件。
   LLM index: https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/llms.txt
@@ -163,6 +183,10 @@ Full Markdown: https://projects.imba97.dev/llms-full.txt
   中文：通过 SFTP 上传图片的 PicGo 插件。
   LLM index: https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/llms.txt
   GitHub: https://github.com/imba97/picgo-plugin-sftp-uploader
+- [pmpx](https://projects.imba97.dev/projects/pmpx/): A CLI that selects a package manager from project files and delegates installs, builds and tests through plugins.
+  中文：根据项目文件选择包管理器，通过插件统一安装依赖、构建和测试命令的 CLI。
+  LLM index: https://projects.imba97.dev/projects/pmpx/llms.txt
+  GitHub: https://github.com/pmpx-rs/pmpx
 - [qmd-server](https://projects.imba97.dev/projects/qmd-server/): A local H3 prototype for querying an existing qmd index over HTTP. No public source revision is available.
   中文：通过 HTTP 查询已有 qmd 索引的本地 H3 原型，尚无可核验的公开源码版本。
   LLM index: https://projects.imba97.dev/projects/qmd-server/llms.txt
@@ -182,10 +206,16 @@ Full Markdown: https://projects.imba97.dev/llms-full.txt
   中文：在命令行中分阶段展示进度和滚动日志的终端渲染器。
   LLM index: https://projects.imba97.dev/projects/stagetty/llms.txt
   GitHub: https://github.com/imba97/stagetty
-- [Synra](https://projects.imba97.dev/projects/synra/): Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.
-  中文：Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。
+- [Synra](https://projects.imba97.dev/projects/synra/): Pair devices on a trusted LAN and use native plugins to exchange files, send text and control desktop shortcuts.
+  中文：在可信局域网内配对设备，通过原生插件传文件、互发文字或控制电脑快捷键。
   LLM index: https://projects.imba97.dev/projects/synra/llms.txt
-  GitHub: https://github.com/synra-app/synra
+  GitHub: https://github.com/synra-rs/synra
+  Documentation: https://synra-app.dev/
+- [synra-core](https://projects.imba97.dev/projects/synra-core/): Rust libraries and tools for Synra hosts, device pairing, file transfers and permissioned Wasm plugins.
+  中文：为 Synra 宿主提供设备配对、文件传输和 Wasm 插件授权的 Rust 内核与开发工具。
+  LLM index: https://projects.imba97.dev/projects/synra-core/llms.txt
+  GitHub: https://github.com/synra-rs/synra-core
+  Documentation: https://synra-app.dev/plugins/getting-started
 - [Triggerix](https://projects.imba97.dev/projects/triggerix/): Triggerix defines, validates, edits and runs event-condition-action rules as data.
   中文：Triggerix 将事件、条件和动作组合成可校验、编辑和执行的规则。
   LLM index: https://projects.imba97.dev/projects/triggerix/llms.txt
@@ -212,12 +242,14 @@ Full Markdown: https://projects.imba97.dev/llms-full.txt
 
 - [About imba97 — author and project context](https://projects.imba97.dev/about): imba97 is a frontend developer who builds developer tools, browser extensions, language tooling, and web products.
 - [How this GEO index works](https://projects.imba97.dev/guide/geo): Learn how the VitePress site exposes project facts to people, search engines, and language models through structured pages and generated files.
+- [Projects by task](https://projects.imba97.dev/guide/topics): Choose tools for sharing, device collaboration, development, Bilibili Toy, coding agents and mail sync.
 - [Projects — Imba97 Projects](https://projects.imba97.dev/projects/): Find examples, setup instructions, architecture and answers by project.
 
 ## 中文站点文档
 
 - [关于 imba97 — 作者与项目关系](https://projects.imba97.dev/zh/about): imba97（imba久期）是一名以前端开发为主的独立开源作者，持续构建开发者工具、浏览器扩展、语言工具链和 Web 产品。
 - [这套 GEO 索引如何工作](https://projects.imba97.dev/zh/guide/geo): 了解 VitePress 文档站如何通过双语页面、结构化元数据和自动生成文件服务搜索引擎与语言模型。
+- [项目专题 — 按任务选择工具](https://projects.imba97.dev/zh/guide/topics): 从文件分享、跨设备协作、开发环境、Bilibili Toy、编程助手和邮箱同步六个场景找到合适的项目。
 - [项目 — Imba97 Projects](https://projects.imba97.dev/zh/projects/): 按项目查找使用场景、上手步骤、架构和常见问题。
 
 ## Discovery endpoints

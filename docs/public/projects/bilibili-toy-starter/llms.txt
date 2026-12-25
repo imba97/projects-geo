@@ -1,17 +1,17 @@
 ﻿# bilibili-toy-starter
-> A Vue 3 and Vite starter for Bilibili Toy with login, daily check-ins, leaderboards and automated review submissions.
-> 基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、每日签到、排行榜和自动送审流程。
+> A Vue 3 and Vite starter for Bilibili Toy with login, check-in cards, leaderboards and automated review submissions.
+> 基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、签到分享、排行榜和自动送审流程。
 Canonical project page: https://projects.imba97.dev/projects/bilibili-toy-starter/
 GitHub: https://github.com/imba97/bilibili-toy-starter
 Status: documented
-Last verified: 2026-12-25
+Last verified: 2026-12-26
 ## English documentation
-- [bilibili-toy-starter — Overview](https://projects.imba97.dev/projects/bilibili-toy-starter/): Build a Vue 3 Toy app with login, daily check-ins, cloud saves, a leaderboard and a tag-triggered review workflow.
+- [bilibili-toy-starter — Overview](https://projects.imba97.dev/projects/bilibili-toy-starter/): Build a Vue 3 Toy app with login, daily check-ins, cloud saves, share cards, a leaderboard and a tag-triggered review workflow.
 - [bilibili-toy-starter — Architecture](https://projects.imba97.dev/projects/bilibili-toy-starter/architecture): How the starter connects Vue routes, mock data, Toy cloud saves and leaderboard updates.
 - [bilibili-toy-starter — FAQ](https://projects.imba97.dev/projects/bilibili-toy-starter/faq): How to preview a Toy, submit updates from Actions and distinguish review from publication.
 - [bilibili-toy-starter — Getting started](https://projects.imba97.dev/projects/bilibili-toy-starter/getting-started): Run the Bilibili Toy check-in example locally and verify the production build.
 ## 中文文档
-- [bilibili-toy-starter — 总览](https://projects.imba97.dev/zh/projects/bilibili-toy-starter/): 基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日签到、云存档、排行榜和标签自动送审。
+- [bilibili-toy-starter — 总览](https://projects.imba97.dev/zh/projects/bilibili-toy-starter/): 基于 Vue 3 和 Vite 的 Toy 示例应用，包含登录、每日签到、云存档、排行榜、签到分享和标签自动送审。
 - [bilibili-toy-starter — 架构](https://projects.imba97.dev/zh/projects/bilibili-toy-starter/architecture): 脚手架如何连接 Vue 路由、模拟数据、Toy 云存档与排行榜更新。
 - [bilibili-toy-starter — 常见问题](https://projects.imba97.dev/zh/projects/bilibili-toy-starter/faq): 说明 Toy 预览数据、首次创建和通过 GitHub Actions 自动送审的区别。
 - [bilibili-toy-starter — 快速开始](https://projects.imba97.dev/zh/projects/bilibili-toy-starter/getting-started): 运行 Bilibili Toy 签到示例，检查本地状态和生产构建。

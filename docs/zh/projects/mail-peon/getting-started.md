@@ -4,6 +4,7 @@ description: 构建 Mail Peon 扩展，通过 OAuth 接入 Gmail 或通过本机
 project: mail-peon
 type: getting-started
 lang: zh-CN
+updated: 2026-12-26
 ---
 
 # Mail Peon 快速开始
@@ -31,12 +32,14 @@ pnpm dev
 
 ### IMAP
 
+常驻运行可以使用 [Peon Burrow](/zh/projects/peon-burrow/getting-started)，通过 [Peon Hall](/zh/projects/peon-hall/) 管理。以下两条是扩展仓库的调试方式，任选一条，避免与常驻服务占用同一端口。
+
 ```bash
 pnpm relay
 pnpm relay --port 9000 --token xxx --allow-hosts imap.example.com
 ```
 
-在扩展中填写 `ws://127.0.0.1:41316/`，再填写 IMAP 主机、用户名和密码。MV3 没有裸 TCP，所以 IMAP 必须经过中继。
+在扩展中填写实际地址（默认为 `ws://127.0.0.1:41316/`，第二条命令使用端口 `9000`），再填写 IMAP 主机、用户名和密码。MV3 没有裸 TCP，所以 IMAP 必须经过中继。
 
 ## 3. 配置 AI
 

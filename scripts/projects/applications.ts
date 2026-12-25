@@ -29,37 +29,6 @@ export const applications: GeneratedProjectCandidate[] = [
     },
   },
   {
-    id: "synra",
-    name: "Synra",
-    category: "Cross-platform application",
-    runtime: "TypeScript",
-    description: "Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.",
-    descriptionZh: "Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。",
-    repo: "https://github.com/synra-app/synra",
-    lastVerified: "2026-12-25",
-    commands: ["pnpm install", "pnpm dev"],
-    example: {
-      en: "Open the URL printed by the frontend dev server. For a desktop session, run `pnpm dev:electron` from the workspace root.",
-      zh: "打开前端开发服务器输出的地址。需要桌面环境时，在工作区根目录运行 `pnpm dev:electron`。",
-    },
-    architecture: {
-      en: "`apps/frontend` renders the shared interface. `apps/electron` and `apps/mobile` integrate it with each platform. The host manages plugin registration and lifecycle.",
-      zh: "`apps/frontend` 渲染共享界面，`apps/electron` 和 `apps/mobile` 负责各平台集成。宿主管理插件注册和生命周期。",
-    },
-    question: {
-      en: "How do I start a mobile target?",
-      zh: "如何启动移动端？",
-    },
-    answer: {
-      en: "Use `pnpm dev:android` or `pnpm dev:ios` with the corresponding native toolchain. Start with the web target to check shared UI changes.",
-      zh: "安装相应的原生工具链后使用 `pnpm dev:android` 或 `pnpm dev:ios`。共享界面改动可先在 Web 端验证。",
-    },
-    inDevelopment: {
-      en: "The plugin SDK prototype adds `ctx.page.register` on entry and `useSynraNavigate()` for switching pages by path or key. Both depend on a matching host.",
-      zh: "插件 SDK 原型支持在进入插件时调用 `ctx.page.register` 注册页面，并通过 `useSynraNavigate()` 按路径或键名切换页面。两者均需配套宿主。",
-    },
-  },
-  {
     id: "cross-craft",
     name: "cross-craft",
     category: "Cross-platform starter",

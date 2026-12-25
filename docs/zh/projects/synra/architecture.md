@@ -1,30 +1,22 @@
 ---
 title: "Synra — 架构"
-description: "Synra — apps/frontend 渲染共享界面，apps/electron 和 apps/mobile 负责各平台集成。宿主管理插件注册和生命周期。"
+description: "了解 Synra 宿主与插件如何分工处理设备连接、原生界面和文件存储。"
 project: synra
 type: architecture
 lang: zh-CN
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # Synra — 架构
 
-`apps/frontend` 渲染共享界面，`apps/electron` 和 `apps/mobile` 负责各平台集成。宿主管理插件注册和生命周期。
+[Synra 内核](/zh/projects/synra-core/architecture)管理发现、配对、权限和传输任务。桌面端和 Android 宿主根据插件提供的界面描述绘制原生控件，负责调用本机系统能力。
 
-## 数据流
+## 文件存到哪里？
 
-~~~text
-用户打开功能
-  ↓
-Vue 前端与插件宿主
-  ↓
-Web、Electron 或移动端界面
-~~~
+发送方把附件投递给配对设备上已启用的同 ID 插件。接收端检查文件权限并请求确认。文件通过校验后，宿主把副本写入插件私有空间，同名文件分开存放。
 
-## 本地开发中，尚未发布
+基础插件负责显示进度、近期任务和已保存的文件。重启后本次运行的记录会清空，已接收的文件仍然保留。Windows 可以定位文件，Android 可以另存。
 
-插件 SDK 原型支持在进入插件时调用 `ctx.page.register` 注册页面，并通过 `useSynraNavigate()` 按路径或键名切换页面。两者均需配套宿主。
+容量限制和授权规则见[宿主说明](https://github.com/synra-rs/synra#readme)。
 
-[源码与说明](https://github.com/synra-app/synra#readme)
-
-[总览](/zh/projects/synra/) · [快速开始](/zh/projects/synra/getting-started) · [常见问题](/zh/projects/synra/faq)
+[总览](/zh/projects/synra/) · [快速开始](/zh/projects/synra/getting-started) · [常见问题](/zh/projects/synra/faq) · [源码](https://github.com/synra-rs/synra)
