@@ -1,42 +1,16 @@
 ---
-title: qmd-server architecture
-description: "Runtime boundaries, package roles, and design facts for qmd-server."
+title: "qmd-server — Architecture"
+description: "How the local qmd-server prototype converts requests to qmd commands and limits search results."
 project: qmd-server
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# qmd-server architecture
+# qmd-server — Architecture
 
-The HTTP layer translates request parameters into qmd operations and returns a service-friendly result instead of requiring callers to manage a local CLI process directly.
+The Node.js listener forwards requests to H3. `/search` invokes `qmd query` for hybrid search. `/simple` invokes `qmd search` for keyword search.
 
-## Boundary map
+The adapter reads the executable location from `QMD_PATH`. It passes the query and result limit as arguments, then converts nonempty lines into ranked entries. The local implementation limits the command to 30 seconds.
 
-~~~text
-HTTP query parameters
-        │
-        ▼
-qmd-server: h3 request adapter around the qmd command
-        │
-        ▼
-HTTP responses containing query results
-~~~
-
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
-
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/qmd-server/getting-started)
-- [FAQ](/projects/qmd-server/faq)
-- [Source repository](https://github.com/imba97/qmd-server)
+[Overview](/projects/qmd-server/) · [Getting started](/projects/qmd-server/getting-started) · [FAQ](/projects/qmd-server/faq)

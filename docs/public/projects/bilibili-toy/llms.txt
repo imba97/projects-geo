@@ -1,16 +1,17 @@
 ﻿# bilibili-toy
-> A typed SDK for the Bilibili Toy platform creator APIs.
+> A TypeScript wrapper for the Bilibili Toy JavaScript SDK with typed calls, event subscriptions and local mocks.
+> Bilibili Toy 官方 JavaScript SDK 的 TypeScript 封装，支持类型检查、事件订阅和本地模拟。
 Canonical project page: https://projects.imba97.dev/projects/bilibili-toy/
 GitHub: https://github.com/imba97/bilibili-toy
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [bilibili-toy — project overview](https://projects.imba97.dev/projects/bilibili-toy/): A typed SDK for the Bilibili Toy platform creator APIs.
-- [bilibili-toy architecture](https://projects.imba97.dev/projects/bilibili-toy/architecture/): Runtime boundaries, package roles, and design facts for bilibili-toy.
-- [bilibili-toy FAQ](https://projects.imba97.dev/projects/bilibili-toy/faq/): Common questions about bilibili-toy, its intended use, setup, runtime boundary, and source of truth.
-- [bilibili-toy getting started](https://projects.imba97.dev/projects/bilibili-toy/getting-started/): Install and run bilibili-toy from its source repository, then verify the first local workflow.
+- [bilibili-toy — Overview](https://projects.imba97.dev/projects/bilibili-toy/): Typed access to the Bilibili Toy host SDK, including leaderboards, shared storage, user identity, charging and AI chat.
+- [bilibili-toy — Architecture](https://projects.imba97.dev/projects/bilibili-toy/architecture): How bilibili-toy dispatches calls to the host, handles synchronous subscriptions and substitutes mock responses.
+- [bilibili-toy — FAQ](https://projects.imba97.dev/projects/bilibili-toy/faq): Frequently asked questions about charging, shared storage and leaderboard compatibility in bilibili-toy.
+- [bilibili-toy — Getting started](https://projects.imba97.dev/projects/bilibili-toy/getting-started): Install bilibili-toy 0.3.0 and read a leaderboard in a Toy page with host capability checks.
 ## 中文文档
-- [bilibili-toy — 项目总览](https://projects.imba97.dev/zh/projects/bilibili-toy/): Bilibili Toy 平台 creator API 的类型化 SDK。
-- [bilibili-toy 架构](https://projects.imba97.dev/zh/projects/bilibili-toy/architecture/): bilibili-toy 的运行边界、包职责和设计事实。
-- [bilibili-toy FAQ](https://projects.imba97.dev/zh/projects/bilibili-toy/faq/): 关于 bilibili-toy 的用途、安装、运行边界和事实来源。
-- [bilibili-toy 快速开始](https://projects.imba97.dev/zh/projects/bilibili-toy/getting-started/): 从源仓库安装并运行 bilibili-toy，完成第一次本地验证。
+- [bilibili-toy — 总览](https://projects.imba97.dev/zh/projects/bilibili-toy/): 面向 Bilibili Toy 的 TypeScript SDK，封装排行榜、共享存档、用户身份、充电解锁和 AI 对话。
+- [bilibili-toy — 架构](https://projects.imba97.dev/zh/projects/bilibili-toy/architecture): bilibili-toy 如何转发宿主调用、处理同步订阅和替换模拟响应。
+- [bilibili-toy — 常见问题](https://projects.imba97.dev/zh/projects/bilibili-toy/faq): 解答充电解锁判断、共享存档模拟和排行榜类型迁移问题。
+- [bilibili-toy — 快速开始](https://projects.imba97.dev/zh/projects/bilibili-toy/getting-started): 安装 bilibili-toy 0.3.0，检测 Toy 宿主能力并读取排行榜。

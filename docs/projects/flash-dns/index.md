@@ -1,45 +1,18 @@
 ---
-title: flash-dns — project overview
-description: "DNS and hostname support for the flash-tunnel development preview ecosystem."
+title: "flash-dns"
+description: "A CLI and SDK for naming, planning, and managing DNS records with explicit ownership."
 project: flash-dns
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-dns
 
-<p class="lead"><strong>flash-dns</strong> is dns and hostname support for the flash-tunnel development preview ecosystem.</p>
+`flash-dns` turns a project identity and a naming rule into a DNS record. It supports A, AAAA, CNAME, and TXT records. Teams can preview a change, apply it from a terminal or CI job, and remove records that belong to the caller.
 
-Maintainer: [imba97](/about).
+Use the CLI for direct DNS work or pair `@flash-dns/core` with the Cloudflare adapter in an automation tool. [flash-nexus](/projects/flash-nexus/) uses the same DNS layer for named preview sessions.
 
-## What is flash-dns?
+[Source on GitHub](https://github.com/flash-nexus/flash-dns) · [CLI on npm](https://www.npmjs.com/package/flash-dns)
 
-DNS and hostname support for the flash-tunnel development preview ecosystem. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
-| --- | --- |
-| Project | flash-dns |
-| Category | DNS tooling |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/flash-tunnel/flash-dns) |
-
-## What it covers
-
-- The project has a focused scope: dns and hostname support for the flash-tunnel development preview ecosystem.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/flash-tunnel/flash-dns#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
-
-## Continue with this project
-
-- [Getting started](/projects/flash-dns/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/flash-dns/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/flash-dns/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/flash-tunnel/flash-dns)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only flash-dns.
+[Getting started](/projects/flash-dns/getting-started) · [Architecture](/projects/flash-dns/architecture) · [FAQ](/projects/flash-dns/faq)

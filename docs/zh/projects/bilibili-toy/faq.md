@@ -1,36 +1,24 @@
 ---
-title: bilibili-toy FAQ
-description: "关于 bilibili-toy 的用途、安装、运行边界和事实来源。"
+title: "bilibili-toy — 常见问题"
+description: "解答充电解锁判断、共享存档模拟和排行榜类型迁移问题。"
 project: bilibili-toy
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy FAQ
+# bilibili-toy — 常见问题
 
-## bilibili-toy 是什么？
+## 充电面板打开后可以直接解锁吗？
 
-Bilibili Toy 平台 creator API 的类型化 SDK。
+不可以。`minPrice` 的单位是分。在用户点击后打开面板，仅当查询或监听结果满足 `status === 'ok'` 且 `data?.unlocked === true` 时放行。
 
-## 适合谁？
+## 如何读写共享存档？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+使用 `cloud.getShared(storageId, keys)`、`setShared` 和 `removeShared`。默认模拟将共享存档保存在页面内存中，按用户与存档 ID 隔离。持久化行为需在真实宿主中验证。
 
-## 如何开始？
+## 升级后为什么排行榜类型报错？
 
-克隆 [GitHub 仓库](https://github.com/imba97/bilibili-toy)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/bilibili-toy/getting-started)中的最小验证命令。
+0.3.0 的自定义 `RankItem` 和 `MyRankResp` 需要补上 `scoreNote`。没有分数说明时填空字符串。
 
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/bilibili-toy)
-
-本 FAQ 只描述 bilibili-toy，不会把其他项目的假设混进来。
+[总览](/zh/projects/bilibili-toy/) · [快速开始](/zh/projects/bilibili-toy/getting-started) · [架构](/zh/projects/bilibili-toy/architecture) · [源码](https://github.com/imba97/bilibili-toy)

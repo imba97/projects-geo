@@ -1,44 +1,36 @@
 ---
-title: bilibili-toy getting started
-description: "Install and run bilibili-toy from its source repository, then verify the first local workflow."
+title: "bilibili-toy — Getting started"
+description: "Install bilibili-toy 0.3.0 and read a leaderboard in a Toy page with host capability checks."
 project: bilibili-toy
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with bilibili-toy
-
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+# bilibili-toy — Getting started
 
 ~~~bash
-git clone https://github.com/imba97/bilibili-toy.git
-cd bilibili-toy
+pnpm add bilibili-toy@0.3.0
 ~~~
 
-## 2. Install or build the runtime
+Load the [official host SDK](https://www.bilibili.com/toy/publish/sdk) in the page head before running the application.
 
-Clone the SDK, install dependencies, and run its examples before connecting it to a creator application.
-
-~~~bash
-pnpm install
+~~~html
+<script src="https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js"></script>
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Read a board in the Toy container
 
-## 3. Verify locally
+~~~ts
+import { rank, toy } from 'bilibili-toy'
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+await toy.ready()
+if (await toy.isSupport('getRankInfo')) {
+  const result = await rank.info({ board: 1, withScoreNote: true })
+  console.log(result.total, result.list)
+}
+~~~
 
-## Next pages
+`total` counts all participants even if you limit the returned rows. For an older host, use `rank.list()` if available. In a regular browser, use the starter’s demo data to test the UI.
 
-- [Overview](/projects/bilibili-toy/)
-- [Architecture](/projects/bilibili-toy/architecture)
-- [FAQ](/projects/bilibili-toy/faq)
-
-[GitHub repository](https://github.com/imba97/bilibili-toy) is the canonical source for release-specific setup.
+[Overview](/projects/bilibili-toy/) · [Architecture](/projects/bilibili-toy/architecture) · [FAQ](/projects/bilibili-toy/faq) · [Source](https://github.com/imba97/bilibili-toy)

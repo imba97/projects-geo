@@ -1,36 +1,24 @@
 ---
-title: flash-tunnel FAQ
-description: "关于 flash-tunnel 的用途、安装、运行边界和事实来源。"
+title: "flash-tunnel FAQ"
+description: "关于 Cloudflare 凭据、命名隧道和 DNS 记录的常见问题。"
 project: flash-tunnel
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-tunnel FAQ
 
-## flash-tunnel 是什么？
+## 临时预览需要准备什么？
 
-用于把本地服务暴露为公网预览地址的开发者工具。
+安装 `cloudflared`，并启动要分享的本地服务。Quick Tunnel 会分配一个临时公网地址，无需使用自己的 DNS zone。
 
-## 适合谁？
+## flash-tunnel 会创建 DNS 记录吗？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+命名模式要求 DNS 已经将该主机名指向隧道。可以用 [flash-dns](/zh/projects/flash-dns/) 管理记录，或者用 [flash-nexus](/zh/projects/flash-nexus/) 一次启动整套命名预览。
 
-## 如何开始？
+## 能在应用里调用吗？
 
-克隆 [GitHub 仓库](https://github.com/flash-tunnel/flash-tunnel)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/flash-tunnel/getting-started)中的最小验证命令。
+可以。`@flash-tunnel/sdk` 的 `startTunnel()` 返回会话，包含公网地址和 `stop()` 方法。
 
-## 有公开文档站吗？
-
-有，使用[已确认的文档入口](https://flash-tunnel.imba97.dev)。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/flash-tunnel/flash-tunnel)
-
-本 FAQ 只描述 flash-tunnel，不会把其他项目的假设混进来。
+[总览](/zh/projects/flash-tunnel/) · [快速开始](/zh/projects/flash-tunnel/getting-started) · [架构](/zh/projects/flash-tunnel/architecture)

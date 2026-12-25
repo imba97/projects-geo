@@ -1,42 +1,26 @@
 ---
-title: uno-colors architecture
-description: "Runtime boundaries, package roles, and design facts for uno-colors."
+title: "uno-colors — Architecture"
+description: "uno-colors — The helper expands a map of color names at configuration time. UnoCSS consumes the resulting values when it generates utility rules."
 project: uno-colors
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# uno-colors architecture
+# uno-colors — Architecture
 
-The package converts color inputs into a deterministic UnoCSS-compatible palette rather than owning a full design system.
+The helper expands a map of color names at configuration time. UnoCSS consumes the resulting values when it generates utility rules.
 
-## Boundary map
+## Data flow
 
 ~~~text
-color values and gradient options
-        │
-        ▼
-uno-colors: deterministic UnoCSS palette generator
-        │
-        ▼
-UnoCSS-compatible color tokens
+Named base colors
+  ↓
+Shade generation
+  ↓
+UnoCSS theme colors
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/uno-colors#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/uno-colors/getting-started)
-- [FAQ](/projects/uno-colors/faq)
-- [Source repository](https://github.com/imba97/uno-colors)
+[Overview](/projects/uno-colors/) · [Getting started](/projects/uno-colors/getting-started) · [FAQ](/projects/uno-colors/faq)

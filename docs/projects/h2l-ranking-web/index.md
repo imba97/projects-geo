@@ -1,45 +1,25 @@
 ---
-title: h2l-ranking-web — project overview
-description: "The web version of the h2l-ranking product."
+title: "h2l-ranking-web — Overview"
+description: "A browser app for dragging local images or images from URLs into ranked tiers and saving the board locally."
 project: h2l-ranking-web
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # h2l-ranking-web
 
-<p class="lead"><strong>h2l-ranking-web</strong> is the web version of the h2l-ranking product.</p>
+A browser app for dragging local images or images from URLs into ranked tiers and saving the board locally.
 
-Maintainer: [imba97](/about).
-
-## What is h2l-ranking-web?
-
-The web version of the h2l-ranking product. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | h2l-ranking-web |
-| Category | Ranking web app |
-| Runtime | Vue |
-| Repository | [GitHub](https://github.com/imba97/h2l-ranking-web) |
+| Stack | Vue |
+| Input | Image files or URLs |
+| Output | Tiers stored in the browser |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[Why is a board missing in another browser?](/projects/h2l-ranking-web/faq)
 
-- The project has a focused scope: the web version of the h2l-ranking product.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/imba97/h2l-ranking-web#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/imba97/h2l-ranking-web#readme)
 
-## Continue with this project
-
-- [Getting started](/projects/h2l-ranking-web/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/h2l-ranking-web/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/h2l-ranking-web/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/imba97/h2l-ranking-web)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only h2l-ranking-web.
+[Getting started](/projects/h2l-ranking-web/getting-started) · [Architecture](/projects/h2l-ranking-web/architecture) · [FAQ](/projects/h2l-ranking-web/faq)

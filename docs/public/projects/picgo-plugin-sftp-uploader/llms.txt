@@ -1,16 +1,17 @@
-﻿# picgo-plugin-sftp-uploader
+﻿# PicGo SFTP uploader
 > A PicGo uploader plugin for sending images through SFTP.
+> 通过 SFTP 上传图片的 PicGo 插件。
 Canonical project page: https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/
 GitHub: https://github.com/imba97/picgo-plugin-sftp-uploader
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [picgo-plugin-sftp-uploader — project overview](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/): A PicGo uploader plugin for sending images through SFTP.
-- [picgo-plugin-sftp-uploader architecture](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/architecture/): Runtime boundaries, package roles, and design facts for picgo-plugin-sftp-uploader.
-- [picgo-plugin-sftp-uploader FAQ](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/faq/): Common questions about picgo-plugin-sftp-uploader, its intended use, setup, runtime boundary, and source of truth.
-- [picgo-plugin-sftp-uploader getting started](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/getting-started/): Install and run picgo-plugin-sftp-uploader from its source repository, then verify the first local workflow.
+- [PicGo SFTP uploader — Overview](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/): A PicGo uploader plugin for sending images through SFTP.
+- [PicGo SFTP uploader — Architecture](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/architecture): PicGo SFTP uploader — The profile separates the SSH connection and remote filesystem from the public site URL. A private key path points to a local file on the machine running PicGo.
+- [PicGo SFTP uploader — FAQ](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/faq): PicGo SFTP uploader — Which field sets the destination directory?
+- [PicGo SFTP uploader — Getting started](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/getting-started): PicGo SFTP uploader — Install picgo-plugin-sftp-uploader in PicGo. Point it at a local JSON profile and verify an upload to a test directory with the selected SSH account.
 ## 中文文档
-- [picgo-plugin-sftp-uploader — 项目总览](https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/): 通过 SFTP 上传图片的 PicGo 插件。
-- [picgo-plugin-sftp-uploader 架构](https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/architecture/): picgo-plugin-sftp-uploader 的运行边界、包职责和设计事实。
-- [picgo-plugin-sftp-uploader FAQ](https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/faq/): 关于 picgo-plugin-sftp-uploader 的用途、安装、运行边界和事实来源。
-- [picgo-plugin-sftp-uploader 快速开始](https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/getting-started/): 从源仓库安装并运行 picgo-plugin-sftp-uploader，完成第一次本地验证。
+- [PicGo SFTP uploader — 总览](https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/): 通过 SFTP 上传图片的 PicGo 插件。
+- [PicGo SFTP uploader — 架构](https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/architecture): PicGo SFTP uploader — 配置将 SSH 连接、远端文件系统与网站地址分开。私钥路径指向运行 PicGo 的机器上的本地文件。
+- [PicGo SFTP uploader — 常见问题](https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/faq): PicGo SFTP uploader — 哪个字段决定文件写入位置？
+- [PicGo SFTP uploader — 快速开始](https://projects.imba97.dev/zh/projects/picgo-plugin-sftp-uploader/getting-started): PicGo SFTP uploader — 在 PicGo 中安装 picgo-plugin-sftp-uploader，指定本地 JSON 配置，用选中的 SSH 账号向测试目录上传一张图片。

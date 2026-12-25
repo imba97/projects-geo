@@ -1,45 +1,25 @@
 ---
-title: triggerix — project overview
-description: "A language-agnostic trigger schema for defining events, conditions, and actions."
+title: "Triggerix — Overview"
+description: "Triggerix defines, validates, edits and runs event-condition-action rules as data."
 project: triggerix
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# triggerix
+# Triggerix
 
-<p class="lead"><strong>triggerix</strong> is a language-agnostic trigger schema for defining events, conditions, and actions.</p>
+Triggerix defines, validates, edits and runs event-condition-action rules as data.
 
-Maintainer: [imba97](/about).
-
-## What is triggerix?
-
-A language-agnostic trigger schema for defining events, conditions, and actions. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | triggerix |
-| Category | Event schema |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/triggerix-collective/triggerix) |
+| Stack | TypeScript |
+| Input | Event, conditions and actions |
+| Output | Registered action calls |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[Can I build a rule editor without executing actions?](/projects/triggerix/faq)
 
-- The project has a focused scope: a language-agnostic trigger schema for defining events, conditions, and actions.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/triggerix-collective/triggerix#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/triggerix-collective/triggerix#readme)
 
-## Continue with this project
-
-- [Getting started](/projects/triggerix/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/triggerix/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/triggerix/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/triggerix-collective/triggerix)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only triggerix.
+[Getting started](/projects/triggerix/getting-started) · [Architecture](/projects/triggerix/architecture) · [FAQ](/projects/triggerix/faq)

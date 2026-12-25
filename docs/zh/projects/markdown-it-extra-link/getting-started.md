@@ -1,44 +1,35 @@
 ---
-title: markdown-it-extra-link 快速开始
-description: "从源仓库安装并运行 markdown-it-extra-link，完成第一次本地验证。"
+title: "markdown-it-extra-link — 快速开始"
+description: "markdown-it-extra-link — 在 markdown-it 注册插件，渲染 {link:github:imba97/blog-vite,My Blog}。检查输出是否使用正确的仓库网址和自定义标题。"
 project: markdown-it-extra-link
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# markdown-it-extra-link 快速开始
+# markdown-it-extra-link — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+## 从源码运行
 
 ~~~bash
 git clone https://github.com/imba97/markdown-it-extra-link.git
 cd markdown-it-extra-link
-~~~
-
-## 2. 安装或构建运行环境
-
-Clone the package, install dependencies, and read the parser examples before adding the plugin to a Markdown pipeline.
-
-~~~bash
 pnpm install
+pnpm test
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+## 实际用法
 
-## 3. 本地验证
+在 markdown-it 注册插件，渲染 `{link:github:imba97/blog-vite,My Blog}`。检查输出是否使用正确的仓库网址和自定义标题。
 
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
+~~~ts
+import MarkdownIt from 'markdown-it'
+import extraLink from 'markdown-it-extra-link'
 
-## 继续阅读
+const md = new MarkdownIt().use(extraLink, { renderMode: 'anchor' })
+console.log(md.renderInline('{link:github:imba97/blog-vite,My Blog}'))
+~~~
 
-- [项目总览](/zh/projects/markdown-it-extra-link/)
-- [架构](/zh/projects/markdown-it-extra-link/architecture)
-- [FAQ](/zh/projects/markdown-it-extra-link/faq)
+[源码与说明](https://github.com/imba97/markdown-it-extra-link#readme)
 
-[GitHub 仓库](https://github.com/imba97/markdown-it-extra-link) 是版本相关安装说明的来源。
+[总览](/zh/projects/markdown-it-extra-link/) · [架构](/zh/projects/markdown-it-extra-link/architecture) · [常见问题](/zh/projects/markdown-it-extra-link/faq)

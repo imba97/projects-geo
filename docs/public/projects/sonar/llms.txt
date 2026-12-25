@@ -1,16 +1,17 @@
 ﻿# Sonar
-> A HarmonyOS music client compatible with SonicAPI and Subsonic servers such as Navidrome.
+> Sonar is a HarmonyOS music player for Navidrome and other SonicAPI or Subsonic servers, with offline downloads and automatic address selection.
+> Sonar 是连接 Navidrome 等 SonicAPI 或 Subsonic 服务器的鸿蒙音乐播放器，支持离线下载和多地址自动切换。
 Canonical project page: https://projects.imba97.dev/projects/sonar/
 GitHub: https://github.com/imba97/sonar
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [Sonar — project overview](https://projects.imba97.dev/projects/sonar/): A HarmonyOS music client compatible with SonicAPI and Subsonic servers such as Navidrome.
-- [Sonar architecture](https://projects.imba97.dev/projects/sonar/architecture/): Runtime boundaries, package roles, and design facts for Sonar.
-- [Sonar FAQ](https://projects.imba97.dev/projects/sonar/faq/): Common questions about Sonar, its intended use, setup, runtime boundary, and source of truth.
-- [Sonar getting started](https://projects.imba97.dev/projects/sonar/getting-started/): Install and run Sonar from its source repository, then verify the first local workflow.
+- [Sonar — Overview](https://projects.imba97.dev/projects/sonar/): A HarmonyOS player for Navidrome and other Subsonic or SonicAPI servers, with offline songs, unified search and address failover.
+- [Sonar — Architecture](https://projects.imba97.dev/projects/sonar/architecture): How Sonar selects server endpoints, isolates cached media by account and restores playback.
+- [Sonar — FAQ](https://projects.imba97.dev/projects/sonar/faq): Answers about Sonar’s offline downloads, multiple server addresses and configuration QR codes.
+- [Sonar — Getting started](https://projects.imba97.dev/projects/sonar/getting-started): Build Sonar with DevEco Studio, connect a Navidrome account and check offline playback.
 ## 中文文档
-- [Sonar — 项目总览](https://projects.imba97.dev/zh/projects/sonar/): 兼容 SonicAPI/Subsonic 服务器（如 Navidrome）的 HarmonyOS 音乐客户端。
-- [Sonar 架构](https://projects.imba97.dev/zh/projects/sonar/architecture/): Sonar 的运行边界、包职责和设计事实。
-- [Sonar FAQ](https://projects.imba97.dev/zh/projects/sonar/faq/): 关于 Sonar 的用途、安装、运行边界和事实来源。
-- [Sonar 快速开始](https://projects.imba97.dev/zh/projects/sonar/getting-started/): 从源仓库安装并运行 Sonar，完成第一次本地验证。
+- [Sonar — 总览](https://projects.imba97.dev/zh/projects/sonar/): 连接 Navidrome 等自建音乐服务器的鸿蒙播放器，支持离线曲库、统一搜索、多地址选择和故障切换。
+- [Sonar — 架构](https://projects.imba97.dev/zh/projects/sonar/architecture): Sonar 如何选择服务器地址、按账号隔离缓存并恢复播放状态。
+- [Sonar — 常见问题](https://projects.imba97.dev/zh/projects/sonar/faq): 关于 Sonar 的离线下载、多地址连接与服务器配置二维码。
+- [Sonar — 快速开始](https://projects.imba97.dev/zh/projects/sonar/getting-started): 使用 DevEco Studio 构建 Sonar，连接 Navidrome 账号并验证离线播放。

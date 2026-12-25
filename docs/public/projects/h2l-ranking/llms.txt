@@ -1,16 +1,17 @@
 ﻿# h2l-ranking
-> A “从夯到拉” ranking product for organizing items on a qualitative scale.
+> A reusable Vue 3 tier list component with image previews, tooltips and responsive layout.
+> 可嵌入 Vue 3 项目的“从夯到拉”分级排行组件，支持图片预览、提示和响应式布局。
 Canonical project page: https://projects.imba97.dev/projects/h2l-ranking/
 GitHub: https://github.com/imba97/h2l-ranking
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [h2l-ranking — project overview](https://projects.imba97.dev/projects/h2l-ranking/): A “从夯到拉” ranking product for organizing items on a qualitative scale.
-- [h2l-ranking architecture](https://projects.imba97.dev/projects/h2l-ranking/architecture/): Runtime boundaries, package roles, and design facts for h2l-ranking.
-- [h2l-ranking FAQ](https://projects.imba97.dev/projects/h2l-ranking/faq/): Common questions about h2l-ranking, its intended use, setup, runtime boundary, and source of truth.
-- [h2l-ranking getting started](https://projects.imba97.dev/projects/h2l-ranking/getting-started/): Install and run h2l-ranking from its source repository, then verify the first local workflow.
+- [h2l-ranking — Overview](https://projects.imba97.dev/projects/h2l-ranking/): A reusable Vue 3 tier list component with image previews, tooltips and responsive layout.
+- [h2l-ranking — Architecture](https://projects.imba97.dev/projects/h2l-ranking/architecture): h2l-ranking — The host supplies items and tier definitions. The component renders the rows, tooltips and image viewer. The application decides how to persist edits.
+- [h2l-ranking — FAQ](https://projects.imba97.dev/projects/h2l-ranking/faq): h2l-ranking — Where can I drag images into tiers directly?
+- [h2l-ranking — Getting started](https://projects.imba97.dev/projects/h2l-ranking/getting-started): h2l-ranking — In a Vue 3 app, run pnpm add h2l-ranking. Import the default H2lRanking component and h2l-ranking/style.css, then pass your tier data to the component.
 ## 中文文档
-- [h2l-ranking — 项目总览](https://projects.imba97.dev/zh/projects/h2l-ranking/): “从夯到拉”分级排行榜产品。
-- [h2l-ranking 架构](https://projects.imba97.dev/zh/projects/h2l-ranking/architecture/): h2l-ranking 的运行边界、包职责和设计事实。
-- [h2l-ranking FAQ](https://projects.imba97.dev/zh/projects/h2l-ranking/faq/): 关于 h2l-ranking 的用途、安装、运行边界和事实来源。
-- [h2l-ranking 快速开始](https://projects.imba97.dev/zh/projects/h2l-ranking/getting-started/): 从源仓库安装并运行 h2l-ranking，完成第一次本地验证。
+- [h2l-ranking — 总览](https://projects.imba97.dev/zh/projects/h2l-ranking/): 可嵌入 Vue 3 项目的“从夯到拉”分级排行组件，支持图片预览、提示和响应式布局。
+- [h2l-ranking — 架构](https://projects.imba97.dev/zh/projects/h2l-ranking/architecture): h2l-ranking — 宿主传入项目和等级定义。组件渲染分级行、提示和图片预览，应用决定如何保存编辑结果。
+- [h2l-ranking — 常见问题](https://projects.imba97.dev/zh/projects/h2l-ranking/faq): h2l-ranking — 在哪里可以直接拖动图片排行？
+- [h2l-ranking — 快速开始](https://projects.imba97.dev/zh/projects/h2l-ranking/getting-started): h2l-ranking — 在 Vue 3 应用中运行 pnpm add h2l-ranking。导入默认组件 H2lRanking 和 h2l-ranking/style.css，再传入分级数据。

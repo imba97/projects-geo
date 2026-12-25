@@ -1,45 +1,25 @@
 ---
-title: charbi-font — 项目总览
-description: "扫描源代码字符并生成精简中文字体包的工具。"
+title: "charbi-font — 总览"
+description: "@uiron/charbi 扫描源码中使用的字符，按需生成精简的中文字体。"
 project: charbi-font
 type: project
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # charbi-font
 
-<p class="lead"><strong>charbi-font</strong> 是扫描源代码字符并生成精简中文字体包的工具。</p>
+@uiron/charbi 扫描源码中使用的字符，按需生成精简的中文字体。
 
-维护者：[imba97](/zh/about)。
-
-## charbi-font 是什么？
-
-扫描源代码字符并生成精简中文字体包的工具。 本页只介绍这个项目本身，记录它的身份、用途、运行边界和后续页面。
-
-## 身份信息
-
-| 事实 | 值 |
+| 项目信息 | 说明 |
 | --- | --- |
-| 项目 | charbi-font |
-| 方向 | Font tooling |
-| 运行环境 | TypeScript |
-| 仓库 | [GitHub](https://github.com/imba97/charbi-font) |
+| 技术栈 | TypeScript |
+| 输入 | 源文件与字体 |
+| 输出 | 各字重的精简字体文件 |
+| 维护者 | [imba97](/zh/about) |
 
-## 项目范围
+[为什么接口返回的文字显示为后备字体？](/zh/projects/charbi-font/faq)
 
-- 项目有明确边界：扫描源代码字符并生成精简中文字体包的工具。
-- 具体版本、命令和发布行为以 [仓库 README](https://github.com/imba97/charbi-font#readme)、源码、测试和 release 信息为准。
-- 这个页面可以单独用于理解和引用，不依赖其他项目的说明。
+[源码与说明](https://github.com/imba97/charbi-font#readme)
 
-## 继续阅读这个项目
-
-- [快速开始](/zh/projects/charbi-font/getting-started) — 克隆、安装并完成第一次本地验证。
-- [架构](/zh/projects/charbi-font/architecture) — 了解运行边界和包职责。
-- [FAQ](/zh/projects/charbi-font/faq) — 查看常见问题和范围说明。
-
-## 来源与边界
-
-- [GitHub 仓库](https://github.com/imba97/charbi-font)
-
-版本相关的安装命令以仓库为准。本页只描述 charbi-font。
+[快速开始](/zh/projects/charbi-font/getting-started) · [架构](/zh/projects/charbi-font/architecture) · [常见问题](/zh/projects/charbi-font/faq)

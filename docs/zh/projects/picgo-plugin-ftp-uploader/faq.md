@@ -1,36 +1,22 @@
 ---
-title: picgo-plugin-ftp-uploader FAQ
-description: "关于 picgo-plugin-ftp-uploader 的用途、安装、运行边界和事实来源。"
+title: "PicGo FTP uploader — 常见问题"
+description: "PicGo FTP uploader — 为什么上传成功后访问链接却返回 404？"
 project: picgo-plugin-ftp-uploader
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# picgo-plugin-ftp-uploader FAQ
+# PicGo FTP uploader — 常见问题
 
-## picgo-plugin-ftp-uploader 是什么？
+## 为什么上传成功后访问链接却返回 404？
 
-通过 FTP 上传图片的 PicGo 插件。
+检查 Web 服务器中 FTP 目录与公开网址的映射，核对两份模板展开后的文件名。
 
-## 适合谁？
+## 如何在本地验证？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+按[快速开始](/zh/projects/picgo-plugin-ftp-uploader/getting-started)准备源码，然后运行 `pnpm build`。
 
-## 如何开始？
+[源码与说明](https://github.com/imba97/picgo-plugin-ftp-uploader#readme)
 
-克隆 [GitHub 仓库](https://github.com/imba97/picgo-plugin-ftp-uploader)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/picgo-plugin-ftp-uploader/getting-started)中的最小验证命令。
-
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/picgo-plugin-ftp-uploader)
-
-本 FAQ 只描述 picgo-plugin-ftp-uploader，不会把其他项目的假设混进来。
+[总览](/zh/projects/picgo-plugin-ftp-uploader/) · [快速开始](/zh/projects/picgo-plugin-ftp-uploader/getting-started) · [架构](/zh/projects/picgo-plugin-ftp-uploader/architecture)

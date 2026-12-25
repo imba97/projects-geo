@@ -1,36 +1,22 @@
 ---
-title: yyds-lang FAQ
-description: "Common questions about yyds-lang, its intended use, setup, runtime boundary, and source of truth."
+title: "yyds-lang — FAQ"
+description: "yyds-lang — Where is the website development task?"
 project: yyds-lang
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# yyds-lang FAQ
+# yyds-lang — FAQ
 
-## What is yyds-lang?
+## Where is the website development task?
 
-A YYDS language monorepo with grammar, AST, lexer, parser, semantic analysis, language service, and editor tooling.
+The website app was removed. Run `pnpm test` for package tests or `pnpm build` for the tools. Start with [the grammar specification](https://github.com/yyds-lang/yyds/blob/main/docs/grammar-spec.md) for language changes.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/yyds-lang/getting-started) to prepare the checkout, then run `pnpm test`.
 
-## How do I start?
+[Source and README](https://github.com/yyds-lang/yyds#readme) · [Documentation](https://github.com/yyds-lang/yyds/tree/main/docs)
 
-Clone [the GitHub repository](https://github.com/yyds-lang/yyds), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/yyds-lang/getting-started).
-
-## Is there a public documentation site?
-
-Yes. Use [the verified documentation entry point](https://github.com/yyds-lang/yyds/tree/main/docs).
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/yyds-lang/yyds)
-
-This FAQ describes only yyds-lang; it does not merge assumptions from other projects.
+[Overview](/projects/yyds-lang/) · [Getting started](/projects/yyds-lang/getting-started) · [Architecture](/projects/yyds-lang/architecture)

@@ -1,36 +1,24 @@
 ---
-title: Sonar FAQ
-description: "关于 Sonar 的用途、安装、运行边界和事实来源。"
+title: "Sonar — 常见问题"
+description: "关于 Sonar 的离线下载、多地址连接与服务器配置二维码。"
 project: sonar
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Sonar FAQ
+# Sonar — 常见问题
 
-## Sonar 是什么？
+## 最近播放过的歌曲可以一直离线听吗？
 
-兼容 SonicAPI/Subsonic 服务器（如 Navidrome）的 HarmonyOS 音乐客户端。
+最近播放过的歌曲可能只在临时缓存里。需要长期保留时，请主动保存，等下载完成后在离线曲库确认。
 
-## 适合谁？
+## 多个服务器地址能合并两个曲库吗？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+多个地址用于同一服务器和账号，例如家里的局域网地址与外出时的访问地址，曲库仍是同一个。
 
-## 如何开始？
+## 配置二维码里有什么？
 
-克隆 [GitHub 仓库](https://github.com/imba97/sonar)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/sonar/getting-started)中的最小验证命令。
+[二维码编码器](https://github.com/imba97/sonar/blob/main/sonar/src/main/ets/sonar/settings/ServerConfigQrCodec.ets)会写入服务器地址、用户名、盐值和认证令牌。请把二维码当作登录凭据，只向可信设备展示。保存密码需要单独选择。
 
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/sonar)
-
-本 FAQ 只描述 Sonar，不会把其他项目的假设混进来。
+[总览](/zh/projects/sonar/) · [快速开始](/zh/projects/sonar/getting-started) · [架构](/zh/projects/sonar/architecture) · [源码](https://github.com/imba97/sonar)

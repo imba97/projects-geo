@@ -1,42 +1,26 @@
 ---
-title: nano-pastel 架构
-description: "nano-pastel 的运行边界、包职责和设计事实。"
+title: "nano-pastel — 架构"
+description: "nano-pastel — 交替分组利用不同色相范围区分相邻项。哈希模式根据分组键决定颜色。"
 project: nano-pastel
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# nano-pastel 架构
+# nano-pastel — 架构
 
-The generator maps stable input values to palette groups while keeping adjacent groups visually separated.
+交替分组利用不同色相范围区分相邻项。哈希模式根据分组键决定颜色。
 
-## 边界图
+## 数据流
 
 ~~~text
-stable hash and parity values
-        │
-        ▼
-nano-pastel: hash-stable pastel palette generator
-        │
-        ▼
-repeatable pastel colors for the same input
+分组键与色板
+  ↓
+交替选色或哈希选色
+  ↓
+按分组键索引的颜色
 ~~~
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+[源码与说明](https://github.com/imba97/nano-pastel#readme)
 
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/nano-pastel/getting-started)
-- [FAQ](/zh/projects/nano-pastel/faq)
-- [源仓库](https://github.com/imba97/nano-pastel)
+[总览](/zh/projects/nano-pastel/) · [快速开始](/zh/projects/nano-pastel/getting-started) · [常见问题](/zh/projects/nano-pastel/faq)

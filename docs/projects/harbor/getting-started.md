@@ -1,44 +1,26 @@
 ---
-title: harbor getting started
-description: "Install and run harbor from its source repository, then verify the first local workflow."
+title: "Harbor — Getting started"
+description: "Harbor — Install with cargo install harbor --locked. Run cargo harbor plan at the root of your Cargo workspace to inspect release order without uploading any crates."
 project: harbor
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with harbor
+# Harbor — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/harbor.git
 cd harbor
+cargo test --workspace
 ~~~
 
-## 2. Install or build the runtime
+## Try it in practice
 
-Clone the Rust repository and build the workspace with Cargo before trying a release workflow.
+Install with `cargo install harbor --locked`. Run `cargo harbor plan` at the root of your Cargo workspace to inspect release order without uploading any crates.
 
-~~~bash
-cargo build --workspace
-~~~
+[Source and README](https://github.com/imba97/harbor#readme)
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
-
-## 3. Verify locally
-
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
-
-## Next pages
-
-- [Overview](/projects/harbor/)
-- [Architecture](/projects/harbor/architecture)
-- [FAQ](/projects/harbor/faq)
-
-[GitHub repository](https://github.com/imba97/harbor) is the canonical source for release-specific setup.
+[Overview](/projects/harbor/) · [Architecture](/projects/harbor/architecture) · [FAQ](/projects/harbor/faq)

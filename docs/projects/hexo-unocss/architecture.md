@@ -1,42 +1,26 @@
 ---
-title: hexo-unocss architecture
-description: "Runtime boundaries, package roles, and design facts for hexo-unocss."
+title: "hexo-unocss — Architecture"
+description: "hexo-unocss — The plugin connects Hexo’s rendering lifecycle to UnoCSS. Utility classes found in article markup determine which styles are needed."
 project: hexo-unocss
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# hexo-unocss architecture
+# hexo-unocss — Architecture
 
-The plugin connects Hexo rendering with UnoCSS generation so article content can use utility classes without moving to a different site generator.
+The plugin connects Hexo’s rendering lifecycle to UnoCSS. Utility classes found in article markup determine which styles are needed.
 
-## Boundary map
+## Data flow
 
 ~~~text
-Hexo article content with utility classes
-        │
-        ▼
-hexo-unocss: Hexo rendering and UnoCSS generation bridge
-        │
-        ▼
-generated CSS used by the rendered article
+Hexo article markup
+  ↓
+UnoCSS integration during site generation
+  ↓
+CSS for article utilities
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/hexo-unocss#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/hexo-unocss/getting-started)
-- [FAQ](/projects/hexo-unocss/faq)
-- [Source repository](https://github.com/imba97/hexo-unocss)
+[Overview](/projects/hexo-unocss/) · [Getting started](/projects/hexo-unocss/getting-started) · [FAQ](/projects/hexo-unocss/faq)

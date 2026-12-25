@@ -1,16 +1,17 @@
 ﻿# btools-vitesse
 > A Bilibili-focused browser enhancement extension built around the Vitesse web extension stack.
+> 基于 Vitesse WebExtension 技术栈、面向哔哩哔哩的浏览器增强扩展。
 Canonical project page: https://projects.imba97.dev/projects/btools-vitesse/
 GitHub: https://github.com/imba97/btools-vitesse
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [btools-vitesse — project overview](https://projects.imba97.dev/projects/btools-vitesse/): A Bilibili-focused browser enhancement extension built around the Vitesse web extension stack.
-- [btools-vitesse architecture](https://projects.imba97.dev/projects/btools-vitesse/architecture/): Runtime boundaries, package roles, and design facts for btools-vitesse.
-- [btools-vitesse FAQ](https://projects.imba97.dev/projects/btools-vitesse/faq/): Common questions about btools-vitesse, its intended use, setup, runtime boundary, and source of truth.
-- [btools-vitesse getting started](https://projects.imba97.dev/projects/btools-vitesse/getting-started/): Install and run btools-vitesse from its source repository, then verify the first local workflow.
+- [btools-vitesse — Overview](https://projects.imba97.dev/projects/btools-vitesse/): A Bilibili-focused browser enhancement extension built around the Vitesse web extension stack.
+- [btools-vitesse — Architecture](https://projects.imba97.dev/projects/btools-vitesse/architecture): btools-vitesse — The build produces the web interface, background logic and content scripts separately. The manifest ties these parts together in the extension directory.
+- [btools-vitesse — FAQ](https://projects.imba97.dev/projects/btools-vitesse/faq): btools-vitesse — How do I build a ZIP archive?
+- [btools-vitesse — Getting started](https://projects.imba97.dev/projects/btools-vitesse/getting-started): btools-vitesse — Load the generated extension/ directory in the browser. Rebuild after changing a content script and reload the extension before refreshing the target page.
 ## 中文文档
-- [btools-vitesse — 项目总览](https://projects.imba97.dev/zh/projects/btools-vitesse/): 基于 Vitesse WebExtension 技术栈、面向 Bilibili 的浏览器增强扩展。
-- [btools-vitesse 架构](https://projects.imba97.dev/zh/projects/btools-vitesse/architecture/): btools-vitesse 的运行边界、包职责和设计事实。
-- [btools-vitesse FAQ](https://projects.imba97.dev/zh/projects/btools-vitesse/faq/): 关于 btools-vitesse 的用途、安装、运行边界和事实来源。
-- [btools-vitesse 快速开始](https://projects.imba97.dev/zh/projects/btools-vitesse/getting-started/): 从源仓库安装并运行 btools-vitesse，完成第一次本地验证。
+- [btools-vitesse — 总览](https://projects.imba97.dev/zh/projects/btools-vitesse/): 基于 Vitesse WebExtension 技术栈、面向哔哩哔哩的浏览器增强扩展。
+- [btools-vitesse — 架构](https://projects.imba97.dev/zh/projects/btools-vitesse/architecture): btools-vitesse — 构建过程分别生成界面、后台逻辑与内容脚本，再由扩展目录下的清单文件把它们关联起来。
+- [btools-vitesse — 常见问题](https://projects.imba97.dev/zh/projects/btools-vitesse/faq): btools-vitesse — 如何生成 ZIP 压缩包？
+- [btools-vitesse — 快速开始](https://projects.imba97.dev/zh/projects/btools-vitesse/getting-started): btools-vitesse — 在浏览器加载生成的 extension/ 目录。修改内容脚本并构建后，先重新加载扩展，再刷新目标页面。

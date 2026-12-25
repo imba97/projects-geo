@@ -1,42 +1,24 @@
 ---
-title: Sonar architecture
-description: "Runtime boundaries, package roles, and design facts for Sonar."
+title: "Sonar — Architecture"
+description: "How Sonar selects server endpoints, isolates cached media by account and restores playback."
 project: sonar
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Sonar architecture
+# Sonar — Architecture
 
-The client separates server protocol access from HarmonyOS presentation so self-hosted music services can be used from the device UI.
+## From a search result to playback
 
-## Boundary map
+The ArkUI search page combines album and song queries. The protocol layer resolves requests against an active endpoint. A device may reach the same library over a LAN address at home and another address outside the network.
 
-~~~text
-SonicAPI or Subsonic server data
-        │
-        ▼
-Sonar: HarmonyOS music client and protocol adapter
-        │
-        ▼
-library, playback, and device UI state
-~~~
+The player tracks queue entries, position and playback mode. When the network changes, it can retry through an available route. Switching endpoints should preserve a paused session.
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+## Local data
 
-## What to inspect
+Media caches are scoped to the server and account. The automatic cache can evict files as it reaches its limit. Songs explicitly kept offline are stored separately. The offline library checks file availability before adding tracks to a playable queue.
 
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
+[Endpoint handling](https://github.com/imba97/sonar/blob/main/sonar/src/main/ets/sonar/network/api/ServerAddresses.ets) · [Offline library](https://github.com/imba97/sonar/blob/main/sonar/src/main/ets/sonar/pages/OfflineSongsPage.ets)
 
-## Related pages
-
-- [Getting started](/projects/sonar/getting-started)
-- [FAQ](/projects/sonar/faq)
-- [Source repository](https://github.com/imba97/sonar)
+[Overview](/projects/sonar/) · [Getting started](/projects/sonar/getting-started) · [FAQ](/projects/sonar/faq) · [Source](https://github.com/imba97/sonar)

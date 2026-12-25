@@ -1,44 +1,27 @@
 ---
-title: Sonar getting started
-description: "Install and run Sonar from its source repository, then verify the first local workflow."
+title: "Sonar — Getting started"
+description: "Build Sonar with DevEco Studio, connect a Navidrome account and check offline playback."
 project: sonar
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with Sonar
+# Sonar — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Build the HarmonyOS app
 
 ~~~bash
 git clone https://github.com/imba97/sonar.git
 cd sonar
 ~~~
 
-## 2. Install or build the runtime
+Open the directory in DevEco Studio with the HarmonyOS SDK installed. The project targets HarmonyOS 6.1.1. Sync dependencies and configure local signing in the IDE using your certificate, profile and keystore. Keep signing files and passwords out of version control.
 
-Open the project in the HarmonyOS toolchain and follow the repository setup instructions for the target SDK.
+## Connect and verify
 
-~~~bash
-Read the repository README first
-~~~
+1. Run the app on a device or emulator. Enter the server base URL and account details. Start with one reachable address.
+2. Search for a song you know is on the server and start playback. Add another address only if it reaches the same server.
+3. Save the song from its details page. Once the download finishes, disconnect from the network and play it from Offline Songs.
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
-
-## 3. Verify locally
-
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
-
-## Next pages
-
-- [Overview](/projects/sonar/)
-- [Architecture](/projects/sonar/architecture)
-- [FAQ](/projects/sonar/faq)
-
-[GitHub repository](https://github.com/imba97/sonar) is the canonical source for release-specific setup.
+[Overview](/projects/sonar/) · [Architecture](/projects/sonar/architecture) · [FAQ](/projects/sonar/faq) · [Source](https://github.com/imba97/sonar)

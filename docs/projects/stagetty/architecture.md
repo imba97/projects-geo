@@ -1,42 +1,26 @@
 ---
-title: stagetty architecture
-description: "Runtime boundaries, package roles, and design facts for stagetty."
+title: "stagetty — Architecture"
+description: "stagetty — A command produces lines while the renderer updates a bounded terminal region. The caller supplies the work and chooses how to present each stage."
 project: stagetty
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# stagetty architecture
+# stagetty — Architecture
 
-The renderer owns terminal presentation and rolling output while the calling CLI owns the work and event stream.
+A command produces lines while the renderer updates a bounded terminal region. The caller supplies the work and chooses how to present each stage.
 
-## Boundary map
+## Data flow
 
 ~~~text
-CLI work events and log messages
-        │
-        ▼
-stagetty: TTY stage and rolling output renderer
-        │
-        ▼
-live terminal progress and retained log lines
+Command output
+  ↓
+TTY stage renderer
+  ↓
+Progress title and rolling log lines
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/stagetty#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/stagetty/getting-started)
-- [FAQ](/projects/stagetty/faq)
-- [Source repository](https://github.com/imba97/stagetty)
+[Overview](/projects/stagetty/) · [Getting started](/projects/stagetty/getting-started) · [FAQ](/projects/stagetty/faq)

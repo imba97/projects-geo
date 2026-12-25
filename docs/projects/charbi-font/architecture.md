@@ -1,42 +1,26 @@
 ---
-title: charbi-font architecture
-description: "Runtime boundaries, package roles, and design facts for charbi-font."
+title: "charbi-font — Architecture"
+description: "charbi-font — The scanner collects characters from matched files. The builder subsets the selected fonts and can publish versioned assets to a CDN."
 project: charbi-font
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# charbi-font architecture
+# charbi-font — Architecture
 
-The tool derives a character set from project inputs, then runs a font subsetting step to reduce shipped font data.
+The scanner collects characters from matched files. The builder subsets the selected fonts and can publish versioned assets to a CDN.
 
-## Boundary map
+## Data flow
 
 ~~~text
-source code and the project character set
-        │
-        ▼
-charbi-font: character scan and font subsetting pipeline
-        │
-        ▼
-a smaller font package containing required glyphs
+Source files and font faces
+  ↓
+Character collection and subsetting
+  ↓
+Smaller font assets per weight
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/charbi-font#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/charbi-font/getting-started)
-- [FAQ](/projects/charbi-font/faq)
-- [Source repository](https://github.com/imba97/charbi-font)
+[Overview](/projects/charbi-font/) · [Getting started](/projects/charbi-font/getting-started) · [FAQ](/projects/charbi-font/faq)

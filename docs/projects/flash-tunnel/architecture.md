@@ -1,42 +1,16 @@
 ---
-title: flash-tunnel architecture
-description: "Runtime boundaries, package roles, and design facts for flash-tunnel."
+title: "flash-tunnel Architecture"
+description: "The local origin, Cloudflare adapter, and cloudflared lifecycle in flash-tunnel."
 project: flash-tunnel
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
-# flash-tunnel architecture
+# flash-tunnel Architecture
 
-The tunnel separates the local client, public edge, and hostname/DNS support so a development server can be previewed without changing the application itself.
+The CLI or `startTunnel()` from `@flash-tunnel/sdk` connects a local origin to a Cloudflare edge endpoint. The local origin can be an already running server or a process launched by the session. The Cloudflare adapter starts and supervises `cloudflared`.
 
-## Boundary map
+Quick mode takes the temporary public URL from Cloudflare. Named mode uses the supplied hostname. DNS setup is independent of the tunnel session. This separation lets [flash-nexus](/projects/flash-nexus/) coordinate DNS and tunnel resources with one lifecycle.
 
-~~~text
-a local service listening on a developer machine
-        │
-        ▼
-flash-tunnel: local tunnel client and public edge connection
-        │
-        ▼
-a public preview hostname and forwarded traffic
-~~~
-
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
-
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/flash-tunnel/getting-started)
-- [FAQ](/projects/flash-tunnel/faq)
-- [Source repository](https://github.com/flash-tunnel/flash-tunnel)
+[Overview](/projects/flash-tunnel/) · [Getting started](/projects/flash-tunnel/getting-started) · [FAQ](/projects/flash-tunnel/faq)

@@ -1,42 +1,16 @@
 ---
-title: qmd-server 架构
-description: "qmd-server 的运行边界、包职责和设计事实。"
+title: "qmd-server — 架构"
+description: "本地 qmd-server 原型如何把请求转换为 qmd 命令并限制结果数量。"
 project: qmd-server
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# qmd-server 架构
+# qmd-server — 架构
 
-The HTTP layer translates request parameters into qmd operations and returns a service-friendly result instead of requiring callers to manage a local CLI process directly.
+Node.js 监听器把请求交给 H3。`/search` 调用 `qmd query` 执行混合搜索，`/simple` 调用 `qmd search` 执行关键词搜索。
 
-## 边界图
+适配器通过 `QMD_PATH` 读取可执行文件位置，将查询内容和结果上限作为命令参数传入，再把非空输出行转换为带排名的条目。本地实现的命令超时时间为 30 秒。
 
-~~~text
-HTTP query parameters
-        │
-        ▼
-qmd-server: h3 request adapter around the qmd command
-        │
-        ▼
-HTTP responses containing query results
-~~~
-
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
-
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/qmd-server/getting-started)
-- [FAQ](/zh/projects/qmd-server/faq)
-- [源仓库](https://github.com/imba97/qmd-server)
+[总览](/zh/projects/qmd-server/) · [快速开始](/zh/projects/qmd-server/getting-started) · [常见问题](/zh/projects/qmd-server/faq)

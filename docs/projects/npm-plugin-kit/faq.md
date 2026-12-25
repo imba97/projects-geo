@@ -1,36 +1,22 @@
 ---
-title: npm-plugin-kit FAQ
-description: "Common questions about npm-plugin-kit, its intended use, setup, runtime boundary, and source of truth."
+title: "npm-plugin-kit — FAQ"
+description: "npm-plugin-kit — How do I use a specific npm executable in Electron?"
 project: npm-plugin-kit
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# npm-plugin-kit FAQ
+# npm-plugin-kit — FAQ
 
-## What is npm-plugin-kit?
+## How do I use a specific npm executable in Electron?
 
-A simple npm-based plugin system for installing and loading JavaScript or TypeScript capabilities.
+Pass an explicit `npmPath` when calling `createNpmPlugin` if the packaged app cannot find npm on its process path.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/npm-plugin-kit/getting-started) to prepare the checkout, then run `pnpm test`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/npm-plugin-kit#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/npm-plugin-kit), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/npm-plugin-kit/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/npm-plugin-kit)
-
-This FAQ describes only npm-plugin-kit; it does not merge assumptions from other projects.
+[Overview](/projects/npm-plugin-kit/) · [Getting started](/projects/npm-plugin-kit/getting-started) · [Architecture](/projects/npm-plugin-kit/architecture)

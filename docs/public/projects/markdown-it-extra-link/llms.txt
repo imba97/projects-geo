@@ -1,16 +1,17 @@
 ﻿# markdown-it-extra-link
-> A markdown-it extension for typed inline links such as {link:post:123}.
+> A markdown-it plugin that turns typed references to posts and GitHub repositories into links.
+> 将文章编号、GitHub 仓库等类型化引用渲染为链接的 markdown-it 插件。
 Canonical project page: https://projects.imba97.dev/projects/markdown-it-extra-link/
 GitHub: https://github.com/imba97/markdown-it-extra-link
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [markdown-it-extra-link — project overview](https://projects.imba97.dev/projects/markdown-it-extra-link/): A markdown-it extension for typed inline links such as {link:post:123}.
-- [markdown-it-extra-link architecture](https://projects.imba97.dev/projects/markdown-it-extra-link/architecture/): Runtime boundaries, package roles, and design facts for markdown-it-extra-link.
-- [markdown-it-extra-link FAQ](https://projects.imba97.dev/projects/markdown-it-extra-link/faq/): Common questions about markdown-it-extra-link, its intended use, setup, runtime boundary, and source of truth.
-- [markdown-it-extra-link getting started](https://projects.imba97.dev/projects/markdown-it-extra-link/getting-started/): Install and run markdown-it-extra-link from its source repository, then verify the first local workflow.
+- [markdown-it-extra-link — Overview](https://projects.imba97.dev/projects/markdown-it-extra-link/): A markdown-it plugin that turns typed references to posts and GitHub repositories into links.
+- [markdown-it-extra-link — Architecture](https://projects.imba97.dev/projects/markdown-it-extra-link/architecture): markdown-it-extra-link — Version 0.3.1 uses magic-mark to parse references. Each link type resolves a destination and label. Post links use the configured file globs and route pattern.
+- [markdown-it-extra-link — FAQ](https://projects.imba97.dev/projects/markdown-it-extra-link/faq): markdown-it-extra-link — Which entry should I use to generate a feed?
+- [markdown-it-extra-link — Getting started](https://projects.imba97.dev/projects/markdown-it-extra-link/getting-started): markdown-it-extra-link — Register the plugin with markdown-it and render {link:github:imba97/blog-vite,My Blog}. Check that the output uses the repository URL and the supplied label.
 ## 中文文档
-- [markdown-it-extra-link — 项目总览](https://projects.imba97.dev/zh/projects/markdown-it-extra-link/): 为 markdown-it 增加 `{link:post:123}` 这类类型化行内链接。
-- [markdown-it-extra-link 架构](https://projects.imba97.dev/zh/projects/markdown-it-extra-link/architecture/): markdown-it-extra-link 的运行边界、包职责和设计事实。
-- [markdown-it-extra-link FAQ](https://projects.imba97.dev/zh/projects/markdown-it-extra-link/faq/): 关于 markdown-it-extra-link 的用途、安装、运行边界和事实来源。
-- [markdown-it-extra-link 快速开始](https://projects.imba97.dev/zh/projects/markdown-it-extra-link/getting-started/): 从源仓库安装并运行 markdown-it-extra-link，完成第一次本地验证。
+- [markdown-it-extra-link — 总览](https://projects.imba97.dev/zh/projects/markdown-it-extra-link/): 将文章编号、GitHub 仓库等类型化引用渲染为链接的 markdown-it 插件。
+- [markdown-it-extra-link — 架构](https://projects.imba97.dev/zh/projects/markdown-it-extra-link/architecture): markdown-it-extra-link — 0.3.1 使用 magic-mark 解析引用，各链接类型分别确定目标地址与标题。文章链接依据配置的文件匹配规则和路由模板生成。
+- [markdown-it-extra-link — 常见问题](https://projects.imba97.dev/zh/projects/markdown-it-extra-link/faq): markdown-it-extra-link — 生成订阅源时用哪个入口？
+- [markdown-it-extra-link — 快速开始](https://projects.imba97.dev/zh/projects/markdown-it-extra-link/getting-started): markdown-it-extra-link — 在 markdown-it 注册插件，渲染 {link:github:imba97/blog-vite,My Blog}。检查输出是否使用正确的仓库网址和自定义标题。

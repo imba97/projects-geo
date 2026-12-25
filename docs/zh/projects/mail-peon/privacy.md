@@ -4,6 +4,7 @@ description: 说明 Mail Peon 如何本地存储凭据和邮件、AI 提供商�
 project: mail-peon
 type: security
 lang: zh-CN
+updated: 2026-12-25
 ---
 
 # Mail Peon 隐私与安全
@@ -35,3 +36,7 @@ background 负责网络和存储，options 暴露 provider、账号、规则、�
 ## 威胁模型
 
 Mail Peon 减少云端托管数据，但不能保护被入侵的浏览器 profile、恶意本机进程，或用户明确配置后接收内容的 AI 提供商。最重要的控制是选择提供商并保持中继在本机。
+
+## Mail Peon 申请哪些标签页权限？
+
+0.2.1 移除了未使用的 `tabs` 权限。[扩展清单](https://github.com/mail-peon/mail-peon/blob/d1e478a/src/manifest.ts)仍保留 `activeTab`，并单独声明浏览器集成所需的站点访问权限。

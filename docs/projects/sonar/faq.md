@@ -1,36 +1,24 @@
 ---
-title: Sonar FAQ
-description: "Common questions about Sonar, its intended use, setup, runtime boundary, and source of truth."
+title: "Sonar — FAQ"
+description: "Answers about Sonar’s offline downloads, multiple server addresses and configuration QR codes."
 project: sonar
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Sonar FAQ
+# Sonar — FAQ
 
-## What is Sonar?
+## Is a recently played song available offline?
 
-A HarmonyOS music client compatible with SonicAPI and Subsonic servers such as Navidrome.
+A recent play can be in the temporary cache. To keep a track, explicitly save it and check the offline library after the download completes.
 
-## Who is it for?
+## Can I combine two libraries by adding addresses?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Use additional addresses for the same server and account. They provide alternative routes to one library.
 
-## How do I start?
+## What does a configuration QR code contain?
 
-Clone [the GitHub repository](https://github.com/imba97/sonar), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/sonar/getting-started).
+The [QR codec](https://github.com/imba97/sonar/blob/main/sonar/src/main/ets/sonar/settings/ServerConfigQrCodec.ets) includes server URLs, username, salt and an authentication token. Treat the code as a credential and only share it with a trusted device. Saving the password is a separate opt-in setting.
 
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/sonar)
-
-This FAQ describes only Sonar; it does not merge assumptions from other projects.
+[Overview](/projects/sonar/) · [Getting started](/projects/sonar/getting-started) · [Architecture](/projects/sonar/architecture) · [Source](https://github.com/imba97/sonar)

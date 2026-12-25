@@ -1,44 +1,27 @@
 ---
-title: ontograph-cli 快速开始
-description: "从源仓库安装并运行 ontograph-cli，完成第一次本地验证。"
+title: "ontograph-cli — 快速开始"
+description: "ontograph-cli — 将 CLI 放入可执行路径后，运行 ontograph add person --name Ada 和 ontograph search Ada。创建关联时使用返回的实体 ID。"
 project: ontograph-cli
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# ontograph-cli 快速开始
+# ontograph-cli — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+## 从源码运行
 
 ~~~bash
 git clone https://github.com/imba97/ontograph-cli.git
 cd ontograph-cli
-~~~
-
-## 2. 安装或构建运行环境
-
-Clone the repository, install dependencies, and use the CLI help output to learn the graph storage and query commands.
-
-~~~bash
 pnpm install
+pnpm test
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+## 实际用法
 
-## 3. 本地验证
+将 CLI 放入可执行路径后，运行 `ontograph add person --name Ada` 和 `ontograph search Ada`。创建关联时使用返回的实体 ID。
 
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
+[源码与说明](https://github.com/imba97/ontograph-cli#readme)
 
-## 继续阅读
-
-- [项目总览](/zh/projects/ontograph-cli/)
-- [架构](/zh/projects/ontograph-cli/architecture)
-- [FAQ](/zh/projects/ontograph-cli/faq)
-
-[GitHub 仓库](https://github.com/imba97/ontograph-cli) 是版本相关安装说明的来源。
+[总览](/zh/projects/ontograph-cli/) · [架构](/zh/projects/ontograph-cli/architecture) · [常见问题](/zh/projects/ontograph-cli/faq)

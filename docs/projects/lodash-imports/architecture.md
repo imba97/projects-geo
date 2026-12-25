@@ -1,42 +1,26 @@
 ---
-title: lodash-imports architecture
-description: "Runtime boundaries, package roles, and design facts for lodash-imports."
+title: "lodash-imports — Architecture"
+description: "lodash-imports — The package supplies a mapping of identifiers to modules. The auto-import plugin uses it during the build to insert imports for referenced names."
 project: lodash-imports
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# lodash-imports architecture
+# lodash-imports — Architecture
 
-The package provides import metadata and transform configuration while leaving module resolution to the host auto-import plugin.
+The package supplies a mapping of identifiers to modules. The auto-import plugin uses it during the build to insert imports for referenced names.
 
-## Boundary map
+## Data flow
 
 ~~~text
-Lodash API usage detected by auto-import tooling
-        │
-        ▼
-lodash-imports: import metadata and unplugin-auto-import configuration
-        │
-        ▼
-generated Lodash import statements
+Lodash API names
+  ↓
+Auto-import configuration and source transform
+  ↓
+Imports in the compiled module
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/lodash-imports#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/lodash-imports/getting-started)
-- [FAQ](/projects/lodash-imports/faq)
-- [Source repository](https://github.com/imba97/lodash-imports)
+[Overview](/projects/lodash-imports/) · [Getting started](/projects/lodash-imports/getting-started) · [FAQ](/projects/lodash-imports/faq)

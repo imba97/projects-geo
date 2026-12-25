@@ -1,44 +1,27 @@
 ---
-title: h2l-ranking-web getting started
-description: "Install and run h2l-ranking-web from its source repository, then verify the first local workflow."
+title: "h2l-ranking-web — Getting started"
+description: "h2l-ranking-web — Open the development URL, add an image from disk or a URL and drag it into a tier. Reload the same browser profile to check persistence."
 project: h2l-ranking-web
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with h2l-ranking-web
+# h2l-ranking-web — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/h2l-ranking-web.git
 cd h2l-ranking-web
-~~~
-
-## 2. Install or build the runtime
-
-Clone the web application, install dependencies, and run the local development script.
-
-~~~bash
 pnpm install
+pnpm dev
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+Open the development URL, add an image from disk or a URL and drag it into a tier. Reload the same browser profile to check persistence.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+[Source and README](https://github.com/imba97/h2l-ranking-web#readme)
 
-## Next pages
-
-- [Overview](/projects/h2l-ranking-web/)
-- [Architecture](/projects/h2l-ranking-web/architecture)
-- [FAQ](/projects/h2l-ranking-web/faq)
-
-[GitHub repository](https://github.com/imba97/h2l-ranking-web) is the canonical source for release-specific setup.
+[Overview](/projects/h2l-ranking-web/) · [Architecture](/projects/h2l-ranking-web/architecture) · [FAQ](/projects/h2l-ranking-web/faq)

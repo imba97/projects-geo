@@ -1,42 +1,22 @@
 ---
-title: Flash Debug architecture
-description: "Runtime boundaries, package roles, and design facts for Flash Debug."
+title: "Flash Debug Architecture"
+description: "How the CLI, Nitro server, Inspector, and log producers fit together."
 project: flash-debug
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
-# Flash Debug architecture
+# Flash Debug Architecture
 
-The repository combines producer-facing packages with an inspector surface, keeping event transport and visual inspection as separate runtime concerns.
-
-## Boundary map
-
-~~~text
-runtime events from producer SDKs
-        │
-        ▼
-Flash Debug: event transport, inspection, and debugging SDKs
-        │
-        ▼
-inspector views and diagnostic records
-~~~
-
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
-
-## What to inspect
-
-| Area | Question |
+| Part | Responsibility |
 | --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
+| `flash-debug` CLI | Starts the local server, optionally attaches a device and opens a public tunnel. |
+| `@flash-debug/server` | Runs Nitro, receives batches, and streams records to the Inspector using server-sent events. |
+| `@flash-debug/inspector` | Renders the log list, search and filters, and structured log details. |
+| Device adapters and logger SDKs | Convert Android logcat, HarmonyOS HiLog, and application events into the shared log format. |
+| `@flash-nexus/sdk` | Provides public access to the same local API and Inspector. |
 
-## Related pages
+Logger SDKs use `POST /api/v1/logs/batch`. The Inspector reads stored records over HTTP and receives live updates over `/api/v1/stream`. Device adapters also expose controls for supported collection filters. Producer SDKs do not need to know how the public URL was created.
 
-- [Getting started](/projects/flash-debug/getting-started)
-- [FAQ](/projects/flash-debug/faq)
-- [Source repository](https://github.com/flash-debug-js/flash-debug)
+[Overview](/projects/flash-debug/) · [Getting started](/projects/flash-debug/getting-started) · [FAQ](/projects/flash-debug/faq)

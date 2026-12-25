@@ -1,42 +1,26 @@
 ---
-title: ontograph-cli architecture
-description: "Runtime boundaries, package roles, and design facts for ontograph-cli."
+title: "ontograph-cli — Architecture"
+description: "ontograph-cli — The CLI stores entities by ID and connects them with typed edges. ontograph related reads a neighborhood and ontograph inspect opens the inspector."
 project: ontograph-cli
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# ontograph-cli architecture
+# ontograph-cli — Architecture
 
-The CLI separates entity creation, relation updates, and graph queries so the same graph can be used from scripts and interactive commands.
+The CLI stores entities by ID and connects them with typed edges. `ontograph related` reads a neighborhood and `ontograph inspect` opens the inspector.
 
-## Boundary map
+## Data flow
 
 ~~~text
-entity and relationship commands
-        │
-        ▼
-ontograph-cli: graph mutation and query operations
-        │
-        ▼
-stored knowledge graph data and query results
+Entities and named relations
+  ↓
+Graph storage and traversal
+  ↓
+Search results and connected entities
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/ontograph-cli#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/ontograph-cli/getting-started)
-- [FAQ](/projects/ontograph-cli/faq)
-- [Source repository](https://github.com/imba97/ontograph-cli)
+[Overview](/projects/ontograph-cli/) · [Getting started](/projects/ontograph-cli/getting-started) · [FAQ](/projects/ontograph-cli/faq)

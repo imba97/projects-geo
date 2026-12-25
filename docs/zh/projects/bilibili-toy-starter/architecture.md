@@ -1,42 +1,20 @@
 ---
-title: bilibili-toy-starter 架构
-description: "bilibili-toy-starter 的运行边界、包职责和设计事实。"
+title: "bilibili-toy-starter — 架构"
+description: "脚手架如何连接 Vue 路由、模拟数据、Toy 云存档与排行榜更新。"
 project: bilibili-toy-starter
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy-starter 架构
+# bilibili-toy-starter — 架构
 
-The starter supplies the application shell and build conventions while the creator feature is added in the app layer.
+`src/pages/` 包含签到、排行榜和关于页面，组合式函数负责登录、每日签到与榜单查询。
 
-## 边界图
+1. 等用户登录后再读取个人数据。
+2. 从当前用户云存档的 `ci_total` 读取累计天数。
+3. 本次签到有效时更新存档，并将成绩提交到排行榜。
 
-~~~text
-creator product features and API calls
-        │
-        ▼
-bilibili-toy-starter: Vue 3 application shell with Vite+ conventions
-        │
-        ▼
-a browser application for Bilibili Toy workflows
-~~~
+开发与预览时，`src/mock/` 的处理器提供浏览器中的示例数据。正式容器中的同一组页面调用 Toy 平台。隐藏自己的榜单条目只改变显示偏好，平台成绩仍保留。
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
-
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/bilibili-toy-starter/getting-started)
-- [FAQ](/zh/projects/bilibili-toy-starter/faq)
-- [源仓库](https://github.com/imba97/bilibili-toy-starter)
+[总览](/zh/projects/bilibili-toy-starter/) · [快速开始](/zh/projects/bilibili-toy-starter/getting-started) · [常见问题](/zh/projects/bilibili-toy-starter/faq) · [源码](https://github.com/imba97/bilibili-toy-starter)

@@ -1,42 +1,26 @@
 ---
-title: markdown-it-extra-link architecture
-description: "Runtime boundaries, package roles, and design facts for markdown-it-extra-link."
+title: "markdown-it-extra-link — Architecture"
+description: "markdown-it-extra-link — Version 0.3.1 uses magic-mark to parse references. Each link type resolves a destination and label. Post links use the configured file globs and route pattern."
 project: markdown-it-extra-link
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# markdown-it-extra-link architecture
+# markdown-it-extra-link — Architecture
 
-The parser extension recognizes typed link syntax and delegates the final URL resolution to the host application.
+Version 0.3.1 uses magic-mark to parse references. Each link type resolves a destination and label. Post links use the configured file globs and route pattern.
 
-## Boundary map
+## Data flow
 
 ~~~text
-Markdown containing typed inline link syntax
-        │
-        ▼
-markdown-it-extra-link: markdown-it token parser and host URL resolver
-        │
-        ▼
-rendered links in the host application
+Typed inline reference
+  ↓
+magic-mark parsing and type-specific formatting
+  ↓
+Rendered anchor
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/markdown-it-extra-link#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/markdown-it-extra-link/getting-started)
-- [FAQ](/projects/markdown-it-extra-link/faq)
-- [Source repository](https://github.com/imba97/markdown-it-extra-link)
+[Overview](/projects/markdown-it-extra-link/) · [Getting started](/projects/markdown-it-extra-link/getting-started) · [FAQ](/projects/markdown-it-extra-link/faq)

@@ -1,45 +1,25 @@
 ---
-title: bilibili-toy — project overview
-description: "A typed SDK for the Bilibili Toy platform creator APIs."
+title: "bilibili-toy — Overview"
+description: "Typed access to the Bilibili Toy host SDK, including leaderboards, shared storage, user identity, charging and AI chat."
 project: bilibili-toy
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # bilibili-toy
 
-<p class="lead"><strong>bilibili-toy</strong> is a typed sdk for the bilibili toy platform creator apis.</p>
+`bilibili-toy` wraps the Bilibili Toy JavaScript SDK in TypeScript. Use it in an existing Toy page for cloud storage, leaderboards, player controls and host events. For a working Vue app, start with [bilibili-toy-starter](/projects/bilibili-toy-starter/).
 
-Maintainer: [imba97](/about).
+## What changed in [0.3.0](https://github.com/imba97/bilibili-toy/tree/v0.3.0)?
 
-## What is bilibili-toy?
-
-A typed SDK for the Bilibili Toy platform creator APIs. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| API | Use |
 | --- | --- |
-| Project | bilibili-toy |
-| Category | Platform SDK |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/imba97/bilibili-toy) |
+| `rank.info` and `rank.clear` | Read a board with total participation or clear the current user’s scores on selected boards. |
+| `user.identityToken` and `user.tribeeMembership` | Obtain a token for server verification or check membership in a specified community. |
+| `charge.getUnlock`, `charge.openPanel` and `charge.onUnlockChange` | Check unlock status, open the charging panel and listen for changes. |
+| `llm.chat` | Send messages to the host AI service when supported. |
 
-## What it covers
+The 0.2 series introduced shared storage, player controls and input checks. Check the host capability as well as the library version.
 
-- The project has a focused scope: a typed sdk for the bilibili toy platform creator apis.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/imba97/bilibili-toy#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
-
-## Continue with this project
-
-- [Getting started](/projects/bilibili-toy/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/bilibili-toy/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/bilibili-toy/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/imba97/bilibili-toy)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only bilibili-toy.
+[Getting started](/projects/bilibili-toy/getting-started) · [Architecture](/projects/bilibili-toy/architecture) · [FAQ](/projects/bilibili-toy/faq) · [Source](https://github.com/imba97/bilibili-toy)

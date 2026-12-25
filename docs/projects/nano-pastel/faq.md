@@ -1,36 +1,22 @@
 ---
-title: nano-pastel FAQ
-description: "Common questions about nano-pastel, its intended use, setup, runtime boundary, and source of truth."
+title: "nano-pastel — FAQ"
+description: "nano-pastel — How can I keep colors stable after sorting?"
 project: nano-pastel
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# nano-pastel FAQ
+# nano-pastel — FAQ
 
-## What is nano-pastel?
+## How can I keep colors stable after sorting?
 
-A parity-alternating pastel palette generator with hash-stable colors.
+Use the hash strategy with stable group keys and the same palette. Use the alternating strategy when neighboring contrast matters more.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/nano-pastel/getting-started) to prepare the checkout, then run `pnpm test`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/nano-pastel#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/nano-pastel), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/nano-pastel/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/nano-pastel)
-
-This FAQ describes only nano-pastel; it does not merge assumptions from other projects.
+[Overview](/projects/nano-pastel/) · [Getting started](/projects/nano-pastel/getting-started) · [Architecture](/projects/nano-pastel/architecture)

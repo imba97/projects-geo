@@ -1,42 +1,26 @@
 ---
-title: ext-kit architecture
-description: "Runtime boundaries, package roles, and design facts for ext-kit."
+title: "ext-kit — Architecture"
+description: "ext-kit — Messaging connects the extension pages and background worker. Storage exposes a Vue ref over a local browser storage backend and propagates changes across contexts."
 project: ext-kit
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# ext-kit architecture
+# ext-kit — Architecture
 
-The toolkit packages repeatable extension concerns such as storage, messaging, and context boundaries so product extensions can share tested primitives.
+Messaging connects the extension pages and background worker. Storage exposes a Vue ref over a local browser storage backend and propagates changes across contexts.
 
-## Boundary map
+## Data flow
 
 ~~~text
-browser extension contexts and product events
-        │
-        ▼
-ext-kit: shared Manifest V3 storage, messaging, and lifecycle primitives
-        │
-        ▼
-reusable extension capabilities for product packages
+Extension pages and background worker
+  ↓
+Namespaced messaging and storage adapters
+  ↓
+Replies and synchronized values
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/ext-kit#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/ext-kit/getting-started)
-- [FAQ](/projects/ext-kit/faq)
-- [Source repository](https://github.com/imba97/ext-kit)
+[Overview](/projects/ext-kit/) · [Getting started](/projects/ext-kit/getting-started) · [FAQ](/projects/ext-kit/faq)

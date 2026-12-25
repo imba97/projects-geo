@@ -1,36 +1,20 @@
 ---
-title: qmd-server FAQ
-description: "Common questions about qmd-server, its intended use, setup, runtime boundary, and source of truth."
+title: "qmd-server — FAQ"
+description: "Answers about local qmd-server query limits and health checks."
 project: qmd-server
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# qmd-server FAQ
+# qmd-server — FAQ
 
-## What is qmd-server?
+## How many entries can a request return?
 
-A lightweight QMD query service that exposes the qmd CLI through a simple HTTP API.
+The default `limit` is 10. The adapter caps the requested limit at 100.
 
-## Who is it for?
+## Why can a search fail when health succeeds?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+The health handler returns a fixed response. Check the executable path, the index available to the service account and the command timeout.
 
-## How do I start?
-
-Clone [the GitHub repository](https://github.com/imba97/qmd-server), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/qmd-server/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/qmd-server)
-
-This FAQ describes only qmd-server; it does not merge assumptions from other projects.
+[Overview](/projects/qmd-server/) · [Getting started](/projects/qmd-server/getting-started) · [Architecture](/projects/qmd-server/architecture)

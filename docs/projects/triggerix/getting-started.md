@@ -1,44 +1,42 @@
 ---
-title: triggerix getting started
-description: "Install and run triggerix from its source repository, then verify the first local workflow."
+title: "Triggerix — Getting started"
+description: "Triggerix — Run npm install triggerix in a consumer project. Define a button event with defineTrigger, register a log action on createRuntime() and emit the matching event."
 project: triggerix
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with triggerix
+# Triggerix — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/triggerix-collective/triggerix.git
 cd triggerix
-~~~
-
-## 2. Install or build the runtime
-
-Clone the repository, install its workspace dependencies, and read the root README before choosing a package to build.
-
-~~~bash
 pnpm install
+pnpm stub
+pnpm build
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+Run `npm install triggerix` in a consumer project. Define a button event with `defineTrigger`, register a log action on `createRuntime()` and emit the matching event.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+~~~ts
+import { createRuntime, defineTrigger } from 'triggerix'
 
-## Next pages
+const runtime = createRuntime()
+runtime.registerEvent('button.click')
+runtime.registerAction('log', params => console.log(params.msg))
+runtime.addTrigger(defineTrigger({
+  id: 'save-feedback',
+  event: { type: 'button.click', source: 'save' },
+  actions: [{ type: 'log', params: { msg: 'Saved' } }]
+}))
+await runtime.emit('button.click', { source: 'save' })
+~~~
 
-- [Overview](/projects/triggerix/)
-- [Architecture](/projects/triggerix/architecture)
-- [FAQ](/projects/triggerix/faq)
+[Source and README](https://github.com/triggerix-collective/triggerix#readme)
 
-[GitHub repository](https://github.com/triggerix-collective/triggerix) is the canonical source for release-specific setup.
+[Overview](/projects/triggerix/) · [Architecture](/projects/triggerix/architecture) · [FAQ](/projects/triggerix/faq)

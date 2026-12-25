@@ -1,36 +1,22 @@
 ---
-title: fs-ctx FAQ
-description: "关于 fs-ctx 的用途、安装、运行边界和事实来源。"
+title: "fs-ctx — 常见问题"
+description: "fs-ctx — 为什么第一次读取为空？"
 project: fs-ctx
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# fs-ctx FAQ
+# fs-ctx — 常见问题
 
-## fs-ctx 是什么？
+## 为什么第一次读取为空？
 
-用于跨进程共享数据的响应式文件系统上下文库。
+首次读值前等待 `ctx.ready()`，并检查上下文名称是否一致、两个进程能否访问同一文件。
 
-## 适合谁？
+## 如何在本地验证？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+按[快速开始](/zh/projects/fs-ctx/getting-started)准备源码，然后运行 `pnpm test`。
 
-## 如何开始？
+[源码与说明](https://github.com/imba97/fs-ctx#readme)
 
-克隆 [GitHub 仓库](https://github.com/imba97/fs-ctx)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/fs-ctx/getting-started)中的最小验证命令。
-
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/fs-ctx)
-
-本 FAQ 只描述 fs-ctx，不会把其他项目的假设混进来。
+[总览](/zh/projects/fs-ctx/) · [快速开始](/zh/projects/fs-ctx/getting-started) · [架构](/zh/projects/fs-ctx/architecture)

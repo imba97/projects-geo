@@ -1,47 +1,18 @@
 ---
-title: flash-tunnel — project overview
-description: "A developer tool for exposing local services through a public preview tunnel."
+title: "flash-tunnel"
+description: "A Cloudflare Tunnel CLI and SDK for forwarding traffic to a local service."
 project: flash-tunnel
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-tunnel
 
-<p class="lead"><strong>flash-tunnel</strong> is a developer tool for exposing local services through a public preview tunnel.</p>
+`flash-tunnel` exposes a local service through Cloudflare Tunnel. Its CLI and SDK can connect to an existing origin, provide a temporary `trycloudflare.com` address, or run a named tunnel for a hostname already configured in DNS.
 
-Maintainer: [imba97](/about).
+The package owns the tunnel and `cloudflared` lifecycle. Use [flash-dns](/projects/flash-dns/) for DNS record operations and [flash-nexus](/projects/flash-nexus/) to run both as one preview session.
 
-## What is flash-tunnel?
+[Source on GitHub](https://github.com/flash-nexus/flash-tunnel) · [CLI on npm](https://www.npmjs.com/package/flash-tunnel) · [Documentation site](/projects/flash-tunnel-docs/)
 
-A developer tool for exposing local services through a public preview tunnel. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-A verified documentation entry point is available at [https://flash-tunnel.imba97.dev](https://flash-tunnel.imba97.dev).
-
-## Identity
-
-| Fact | Value |
-| --- | --- |
-| Project | flash-tunnel |
-| Category | Developer networking |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/flash-tunnel/flash-tunnel) |
-
-## What it covers
-
-- The project has a focused scope: a developer tool for exposing local services through a public preview tunnel.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/flash-tunnel/flash-tunnel#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
-
-## Continue with this project
-
-- [Getting started](/projects/flash-tunnel/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/flash-tunnel/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/flash-tunnel/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/flash-tunnel/flash-tunnel)
-- [Documentation source](https://flash-tunnel.imba97.dev)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only flash-tunnel.
+[Getting started](/projects/flash-tunnel/getting-started) · [Architecture](/projects/flash-tunnel/architecture) · [FAQ](/projects/flash-tunnel/faq)

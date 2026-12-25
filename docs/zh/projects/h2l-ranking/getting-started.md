@@ -1,44 +1,46 @@
 ---
-title: h2l-ranking 快速开始
-description: "从源仓库安装并运行 h2l-ranking，完成第一次本地验证。"
+title: "h2l-ranking — 快速开始"
+description: "h2l-ranking — 在 Vue 3 应用中运行 pnpm add h2l-ranking。导入默认组件 H2lRanking 和 h2l-ranking/style.css，再传入分级数据。"
 project: h2l-ranking
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# h2l-ranking 快速开始
+# h2l-ranking — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+## 从源码运行
 
 ~~~bash
 git clone https://github.com/imba97/h2l-ranking.git
 cd h2l-ranking
-~~~
-
-## 2. 安装或构建运行环境
-
-Clone the app, install dependencies, and run the local development server to inspect the ranking workflow.
-
-~~~bash
 pnpm install
+pnpm dev
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+## 实际用法
 
-## 3. 本地验证
+在 Vue 3 应用中运行 `pnpm add h2l-ranking`。导入默认组件 `H2lRanking` 和 `h2l-ranking/style.css`，再传入分级数据。
 
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
+~~~vue
+<script setup lang="ts">
+import H2lRanking from 'h2l-ranking'
+import 'h2l-ranking/style.css'
 
-## 继续阅读
+const rankings = {
+  hang: [{ title: 'Sunrise', cover: '/sunrise.jpg' }],
+  upper: [],
+  middle: [],
+  lower: [],
+  la: []
+}
+</script>
 
-- [项目总览](/zh/projects/h2l-ranking/)
-- [架构](/zh/projects/h2l-ranking/architecture)
-- [FAQ](/zh/projects/h2l-ranking/faq)
+<template>
+  <H2lRanking :rankings="rankings" />
+</template>
+~~~
 
-[GitHub 仓库](https://github.com/imba97/h2l-ranking) 是版本相关安装说明的来源。
+[源码与说明](https://github.com/imba97/h2l-ranking#readme)
+
+[总览](/zh/projects/h2l-ranking/) · [架构](/zh/projects/h2l-ranking/architecture) · [常见问题](/zh/projects/h2l-ranking/faq)

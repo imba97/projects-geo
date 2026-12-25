@@ -1,42 +1,26 @@
 ---
-title: uni-routefinity architecture
-description: "Runtime boundaries, package roles, and design facts for uni-routefinity."
+title: "uni-routefinity — Architecture"
+description: "uni-routefinity — The router records a logical path alongside the bounded native page stack. It consults this history when the native stack can no longer represent the full journey."
 project: uni-routefinity
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# uni-routefinity architecture
+# uni-routefinity — Architecture
 
-The router separates logical navigation history from the finite number of pages retained by the runtime.
+The router records a logical path alongside the bounded native page stack. It consults this history when the native stack can no longer represent the full journey.
 
-## Boundary map
+## Data flow
 
 ~~~text
-uni-app navigation intents
-        │
-        ▼
-uni-routefinity: logical history and bounded page-stack router
-        │
-        ▼
-runtime page transitions with preserved history
+Navigation requests
+  ↓
+Logical history and native stack policy
+  ↓
+Page transition or fallback
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/uni-routefinity#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/uni-routefinity/getting-started)
-- [FAQ](/projects/uni-routefinity/faq)
-- [Source repository](https://github.com/imba97/uni-routefinity)
+[Overview](/projects/uni-routefinity/) · [Getting started](/projects/uni-routefinity/getting-started) · [FAQ](/projects/uni-routefinity/faq)

@@ -1,44 +1,37 @@
 ---
-title: lodash-imports getting started
-description: "Install and run lodash-imports from its source repository, then verify the first local workflow."
+title: "lodash-imports — Getting started"
+description: "lodash-imports — In a Vite project with unplugin-auto-import, install lodash-imports as a dev dependency and add LodashImports() to the imports array of AutoImport."
 project: lodash-imports
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with lodash-imports
+# lodash-imports — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/lodash-imports.git
 cd lodash-imports
-~~~
-
-## 2. Install or build the runtime
-
-Clone the package, install dependencies, and inspect the generated import behavior in the test fixture.
-
-~~~bash
 pnpm install
+pnpm test
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+In a Vite project with unplugin-auto-import, install `lodash-imports` as a dev dependency and add `LodashImports()` to the `imports` array of `AutoImport`.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+~~~ts
+import { defineConfig } from 'vite'
+import AutoImport from 'unplugin-auto-import/vite'
+import LodashImports from 'lodash-imports'
 
-## Next pages
+export default defineConfig({
+  plugins: [AutoImport({ imports: [LodashImports()] })]
+})
+~~~
 
-- [Overview](/projects/lodash-imports/)
-- [Architecture](/projects/lodash-imports/architecture)
-- [FAQ](/projects/lodash-imports/faq)
+[Source and README](https://github.com/imba97/lodash-imports#readme)
 
-[GitHub repository](https://github.com/imba97/lodash-imports) is the canonical source for release-specific setup.
+[Overview](/projects/lodash-imports/) · [Architecture](/projects/lodash-imports/architecture) · [FAQ](/projects/lodash-imports/faq)

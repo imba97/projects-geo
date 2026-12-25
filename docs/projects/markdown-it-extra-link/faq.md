@@ -1,36 +1,22 @@
 ---
-title: markdown-it-extra-link FAQ
-description: "Common questions about markdown-it-extra-link, its intended use, setup, runtime boundary, and source of truth."
+title: "markdown-it-extra-link — FAQ"
+description: "markdown-it-extra-link — Which entry should I use to generate a feed?"
 project: markdown-it-extra-link
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# markdown-it-extra-link FAQ
+# markdown-it-extra-link — FAQ
 
-## What is markdown-it-extra-link?
+## Which entry should I use to generate a feed?
 
-A markdown-it extension for typed inline links such as {link:post:123}.
+Import `markdown-it-extra-link/rss` for the feed renderer. Check a sample article link against the URL pattern used on your site.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/markdown-it-extra-link/getting-started) to prepare the checkout, then run `pnpm test`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/markdown-it-extra-link#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/markdown-it-extra-link), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/markdown-it-extra-link/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/markdown-it-extra-link)
-
-This FAQ describes only markdown-it-extra-link; it does not merge assumptions from other projects.
+[Overview](/projects/markdown-it-extra-link/) · [Getting started](/projects/markdown-it-extra-link/getting-started) · [Architecture](/projects/markdown-it-extra-link/architecture)

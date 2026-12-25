@@ -1,36 +1,32 @@
 ---
-title: Flash Debug FAQ
-description: "Common questions about Flash Debug, its intended use, setup, runtime boundary, and source of truth."
+title: "Flash Debug FAQ"
+description: "Common questions about local mode, shared environment variables, and log sources."
 project: flash-debug
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # Flash Debug FAQ
 
-## What is Flash Debug?
+## Can I use Flash Debug without Cloudflare?
 
-A debugging SDK and inspector ecosystem for sending, viewing, and investigating runtime events.
+Yes. Use `npx flash-debug --no-tunnel` for a local Inspector. This also works for ADB and HDC device logs.
 
-## Who is it for?
+## Can it share a configuration with flash-nexus?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Yes. Both can read `FLASH_NEXUS_MODE`, `FLASH_NEXUS_ZONE`, and `FLASH_NEXUS_SUBDOMAIN` from the same `.env`. Flash Debug gives precedence to its CLI options, then its own `FLASH_DEBUG_*` values, then shared and lower-level environment fallbacks, then `flash-debug.config.*` and defaults.
 
-## How do I start?
+## Which producer should I use?
 
-Clone [the GitHub repository](https://github.com/flash-debug-js/flash-debug), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/flash-debug/getting-started).
+Use ADB or HDC for device log streams. Connect the [Dart SDK](/projects/flash-debug-flutter-sdk/) for events from Flutter application code, or use [the Nitro plugin](/projects/nitro-flash-debug/) for server request and exception logs.
 
-## Is there a public documentation site?
+## Why does a batch return 400, 401 or 413?
 
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
+The [batch handler](https://github.com/flash-debug-js/flash-debug/blob/v0.5.2/packages/server/server/routes/api/v1/logs/batch.post.ts) requires a nonempty `items` array. Each record needs `id`, `timestamp`, `level`, `source` and `message`. Allowed levels are `debug`, `info`, `warning` and `error`.
 
-## What should I check when something fails?
+- **400** — Check those fields and use protocol version 1.
+- **401** — Match the Bearer token to `FLASH_DEBUG_INGEST_TOKEN`.
+- **413** — Split the batch. Send at most 100 events and 1 MiB per request.
 
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/flash-debug-js/flash-debug)
-
-This FAQ describes only Flash Debug; it does not merge assumptions from other projects.
+[Overview](/projects/flash-debug/) · [Getting started](/projects/flash-debug/getting-started) · [Architecture](/projects/flash-debug/architecture)

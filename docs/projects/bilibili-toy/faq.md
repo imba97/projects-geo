@@ -1,36 +1,24 @@
 ---
-title: bilibili-toy FAQ
-description: "Common questions about bilibili-toy, its intended use, setup, runtime boundary, and source of truth."
+title: "bilibili-toy — FAQ"
+description: "Frequently asked questions about charging, shared storage and leaderboard compatibility in bilibili-toy."
 project: bilibili-toy
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy FAQ
+# bilibili-toy — FAQ
 
-## What is bilibili-toy?
+## Does opening the charging panel mean content is unlocked?
 
-A typed SDK for the Bilibili Toy platform creator APIs.
+No. The amount in `minPrice` is measured in fen. Open the panel from a user interaction and wait for a query or change event with `status === 'ok'` and `data?.unlocked === true` before granting access.
 
-## Who is it for?
+## How do shared saves work?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Use `cloud.getShared(storageId, keys)`, `setShared` and `removeShared`. The default mock isolates shared saves by user and storage ID in page memory. Test persistence in the real host.
 
-## How do I start?
+## Why did a score type stop compiling?
 
-Clone [the GitHub repository](https://github.com/imba97/bilibili-toy), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/bilibili-toy/getting-started).
+In 0.3.0, custom `RankItem` and `MyRankResp` values need `scoreNote`. Use an empty string when there is no note.
 
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/bilibili-toy)
-
-This FAQ describes only bilibili-toy; it does not merge assumptions from other projects.
+[Overview](/projects/bilibili-toy/) · [Getting started](/projects/bilibili-toy/getting-started) · [Architecture](/projects/bilibili-toy/architecture) · [Source](https://github.com/imba97/bilibili-toy)

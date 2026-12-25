@@ -1,44 +1,36 @@
 ---
-title: bilibili-toy 快速开始
-description: "从源仓库安装并运行 bilibili-toy，完成第一次本地验证。"
+title: "bilibili-toy — 快速开始"
+description: "安装 bilibili-toy 0.3.0，检测 Toy 宿主能力并读取排行榜。"
 project: bilibili-toy
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy 快速开始
-
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+# bilibili-toy — 快速开始
 
 ~~~bash
-git clone https://github.com/imba97/bilibili-toy.git
-cd bilibili-toy
+pnpm add bilibili-toy@0.3.0
 ~~~
 
-## 2. 安装或构建运行环境
+在页面头部加载[官方宿主 SDK](https://www.bilibili.com/toy/publish/sdk)，然后启动应用。
 
-Clone the SDK, install dependencies, and run its examples before connecting it to a creator application.
-
-~~~bash
-pnpm install
+~~~html
+<script src="https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js"></script>
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+## 在 Toy 容器中读取榜单
 
-## 3. 本地验证
+~~~ts
+import { rank, toy } from 'bilibili-toy'
 
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
+await toy.ready()
+if (await toy.isSupport('getRankInfo')) {
+  const result = await rank.info({ board: 1, withScoreNote: true })
+  console.log(result.total, result.list)
+}
+~~~
 
-## 继续阅读
+`total` 表示全部参与人数，不受返回条数限制。旧宿主可在支持时回退到 `rank.list()`。在普通浏览器里调试界面时，可先用脚手架的示例数据。
 
-- [项目总览](/zh/projects/bilibili-toy/)
-- [架构](/zh/projects/bilibili-toy/architecture)
-- [FAQ](/zh/projects/bilibili-toy/faq)
-
-[GitHub 仓库](https://github.com/imba97/bilibili-toy) 是版本相关安装说明的来源。
+[总览](/zh/projects/bilibili-toy/) · [架构](/zh/projects/bilibili-toy/architecture) · [常见问题](/zh/projects/bilibili-toy/faq) · [源码](https://github.com/imba97/bilibili-toy)

@@ -1,42 +1,26 @@
 ---
-title: cross-craft architecture
-description: "Runtime boundaries, package roles, and design facts for cross-craft."
+title: "cross-craft — Architecture"
+description: "cross-craft — The frontend holds common UI. Electron supplies the desktop shell and Capacitor connects the mobile app with native capabilities."
 project: cross-craft
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# cross-craft architecture
+# cross-craft — Architecture
 
-The starter separates shared packages from platform applications so web and desktop targets can reuse the same product code.
+The frontend holds common UI. Electron supplies the desktop shell and Capacitor connects the mobile app with native capabilities.
 
-## Boundary map
+## Data flow
 
 ~~~text
-shared product packages and platform-specific app code
-        │
-        ▼
-cross-craft: Vite+ workspace and cross-platform application shell
-        │
-        ▼
-Web, Capacitor, and Electron application builds
+Shared frontend
+  ↓
+Vite+ workspace and platform adapters
+  ↓
+Web, desktop and mobile builds
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/cross-craft#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/cross-craft/getting-started)
-- [FAQ](/projects/cross-craft/faq)
-- [Source repository](https://github.com/imba97/cross-craft)
+[Overview](/projects/cross-craft/) · [Getting started](/projects/cross-craft/getting-started) · [FAQ](/projects/cross-craft/faq)

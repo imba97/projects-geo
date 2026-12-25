@@ -1,42 +1,26 @@
 ---
-title: bigseek-js architecture
-description: "Runtime boundaries, package roles, and design facts for bigseek-js."
+title: "bigseek-js — Architecture"
+description: "bigseek-js — The client loads a binary index built by Bigseek. Subscriptions expose readiness, the active engine and errors so the search UI can respond to loading failures."
 project: bigseek-js
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bigseek-js architecture
+# bigseek-js — Architecture
 
-The client loads a compact index in the browser, uses the WebAssembly query engine when available, and can fall back to a JavaScript search path.
+The client loads a binary index built by [Bigseek](/projects/bigseek/). Subscriptions expose readiness, the active engine and errors so the search UI can respond to loading failures.
 
-## Boundary map
+## Data flow
 
 ~~~text
-browser search terms and a Bigseek index
-        │
-        ▼
-bigseek-js: TypeScript tokenizer and WebAssembly index reader
-        │
-        ▼
-ranked browser results or MiniSearch fallback results
+Keywords and filters
+  ↓
+Search client and worker
+  ↓
+Ranked matches and engine status
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/bigseek-js#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/bigseek-js/getting-started)
-- [FAQ](/projects/bigseek-js/faq)
-- [Source repository](https://github.com/imba97/bigseek-js)
+[Overview](/projects/bigseek-js/) · [Getting started](/projects/bigseek-js/getting-started) · [FAQ](/projects/bigseek-js/faq)

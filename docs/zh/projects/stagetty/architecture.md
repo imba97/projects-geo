@@ -1,42 +1,26 @@
 ---
-title: stagetty 架构
-description: "stagetty 的运行边界、包职责和设计事实。"
+title: "stagetty — 架构"
+description: "stagetty — 命令持续输出日志，渲染器更新终端中的有限区域。调用方提供任务并决定每个阶段的展示方式。"
 project: stagetty
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# stagetty 架构
+# stagetty — 架构
 
-The renderer owns terminal presentation and rolling output while the calling CLI owns the work and event stream.
+命令持续输出日志，渲染器更新终端中的有限区域。调用方提供任务并决定每个阶段的展示方式。
 
-## 边界图
+## 数据流
 
 ~~~text
-CLI work events and log messages
-        │
-        ▼
-stagetty: TTY stage and rolling output renderer
-        │
-        ▼
-live terminal progress and retained log lines
+命令输出
+  ↓
+终端阶段渲染器
+  ↓
+进度标题与滚动日志
 ~~~
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+[源码与说明](https://github.com/imba97/stagetty#readme)
 
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/stagetty/getting-started)
-- [FAQ](/zh/projects/stagetty/faq)
-- [源仓库](https://github.com/imba97/stagetty)
+[总览](/zh/projects/stagetty/) · [快速开始](/zh/projects/stagetty/getting-started) · [常见问题](/zh/projects/stagetty/faq)

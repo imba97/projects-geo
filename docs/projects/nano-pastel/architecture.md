@@ -1,42 +1,26 @@
 ---
-title: nano-pastel architecture
-description: "Runtime boundaries, package roles, and design facts for nano-pastel."
+title: "nano-pastel — Architecture"
+description: "nano-pastel — Alternating groups use separated hue ranges to keep neighbors distinguishable. Hash selection derives the choice from the group key."
 project: nano-pastel
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# nano-pastel architecture
+# nano-pastel — Architecture
 
-The generator maps stable input values to palette groups while keeping adjacent groups visually separated.
+Alternating groups use separated hue ranges to keep neighbors distinguishable. Hash selection derives the choice from the group key.
 
-## Boundary map
+## Data flow
 
 ~~~text
-stable hash and parity values
-        │
-        ▼
-nano-pastel: hash-stable pastel palette generator
-        │
-        ▼
-repeatable pastel colors for the same input
+Group keys and palette
+  ↓
+Alternating or hash-based color selection
+  ↓
+Color values keyed by group
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/nano-pastel#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/nano-pastel/getting-started)
-- [FAQ](/projects/nano-pastel/faq)
-- [Source repository](https://github.com/imba97/nano-pastel)
+[Overview](/projects/nano-pastel/) · [Getting started](/projects/nano-pastel/getting-started) · [FAQ](/projects/nano-pastel/faq)

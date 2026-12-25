@@ -1,42 +1,26 @@
 ---
-title: simple-sftp-uploader architecture
-description: "Runtime boundaries, package roles, and design facts for simple-sftp-uploader."
+title: "simple-sftp-uploader — Architecture"
+description: "simple-sftp-uploader — The bundler writes the output directory before the adapter transfers files. Each bundler entry connects its lifecycle to the shared upload logic."
 project: simple-sftp-uploader
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# simple-sftp-uploader architecture
+# simple-sftp-uploader — Architecture
 
-The plugin hooks into supported bundlers after build output exists, then transfers the output directory through SFTP.
+The bundler writes the output directory before the adapter transfers files. Each bundler entry connects its lifecycle to the shared upload logic.
 
-## Boundary map
+## Data flow
 
 ~~~text
-bundler build output and SFTP deployment settings
-        │
-        ▼
-simple-sftp-uploader: post-build dist directory transfer plugin
-        │
-        ▼
-uploaded files on the remote SFTP server
+Built assets and deployment settings
+  ↓
+Bundler hook and SFTP client
+  ↓
+Files on the remote server
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/simple-sftp-uploader#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/simple-sftp-uploader/getting-started)
-- [FAQ](/projects/simple-sftp-uploader/faq)
-- [Source repository](https://github.com/imba97/simple-sftp-uploader)
+[Overview](/projects/simple-sftp-uploader/) · [Getting started](/projects/simple-sftp-uploader/getting-started) · [FAQ](/projects/simple-sftp-uploader/faq)

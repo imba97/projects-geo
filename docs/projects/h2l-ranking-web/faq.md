@@ -1,36 +1,22 @@
 ---
-title: h2l-ranking-web FAQ
-description: "Common questions about h2l-ranking-web, its intended use, setup, runtime boundary, and source of truth."
+title: "h2l-ranking-web — FAQ"
+description: "h2l-ranking-web — Why is a board missing in another browser?"
 project: h2l-ranking-web
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# h2l-ranking-web FAQ
+# h2l-ranking-web — FAQ
 
-## What is h2l-ranking-web?
+## Why is a board missing in another browser?
 
-The web version of the h2l-ranking product.
+The board belongs to the original site and browser profile. Check that profile before clearing site data or changing the development port.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/h2l-ranking-web/getting-started) to prepare the checkout, then run `pnpm dev`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/h2l-ranking-web#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/h2l-ranking-web), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/h2l-ranking-web/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/h2l-ranking-web)
-
-This FAQ describes only h2l-ranking-web; it does not merge assumptions from other projects.
+[Overview](/projects/h2l-ranking-web/) · [Getting started](/projects/h2l-ranking-web/getting-started) · [Architecture](/projects/h2l-ranking-web/architecture)

@@ -1,42 +1,26 @@
 ---
-title: h2l-ranking architecture
-description: "Runtime boundaries, package roles, and design facts for h2l-ranking."
+title: "h2l-ranking — Architecture"
+description: "h2l-ranking — The host supplies items and tier definitions. The component renders the rows, tooltips and image viewer. The application decides how to persist edits."
 project: h2l-ranking
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# h2l-ranking architecture
+# h2l-ranking — Architecture
 
-The product keeps ranking data and presentation separate so the scoring model can be changed without rewriting the interface.
+The host supplies items and tier definitions. The component renders the rows, tooltips and image viewer. The application decides how to persist edits.
 
-## Boundary map
+## Data flow
 
 ~~~text
-items and qualitative ranking decisions
-        │
-        ▼
-h2l-ranking: ranking data model and product interface
-        │
-        ▼
-a “从夯到拉” ranking presentation
+Tier data and images
+  ↓
+Vue component layout
+  ↓
+Responsive rows and image preview
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/h2l-ranking#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/h2l-ranking/getting-started)
-- [FAQ](/projects/h2l-ranking/faq)
-- [Source repository](https://github.com/imba97/h2l-ranking)
+[Overview](/projects/h2l-ranking/) · [Getting started](/projects/h2l-ranking/getting-started) · [FAQ](/projects/h2l-ranking/faq)

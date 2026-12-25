@@ -1,42 +1,16 @@
 ---
-title: flash-tunnel 架构
-description: "flash-tunnel 的运行边界、包职责和设计事实。"
+title: "flash-tunnel 架构"
+description: "flash-tunnel 的本地服务、Cloudflare 适配器与 cloudflared 生命周期。"
 project: flash-tunnel
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-tunnel 架构
 
-The tunnel separates the local client, public edge, and hostname/DNS support so a development server can be previewed without changing the application itself.
+CLI 或 `@flash-tunnel/sdk` 的 `startTunnel()` 将本地服务接到 Cloudflare 的入口。本地服务可以是已运行的 HTTP 服务，也可以是由会话启动的子进程。Cloudflare 适配器负责启动和管理 `cloudflared`。
 
-## 边界图
+临时模式使用 Cloudflare 分配的公网地址，命名模式使用调用方给定的主机名。DNS 设置独立于隧道会话，因此 [flash-nexus](/zh/projects/flash-nexus/) 可以统一编排 DNS 和隧道资源。
 
-~~~text
-a local service listening on a developer machine
-        │
-        ▼
-flash-tunnel: local tunnel client and public edge connection
-        │
-        ▼
-a public preview hostname and forwarded traffic
-~~~
-
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
-
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/flash-tunnel/getting-started)
-- [FAQ](/zh/projects/flash-tunnel/faq)
-- [源仓库](https://github.com/flash-tunnel/flash-tunnel)
+[总览](/zh/projects/flash-tunnel/) · [快速开始](/zh/projects/flash-tunnel/getting-started) · [FAQ](/zh/projects/flash-tunnel/faq)

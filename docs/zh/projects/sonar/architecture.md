@@ -1,42 +1,24 @@
 ---
-title: Sonar 架构
-description: "Sonar 的运行边界、包职责和设计事实。"
+title: "Sonar — 架构"
+description: "Sonar 如何选择服务器地址、按账号隔离缓存并恢复播放状态。"
 project: sonar
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Sonar 架构
+# Sonar — 架构
 
-The client separates server protocol access from HarmonyOS presentation so self-hosted music services can be used from the device UI.
+## 从搜索结果到播放
 
-## 边界图
+ArkUI 搜索页汇集歌曲与专辑查询，协议层通过当前可用的地址发送请求。同一个曲库在家中可以使用局域网地址，外出时可以切换到另一个可访问的入口。
 
-~~~text
-SonicAPI or Subsonic server data
-        │
-        ▼
-Sonar: HarmonyOS music client and protocol adapter
-        │
-        ▼
-library, playback, and device UI state
-~~~
+播放器记录队列条目、进度和播放模式。网络变化时可以通过可用线路重试。切换地址时会保留暂停状态。
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+## 本地数据
 
-## 应该检查什么？
+媒体缓存按服务器与账号隔离。自动缓存达到上限后可以回收文件，用户主动保留的离线歌曲则独立存放。离线曲库在加入播放队列前会检查文件是否仍可用。
 
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
+[服务器地址处理](https://github.com/imba97/sonar/blob/main/sonar/src/main/ets/sonar/network/api/ServerAddresses.ets) · [离线曲库](https://github.com/imba97/sonar/blob/main/sonar/src/main/ets/sonar/pages/OfflineSongsPage.ets)
 
-## 相关页面
-
-- [快速开始](/zh/projects/sonar/getting-started)
-- [FAQ](/zh/projects/sonar/faq)
-- [源仓库](https://github.com/imba97/sonar)
+[总览](/zh/projects/sonar/) · [快速开始](/zh/projects/sonar/getting-started) · [常见问题](/zh/projects/sonar/faq) · [源码](https://github.com/imba97/sonar)

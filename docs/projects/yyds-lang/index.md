@@ -1,47 +1,25 @@
 ---
-title: yyds-lang — project overview
-description: "A YYDS language monorepo with grammar, AST, lexer, parser, semantic analysis, language service, and editor tooling."
+title: "yyds-lang — Overview"
+description: "TypeScript tools for YYDS grammar, parsing, semantic diagnostics, formatting and editor integration."
 project: yyds-lang
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # yyds-lang
 
-<p class="lead"><strong>yyds-lang</strong> is a yyds language monorepo with grammar, ast, lexer, parser, semantic analysis, language service, and editor tooling.</p>
+TypeScript tools for YYDS grammar, parsing, semantic diagnostics, formatting and editor integration.
 
-Maintainer: [imba97](/about).
-
-## What is yyds-lang?
-
-A YYDS language monorepo with grammar, AST, lexer, parser, semantic analysis, language service, and editor tooling. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-A verified documentation entry point is available at [https://github.com/yyds-lang/yyds/tree/main/docs](https://github.com/yyds-lang/yyds/tree/main/docs).
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | yyds-lang |
-| Category | Programming language |
-| Runtime | TypeScript + Go WebAssembly |
-| Repository | [GitHub](https://github.com/yyds-lang/yyds) |
+| Stack | TypeScript |
+| Input | YYDS source |
+| Output | Diagnostics and editor information |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[Where is the website development task?](/projects/yyds-lang/faq)
 
-- The project has a focused scope: a yyds language monorepo with grammar, ast, lexer, parser, semantic analysis, language service, and editor tooling.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/yyds-lang/yyds#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/yyds-lang/yyds#readme) · [Documentation](https://github.com/yyds-lang/yyds/tree/main/docs)
 
-## Continue with this project
-
-- [Getting started](/projects/yyds-lang/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/yyds-lang/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/yyds-lang/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/yyds-lang/yyds)
-- [Documentation source](https://github.com/yyds-lang/yyds/tree/main/docs)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only yyds-lang.
+[Getting started](/projects/yyds-lang/getting-started) · [Architecture](/projects/yyds-lang/architecture) · [FAQ](/projects/yyds-lang/faq)

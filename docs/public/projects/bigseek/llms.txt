@@ -1,16 +1,17 @@
 ﻿# bigseek
 > A CJK-aware bigram full-text index with a native builder and WebAssembly query runtime.
+> 面向中日韩文本的二元组全文索引，包含原生构建器和 WebAssembly 查询运行时。
 Canonical project page: https://projects.imba97.dev/projects/bigseek/
 GitHub: https://github.com/imba97/bigseek
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [bigseek — project overview](https://projects.imba97.dev/projects/bigseek/): A CJK-aware bigram full-text index with a native builder and WebAssembly query runtime.
-- [bigseek architecture](https://projects.imba97.dev/projects/bigseek/architecture/): Runtime boundaries, package roles, and design facts for bigseek.
-- [bigseek FAQ](https://projects.imba97.dev/projects/bigseek/faq/): Common questions about bigseek, its intended use, setup, runtime boundary, and source of truth.
-- [bigseek getting started](https://projects.imba97.dev/projects/bigseek/getting-started/): Install and run bigseek from its source repository, then verify the first local workflow.
+- [bigseek — Overview](https://projects.imba97.dev/projects/bigseek/): A CJK-aware bigram full-text index with a native builder and WebAssembly query runtime.
+- [bigseek — Architecture](https://projects.imba97.dev/projects/bigseek/architecture): bigseek — The Rust builder records bigram postings in a binary index. A compatible WebAssembly runtime can query that file in a browser without sending each query to a server.
+- [bigseek — FAQ](https://projects.imba97.dev/projects/bigseek/faq): bigseek — Which package belongs in a frontend?
+- [bigseek — Getting started](https://projects.imba97.dev/projects/bigseek/getting-started): bigseek — With Markdown posts in posts/, run cargo run --release --bin build-index -- --posts-dir ./posts --output ./search.idx --verify to build and check the binary index.
 ## 中文文档
-- [bigseek — 项目总览](https://projects.imba97.dev/zh/projects/bigseek/): 支持 CJK 的 bigram 全文索引，包含原生构建器和 WebAssembly 查询运行时。
-- [bigseek 架构](https://projects.imba97.dev/zh/projects/bigseek/architecture/): bigseek 的运行边界、包职责和设计事实。
-- [bigseek FAQ](https://projects.imba97.dev/zh/projects/bigseek/faq/): 关于 bigseek 的用途、安装、运行边界和事实来源。
-- [bigseek 快速开始](https://projects.imba97.dev/zh/projects/bigseek/getting-started/): 从源仓库安装并运行 bigseek，完成第一次本地验证。
+- [bigseek — 总览](https://projects.imba97.dev/zh/projects/bigseek/): 面向中日韩文本的二元组全文索引，包含原生构建器和 WebAssembly 查询运行时。
+- [bigseek — 架构](https://projects.imba97.dev/zh/projects/bigseek/architecture): bigseek — Rust 构建器把二元组倒排数据写入二进制索引。浏览器中的 WebAssembly 运行时可以直接查询该文件，避免逐次请求服务器。
+- [bigseek — 常见问题](https://projects.imba97.dev/zh/projects/bigseek/faq): bigseek — 网页前端应该安装哪个包？
+- [bigseek — 快速开始](https://projects.imba97.dev/zh/projects/bigseek/getting-started): bigseek — 将 Markdown 文章放在 posts/，执行 cargo run --release --bin build-index -- --posts-dir ./posts --output ./search.idx --verify 生成并校验二进制索引。

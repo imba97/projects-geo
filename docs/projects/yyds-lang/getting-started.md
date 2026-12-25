@@ -1,44 +1,27 @@
 ---
-title: yyds-lang getting started
-description: "Install and run yyds-lang from its source repository, then verify the first local workflow."
+title: "yyds-lang — Getting started"
+description: "yyds-lang — Use Node.js 22.12 or later and the workspace pnpm version. Compare fixtures/valid with fixtures/invalid before changing a grammar rule."
 project: yyds-lang
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with yyds-lang
+# yyds-lang — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/yyds-lang/yyds.git
-cd yyds-lang
+cd yyds
+pnpm install
+pnpm test
 ~~~
 
-## 2. Install or build the runtime
+## Try it in practice
 
-Clone the workspace, install dependencies, and use the website app or package-level scripts described in the README.
+Use Node.js 22.12 or later and the workspace pnpm version. Compare `fixtures/valid` with `fixtures/invalid` before changing a grammar rule.
 
-~~~bash
-vp run website#dev
-~~~
+[Source and README](https://github.com/yyds-lang/yyds#readme) · [Documentation](https://github.com/yyds-lang/yyds/tree/main/docs)
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
-
-## 3. Verify locally
-
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
-
-## Next pages
-
-- [Overview](/projects/yyds-lang/)
-- [Architecture](/projects/yyds-lang/architecture)
-- [FAQ](/projects/yyds-lang/faq)
-
-[GitHub repository](https://github.com/yyds-lang/yyds) is the canonical source for release-specific setup.
+[Overview](/projects/yyds-lang/) · [Architecture](/projects/yyds-lang/architecture) · [FAQ](/projects/yyds-lang/faq)

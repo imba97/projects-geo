@@ -1,44 +1,27 @@
 ---
-title: spotlight getting started
-description: "Install and run spotlight from its source repository, then verify the first local workflow."
+title: "Spotlight — Getting started"
+description: "Spotlight — On Windows with Rust 1.88 or newer, run spotlight capture --json with the built executable. Use the returned capture ID and its coordinate mapping for spotlight show."
 project: spotlight
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with spotlight
+# Spotlight — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/spotlight.git
 cd spotlight
+cargo build --release
+./target/release/spotlight.exe doctor
 ~~~
 
-## 2. Install or build the runtime
+## Try it in practice
 
-Clone the Rust workspace, build the overlay, and inspect the example flow before connecting an agent.
+On Windows with Rust 1.88 or newer, run `spotlight capture --json` with the built executable. Use the returned capture ID and its coordinate mapping for `spotlight show`.
 
-~~~bash
-cargo build --workspace
-~~~
+[Source and README](https://github.com/imba97/spotlight#readme)
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
-
-## 3. Verify locally
-
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
-
-## Next pages
-
-- [Overview](/projects/spotlight/)
-- [Architecture](/projects/spotlight/architecture)
-- [FAQ](/projects/spotlight/faq)
-
-[GitHub repository](https://github.com/imba97/spotlight) is the canonical source for release-specific setup.
+[Overview](/projects/spotlight/) · [Architecture](/projects/spotlight/architecture) · [FAQ](/projects/spotlight/faq)

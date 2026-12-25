@@ -1,45 +1,25 @@
 ---
-title: lodash-imports — project overview
+title: "lodash-imports — Overview"
 description: "Options for automatically importing Lodash APIs in an unplugin-auto-import setup."
 project: lodash-imports
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # lodash-imports
 
-<p class="lead"><strong>lodash-imports</strong> is options for automatically importing lodash apis in an unplugin-auto-import setup.</p>
+Options for automatically importing Lodash APIs in an unplugin-auto-import setup.
 
-Maintainer: [imba97](/about).
-
-## What is lodash-imports?
-
-Options for automatically importing Lodash APIs in an unplugin-auto-import setup. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | lodash-imports |
-| Category | Vite tooling |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/imba97/lodash-imports) |
+| Stack | TypeScript |
+| Input | Lodash API names |
+| Output | Imports in the compiled module |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[Why are the helper names still undefined?](/projects/lodash-imports/faq)
 
-- The project has a focused scope: options for automatically importing lodash apis in an unplugin-auto-import setup.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/imba97/lodash-imports#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/imba97/lodash-imports#readme)
 
-## Continue with this project
-
-- [Getting started](/projects/lodash-imports/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/lodash-imports/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/lodash-imports/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/imba97/lodash-imports)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only lodash-imports.
+[Getting started](/projects/lodash-imports/getting-started) · [Architecture](/projects/lodash-imports/architecture) · [FAQ](/projects/lodash-imports/faq)

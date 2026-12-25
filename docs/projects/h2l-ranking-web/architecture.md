@@ -1,42 +1,26 @@
 ---
-title: h2l-ranking-web architecture
-description: "Runtime boundaries, package roles, and design facts for h2l-ranking-web."
+title: "h2l-ranking-web — Architecture"
+description: "h2l-ranking-web — The app manages image input and drag events around the Vue component. IndexedDB and localStorage keep the board in the current browser."
 project: h2l-ranking-web
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# h2l-ranking-web architecture
+# h2l-ranking-web — Architecture
 
-The web application owns browser-facing routing, rendering, and persisted ranking state for the ranking product.
+The app manages image input and drag events around the [Vue component](/projects/h2l-ranking/). IndexedDB and localStorage keep the board in the current browser.
 
-## Boundary map
+## Data flow
 
 ~~~text
-browser ranking interactions and persisted state
-        │
-        ▼
-h2l-ranking-web: web routing, rendering, and ranking application state
-        │
-        ▼
-shareable ranking views in the browser
+Image files or URLs
+  ↓
+Drag-and-drop board with h2l-ranking
+  ↓
+Tiers stored in the browser
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/h2l-ranking-web#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/h2l-ranking-web/getting-started)
-- [FAQ](/projects/h2l-ranking-web/faq)
-- [Source repository](https://github.com/imba97/h2l-ranking-web)
+[Overview](/projects/h2l-ranking-web/) · [Getting started](/projects/h2l-ranking-web/getting-started) · [FAQ](/projects/h2l-ranking-web/faq)

@@ -1,36 +1,22 @@
 ---
-title: spotlight FAQ
-description: "Common questions about spotlight, its intended use, setup, runtime boundary, and source of truth."
+title: "Spotlight — FAQ"
+description: "Spotlight — How do I stop a walkthrough?"
 project: spotlight
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# spotlight FAQ
+# Spotlight — FAQ
 
-## What is spotlight?
+## How do I stop a walkthrough?
 
-A tiny Rust overlay that lets AI agents mark screen regions with labels so users know where to click.
+Use the stop control on the card or run `spotlight clear`. Check `spotlight status` before starting another scene.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/spotlight/getting-started) to prepare the checkout, then run `./target/release/spotlight.exe doctor`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/spotlight#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/spotlight), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/spotlight/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/spotlight)
-
-This FAQ describes only spotlight; it does not merge assumptions from other projects.
+[Overview](/projects/spotlight/) · [Getting started](/projects/spotlight/getting-started) · [Architecture](/projects/spotlight/architecture)

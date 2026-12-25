@@ -1,42 +1,22 @@
 ---
-title: Flash Debug 架构
-description: "Flash Debug 的运行边界、包职责和设计事实。"
+title: "Flash Debug 架构"
+description: "Flash Debug 的 CLI、Nitro 服务、Inspector 和日志采集端如何配合。"
 project: flash-debug
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # Flash Debug 架构
 
-The repository combines producer-facing packages with an inspector surface, keeping event transport and visual inspection as separate runtime concerns.
-
-## 边界图
-
-~~~text
-runtime events from producer SDKs
-        │
-        ▼
-Flash Debug: event transport, inspection, and debugging SDKs
-        │
-        ▼
-inspector views and diagnostic records
-~~~
-
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
-
-## 应该检查什么？
-
-| 区域 | 问题 |
+| 组件 | 职责 |
 | --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
+| `flash-debug` CLI | 启动本地服务，按需连接设备并开启隧道。 |
+| `@flash-debug/server` | 运行 Nitro，接收日志批次，通过 SSE 向 Inspector 推送记录。 |
+| `@flash-debug/inspector` | 渲染日志列表、搜索筛选和结构化日志详情。 |
+| 设备适配器与 Logger SDK | 将 logcat、HiLog 和应用事件整理成统一日志格式。 |
+| `@flash-nexus/sdk` | 为同一个本地 API 和 Inspector 提供公网入口。 |
 
-## 相关页面
+日志库将批次发送到 `POST /api/v1/logs/batch`。Inspector 通过 HTTP 读取已有记录，通过 `/api/v1/stream` 接收实时更新。设备适配器还可以声明可调的采集筛选项。上报端只需知道服务地址。
 
-- [快速开始](/zh/projects/flash-debug/getting-started)
-- [FAQ](/zh/projects/flash-debug/faq)
-- [源仓库](https://github.com/flash-debug-js/flash-debug)
+[总览](/zh/projects/flash-debug/) · [快速开始](/zh/projects/flash-debug/getting-started) · [FAQ](/zh/projects/flash-debug/faq)

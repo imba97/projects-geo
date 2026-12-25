@@ -1,44 +1,28 @@
 ---
-title: flash-tunnel 快速开始
-description: "从源仓库安装并运行 flash-tunnel，完成第一次本地验证。"
+title: "flash-tunnel 快速开始"
+description: "将本地服务接入临时 Cloudflare 隧道，或使用已配置 DNS 的主机名。"
 project: flash-tunnel
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-tunnel 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+使用 Node.js 22.14 或以上版本，确保 `cloudflared` 在 PATH 中。启动本地服务后运行：
 
 ~~~bash
-git clone https://github.com/flash-tunnel/flash-tunnel.git
-cd flash-tunnel
+npx flash-tunnel --mode quick --url http://127.0.0.1:4317
 ~~~
 
-## 2. 安装或构建运行环境
+会话运行期间，可以用终端输出的公网地址访问该本地服务。
 
-Clone the repository or read the project documentation site, then install the CLI workspace before running a local tunnel.
+使用已配置 DNS 的主机名时，把 Cloudflare 凭据放在环境变量或 `.env` 里，并显式传入主机名：
 
 ~~~bash
-pnpm install
+npx flash-tunnel --mode named --hostname preview.example.com --url http://127.0.0.1:4317
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+需要在启动命名隧道时一起创建 DNS 记录，可以用 [flash-nexus](/zh/projects/flash-nexus/getting-started)。
 
-## 3. 本地验证
-
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
-
-## 继续阅读
-
-- [项目总览](/zh/projects/flash-tunnel/)
-- [架构](/zh/projects/flash-tunnel/architecture)
-- [FAQ](/zh/projects/flash-tunnel/faq)
-
-[GitHub 仓库](https://github.com/flash-tunnel/flash-tunnel) 是版本相关安装说明的来源。
+[总览](/zh/projects/flash-tunnel/) · [架构](/zh/projects/flash-tunnel/architecture) · [FAQ](/zh/projects/flash-tunnel/faq)

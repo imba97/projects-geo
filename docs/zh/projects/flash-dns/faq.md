@@ -1,36 +1,24 @@
 ---
-title: flash-dns FAQ
-description: "关于 flash-dns 的用途、安装、运行边界和事实来源。"
+title: "flash-dns FAQ"
+description: "关于 DNS 服务商、只读预览与记录归属的常见问题。"
 project: flash-dns
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-dns FAQ
 
-## flash-dns 是什么？
+## 可以只查看变更计划吗？
 
-为 flash-tunnel 开发预览生态提供 DNS 与 hostname 支持。
+可以。`npx flash-dns plan` 会告诉你预期操作，不会改动 DNS。使用相同输入重复执行成功的 `ensure`，结果是 `noop`。
 
-## 适合谁？
+## 会不会覆盖别的工具创建的同名记录？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+遇到不受管理或归其他调用方所有的记录时，会报告冲突。请在多次 CI 运行间保持项目的所有者 ID 不变。
 
-## 如何开始？
+## 需要安装 cloudflared 吗？
 
-克隆 [GitHub 仓库](https://github.com/flash-tunnel/flash-dns)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/flash-dns/getting-started)中的最小验证命令。
+DNS 适配器直接调用 Cloudflare 的 DNS API，不依赖 `cloudflared`。只需要隧道时用 [flash-tunnel](/zh/projects/flash-tunnel/)，需要把两者组合起来时用 [flash-nexus](/zh/projects/flash-nexus/)。
 
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/flash-tunnel/flash-dns)
-
-本 FAQ 只描述 flash-dns，不会把其他项目的假设混进来。
+[总览](/zh/projects/flash-dns/) · [快速开始](/zh/projects/flash-dns/getting-started) · [架构](/zh/projects/flash-dns/architecture)

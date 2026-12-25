@@ -1,36 +1,22 @@
 ---
-title: hexo-unocss FAQ
-description: "Common questions about hexo-unocss, its intended use, setup, runtime boundary, and source of truth."
+title: "hexo-unocss — FAQ"
+description: "hexo-unocss — Are icons included with the plugin?"
 project: hexo-unocss
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# hexo-unocss FAQ
+# hexo-unocss — FAQ
 
-## What is hexo-unocss?
+## Are icons included with the plugin?
 
-UnoCSS support for writing Hexo articles with utility classes.
+Install the icon data separately if you use icon utilities. The repository shows `@iconify/json` as an optional collection.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/hexo-unocss/getting-started) to prepare the checkout, then run `pnpm build`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/hexo-unocss#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/hexo-unocss), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/hexo-unocss/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/hexo-unocss)
-
-This FAQ describes only hexo-unocss; it does not merge assumptions from other projects.
+[Overview](/projects/hexo-unocss/) · [Getting started](/projects/hexo-unocss/getting-started) · [Architecture](/projects/hexo-unocss/architecture)

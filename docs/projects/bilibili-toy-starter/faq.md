@@ -1,36 +1,24 @@
 ---
-title: bilibili-toy-starter FAQ
-description: "Common questions about bilibili-toy-starter, its intended use, setup, runtime boundary, and source of truth."
+title: "bilibili-toy-starter — FAQ"
+description: "How to preview a Toy, submit updates from Actions and distinguish review from publication."
 project: bilibili-toy-starter
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy-starter FAQ
+# bilibili-toy-starter — FAQ
 
-## What is bilibili-toy-starter?
+## Why does preview show sample scores?
 
-A Vue 3 and Vite+ starter for building Bilibili Toy creator tools.
+The starter enables its own mock handlers for both local development and Toy preview links. Check platform scores in the production container.
 
-## Who is it for?
+## Can a tag publish my first Toy?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+The [release workflow](https://github.com/imba97/bilibili-toy-starter/blob/main/.github/workflows/release.yaml) updates an existing Toy. For first creation, use the Toy CLI login and preview workflow in the README.
 
-## How do I start?
+## What happens when I push a version tag?
 
-Clone [the GitHub repository](https://github.com/imba97/bilibili-toy-starter), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/bilibili-toy-starter/getting-started).
+With repository secrets `TOY_ID` and `TOY_SESSION_TOKEN` configured, a `v*` tag starts tests and a build, then submits the update for platform review. Keep the deployment token in CI. Publication depends on the review result.
 
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/bilibili-toy-starter)
-
-This FAQ describes only bilibili-toy-starter; it does not merge assumptions from other projects.
+[Overview](/projects/bilibili-toy-starter/) · [Getting started](/projects/bilibili-toy-starter/getting-started) · [Architecture](/projects/bilibili-toy-starter/architecture) · [Source](https://github.com/imba97/bilibili-toy-starter)

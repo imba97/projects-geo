@@ -1,16 +1,17 @@
 ﻿# flash-dns
-> DNS and hostname support for the flash-tunnel development preview ecosystem.
+> A CLI and SDK for naming, planning, and managing DNS records with explicit ownership.
+> 支持域名命名、变更预览和记录归属校验的 DNS 管理 CLI 与 SDK。
 Canonical project page: https://projects.imba97.dev/projects/flash-dns/
-GitHub: https://github.com/flash-tunnel/flash-dns
+GitHub: https://github.com/flash-nexus/flash-dns
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [flash-dns — project overview](https://projects.imba97.dev/projects/flash-dns/): DNS and hostname support for the flash-tunnel development preview ecosystem.
-- [flash-dns architecture](https://projects.imba97.dev/projects/flash-dns/architecture/): Runtime boundaries, package roles, and design facts for flash-dns.
-- [flash-dns FAQ](https://projects.imba97.dev/projects/flash-dns/faq/): Common questions about flash-dns, its intended use, setup, runtime boundary, and source of truth.
-- [flash-dns getting started](https://projects.imba97.dev/projects/flash-dns/getting-started/): Install and run flash-dns from its source repository, then verify the first local workflow.
+- [flash-dns](https://projects.imba97.dev/projects/flash-dns/): A CLI and SDK for naming, planning, and managing DNS records with explicit ownership.
+- [flash-dns Architecture](https://projects.imba97.dev/projects/flash-dns/architecture): How flash-dns resolves hostnames, checks ownership, and reconciles DNS through a provider adapter.
+- [flash-dns FAQ](https://projects.imba97.dev/projects/flash-dns/faq): FAQ about providers, safe previews, and the DNS record ownership model.
+- [Get started with flash-dns](https://projects.imba97.dev/projects/flash-dns/getting-started): Plan and apply a Cloudflare DNS record for a project.
 ## 中文文档
-- [flash-dns — 项目总览](https://projects.imba97.dev/zh/projects/flash-dns/): 为 flash-tunnel 开发预览生态提供 DNS 与 hostname 支持。
-- [flash-dns 架构](https://projects.imba97.dev/zh/projects/flash-dns/architecture/): flash-dns 的运行边界、包职责和设计事实。
-- [flash-dns FAQ](https://projects.imba97.dev/zh/projects/flash-dns/faq/): 关于 flash-dns 的用途、安装、运行边界和事实来源。
-- [flash-dns 快速开始](https://projects.imba97.dev/zh/projects/flash-dns/getting-started/): 从源仓库安装并运行 flash-dns，完成第一次本地验证。
+- [flash-dns](https://projects.imba97.dev/zh/projects/flash-dns/): 支持域名命名、变更预览和记录归属校验的 DNS 管理 CLI 与 SDK。
+- [flash-dns 架构](https://projects.imba97.dev/zh/projects/flash-dns/architecture): flash-dns 如何解析主机名、检查归属，并通过适配器管理 DNS。
+- [flash-dns FAQ](https://projects.imba97.dev/zh/projects/flash-dns/faq): 关于 DNS 服务商、只读预览与记录归属的常见问题。
+- [flash-dns 快速开始](https://projects.imba97.dev/zh/projects/flash-dns/getting-started): 使用 Cloudflare 为项目预览、创建或更新 DNS 记录。

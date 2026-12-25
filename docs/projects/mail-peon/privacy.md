@@ -4,6 +4,7 @@ description: How Mail Peon stores credentials and mail locally, what an AI provi
 project: mail-peon
 type: security
 lang: en
+updated: 2026-12-25
 ---
 
 # Mail Peon privacy and security
@@ -35,3 +36,7 @@ The extension's background context owns network and storage work. The options UI
 ## Threat model
 
 Mail Peon reduces hosted data collection; it does not protect a compromised browser profile, a malicious local process, or an AI provider that receives content by explicit configuration. The most important control is choosing the provider and keeping the relay local.
+
+## Which tab permissions does Mail Peon request?
+
+Version 0.2.1 removed the unused `tabs` permission. The [extension manifest](https://github.com/mail-peon/mail-peon/blob/d1e478a/src/manifest.ts) retains `activeTab` and separately declares host access for browser integrations.

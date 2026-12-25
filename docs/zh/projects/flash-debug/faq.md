@@ -1,36 +1,32 @@
 ---
-title: Flash Debug FAQ
-description: "关于 Flash Debug 的用途、安装、运行边界和事实来源。"
+title: "Flash Debug FAQ"
+description: "关于本地模式、共享环境变量和日志来源的常见问题。"
 project: flash-debug
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # Flash Debug FAQ
 
-## Flash Debug 是什么？
+## 不用 Cloudflare 可以吗？
 
-用于发送、查看和分析运行时事件的调试 SDK 与 Inspector 生态。
+可以。运行 `npx flash-debug --no-tunnel`，只启动本地 Inspector，也能配合 ADB 和 HDC 查看设备日志。
 
-## 适合谁？
+## 能和 flash-nexus 共用一份 .env 吗？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+可以。两者都能读取 `FLASH_NEXUS_MODE`、`FLASH_NEXUS_ZONE` 和 `FLASH_NEXUS_SUBDOMAIN`。Flash Debug 按 CLI 参数、`FLASH_DEBUG_*`、共享和底层环境变量、`flash-debug.config.*`、默认值的顺序取值。
 
-## 如何开始？
+## 应该选哪种采集方式？
 
-克隆 [GitHub 仓库](https://github.com/flash-debug-js/flash-debug)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/flash-debug/getting-started)中的最小验证命令。
+设备日志用 ADB 或 HDC。Flutter 应用代码中的事件用 [Dart SDK](/zh/projects/flash-debug-flutter-sdk/)，Nitro 请求与异常用 [Nitro 插件](/zh/projects/nitro-flash-debug/)。
 
-## 有公开文档站吗？
+## 为什么批量上报返回 400、401 或 413？
 
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
+[批量接口](https://github.com/flash-debug-js/flash-debug/blob/v0.5.2/packages/server/server/routes/api/v1/logs/batch.post.ts)要求 `items` 是非空数组。每条记录都要有 `id`、`timestamp`、`level`、`source` 和 `message`。级别可选 `debug`、`info`、`warning` 或 `error`。
 
-## 出错时先检查什么？
+- **400** — 检查上述字段，协议版本使用 1。
+- **401** — 确认 Bearer 令牌与 `FLASH_DEBUG_INGEST_TOKEN` 一致。
+- **413** — 拆分批次。每次请求最多 100 条事件，请求体上限为 1 MiB。
 
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/flash-debug-js/flash-debug)
-
-本 FAQ 只描述 Flash Debug，不会把其他项目的假设混进来。
+[总览](/zh/projects/flash-debug/) · [快速开始](/zh/projects/flash-debug/getting-started) · [架构](/zh/projects/flash-debug/architecture)

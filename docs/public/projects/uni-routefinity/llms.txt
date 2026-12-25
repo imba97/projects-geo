@@ -1,16 +1,17 @@
 ﻿# uni-routefinity
 > Infinite logical history with a bounded page stack for uni-app routing.
+> 为 uni-app 提供无限逻辑历史与有界页面栈的路由工具。
 Canonical project page: https://projects.imba97.dev/projects/uni-routefinity/
 GitHub: https://github.com/imba97/uni-routefinity
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [uni-routefinity — project overview](https://projects.imba97.dev/projects/uni-routefinity/): Infinite logical history with a bounded page stack for uni-app routing.
-- [uni-routefinity architecture](https://projects.imba97.dev/projects/uni-routefinity/architecture/): Runtime boundaries, package roles, and design facts for uni-routefinity.
-- [uni-routefinity FAQ](https://projects.imba97.dev/projects/uni-routefinity/faq/): Common questions about uni-routefinity, its intended use, setup, runtime boundary, and source of truth.
-- [uni-routefinity getting started](https://projects.imba97.dev/projects/uni-routefinity/getting-started/): Install and run uni-routefinity from its source repository, then verify the first local workflow.
+- [uni-routefinity — Overview](https://projects.imba97.dev/projects/uni-routefinity/): Infinite logical history with a bounded page stack for uni-app routing.
+- [uni-routefinity — Architecture](https://projects.imba97.dev/projects/uni-routefinity/architecture): uni-routefinity — The router records a logical path alongside the bounded native page stack. It consults this history when the native stack can no longer represent the full journey.
+- [uni-routefinity — FAQ](https://projects.imba97.dev/projects/uni-routefinity/faq): uni-routefinity — Does this raise the platform page limit?
+- [uni-routefinity — Getting started](https://projects.imba97.dev/projects/uni-routefinity/getting-started): uni-routefinity — Install uni-routefinity, call setupUniRouter during startup and obtain useRouter(). Navigate to a registered page and call navigateBack() to check the return path.
 ## 中文文档
-- [uni-routefinity — 项目总览](https://projects.imba97.dev/zh/projects/uni-routefinity/): 为 uni-app 提供无限逻辑历史与有界页面栈的路由工具。
-- [uni-routefinity 架构](https://projects.imba97.dev/zh/projects/uni-routefinity/architecture/): uni-routefinity 的运行边界、包职责和设计事实。
-- [uni-routefinity FAQ](https://projects.imba97.dev/zh/projects/uni-routefinity/faq/): 关于 uni-routefinity 的用途、安装、运行边界和事实来源。
-- [uni-routefinity 快速开始](https://projects.imba97.dev/zh/projects/uni-routefinity/getting-started/): 从源仓库安装并运行 uni-routefinity，完成第一次本地验证。
+- [uni-routefinity — 总览](https://projects.imba97.dev/zh/projects/uni-routefinity/): 为 uni-app 提供无限逻辑历史与有界页面栈的路由工具。
+- [uni-routefinity — 架构](https://projects.imba97.dev/zh/projects/uni-routefinity/architecture): uni-routefinity — 路由器在有限的原生页面栈之外记录逻辑路径。当原生栈无法完整表示访问过程时，路由器可根据历史选择回退路径。
+- [uni-routefinity — 常见问题](https://projects.imba97.dev/zh/projects/uni-routefinity/faq): uni-routefinity — 它会提高平台的页面栈上限吗？
+- [uni-routefinity — 快速开始](https://projects.imba97.dev/zh/projects/uni-routefinity/getting-started): uni-routefinity — 安装 uni-routefinity，启动时调用 setupUniRouter，通过 useRouter() 获取路由实例。前往已注册的页面后调用 navigateBack() 检查返回路径。

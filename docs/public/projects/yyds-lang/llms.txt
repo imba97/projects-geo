@@ -1,17 +1,18 @@
 ﻿# yyds-lang
-> A YYDS language monorepo with grammar, AST, lexer, parser, semantic analysis, language service, and editor tooling.
+> TypeScript tools for YYDS grammar, parsing, semantic diagnostics, formatting and editor integration.
+> YYDS 的 TypeScript 语言工具链，提供语法解析、语义诊断、格式化和编辑器支持。
 Canonical project page: https://projects.imba97.dev/projects/yyds-lang/
 GitHub: https://github.com/yyds-lang/yyds
 Documentation: https://github.com/yyds-lang/yyds/tree/main/docs
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [yyds-lang — project overview](https://projects.imba97.dev/projects/yyds-lang/): A YYDS language monorepo with grammar, AST, lexer, parser, semantic analysis, language service, and editor tooling.
-- [yyds-lang architecture](https://projects.imba97.dev/projects/yyds-lang/architecture/): Runtime boundaries, package roles, and design facts for yyds-lang.
-- [yyds-lang FAQ](https://projects.imba97.dev/projects/yyds-lang/faq/): Common questions about yyds-lang, its intended use, setup, runtime boundary, and source of truth.
-- [yyds-lang getting started](https://projects.imba97.dev/projects/yyds-lang/getting-started/): Install and run yyds-lang from its source repository, then verify the first local workflow.
+- [yyds-lang — Overview](https://projects.imba97.dev/projects/yyds-lang/): TypeScript tools for YYDS grammar, parsing, semantic diagnostics, formatting and editor integration.
+- [yyds-lang — Architecture](https://projects.imba97.dev/projects/yyds-lang/architecture): yyds-lang — The parser produces the syntax tree specified in docs/ast-contract.md. The semantic and language-service packages use it for diagnostics and editing. The workspace also includes a formatter and TextMate grammar.
+- [yyds-lang — FAQ](https://projects.imba97.dev/projects/yyds-lang/faq): yyds-lang — Where is the website development task?
+- [yyds-lang — Getting started](https://projects.imba97.dev/projects/yyds-lang/getting-started): yyds-lang — Use Node.js 22.12 or later and the workspace pnpm version. Compare fixtures/valid with fixtures/invalid before changing a grammar rule.
 ## 中文文档
-- [yyds-lang — 项目总览](https://projects.imba97.dev/zh/projects/yyds-lang/): YYDS 语言 monorepo，包含 grammar、AST、lexer、parser、semantic、language service 和编辑器工具链。
-- [yyds-lang 架构](https://projects.imba97.dev/zh/projects/yyds-lang/architecture/): yyds-lang 的运行边界、包职责和设计事实。
-- [yyds-lang FAQ](https://projects.imba97.dev/zh/projects/yyds-lang/faq/): 关于 yyds-lang 的用途、安装、运行边界和事实来源。
-- [yyds-lang 快速开始](https://projects.imba97.dev/zh/projects/yyds-lang/getting-started/): 从源仓库安装并运行 yyds-lang，完成第一次本地验证。
+- [yyds-lang — 总览](https://projects.imba97.dev/zh/projects/yyds-lang/): YYDS 的 TypeScript 语言工具链，提供语法解析、语义诊断、格式化和编辑器支持。
+- [yyds-lang — 架构](https://projects.imba97.dev/zh/projects/yyds-lang/architecture): yyds-lang — 解析器按 docs/ast-contract.md 生成语法树。语义分析和语言服务包据此提供诊断与编辑支持。工作区还包含格式化工具和 TextMate 语法。
+- [yyds-lang — 常见问题](https://projects.imba97.dev/zh/projects/yyds-lang/faq): yyds-lang — 仓库里还有网站开发任务吗？
+- [yyds-lang — 快速开始](https://projects.imba97.dev/zh/projects/yyds-lang/getting-started): yyds-lang — 使用 Node.js 22.12 或更高版本和工作区指定的 pnpm。修改语法规则前，对照 fixtures/valid 与 fixtures/invalid 的输入样例。

@@ -1,45 +1,22 @@
 ---
-title: Sonar — 项目总览
-description: "兼容 SonicAPI/Subsonic 服务器（如 Navidrome）的 HarmonyOS 音乐客户端。"
+title: "Sonar — 总览"
+description: "连接 Navidrome 等自建音乐服务器的鸿蒙播放器，支持离线曲库、统一搜索、多地址选择和故障切换。"
 project: sonar
 type: project
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # Sonar
 
-<p class="lead"><strong>Sonar</strong> 是兼容 SonicAPI/Subsonic 服务器（如 Navidrome）的 HarmonyOS 音乐客户端。</p>
+Sonar 是一款 HarmonyOS 音乐播放器。登录已有的 Navidrome 或其他兼容 SonicAPI、Subsonic 的服务器后，就可以浏览专辑、搜索歌曲并将音乐下载到设备。
 
-维护者：[imba97](/zh/about)。
+## 在家和外出时怎么用
 
-## Sonar 是什么？
+- 为同一个曲库保存多个地址。网络变化时，Sonar 根据可达性和延迟选择连接地址。
+- 在同一页面搜索歌曲和专辑，打开歌曲详情，将想听的歌保留到离线曲库。
+- 重新打开应用时恢复队列和播放位置。手动保存的歌曲与自动播放缓存分开管理。
 
-兼容 SonicAPI/Subsonic 服务器（如 Navidrome）的 HarmonyOS 音乐客户端。 本页只介绍这个项目本身，记录它的身份、用途、运行边界和后续页面。
+客户端使用 ArkTS 和 ArkUI 开发。首次加载曲库和下载歌曲需要访问兼容的音乐服务器。
 
-## 身份信息
-
-| 事实 | 值 |
-| --- | --- |
-| 项目 | Sonar |
-| 方向 | HarmonyOS music client |
-| 运行环境 | HarmonyOS |
-| 仓库 | [GitHub](https://github.com/imba97/sonar) |
-
-## 项目范围
-
-- 项目有明确边界：兼容 SonicAPI/Subsonic 服务器（如 Navidrome）的 HarmonyOS 音乐客户端。
-- 具体版本、命令和发布行为以 [仓库 README](https://github.com/imba97/sonar#readme)、源码、测试和 release 信息为准。
-- 这个页面可以单独用于理解和引用，不依赖其他项目的说明。
-
-## 继续阅读这个项目
-
-- [快速开始](/zh/projects/sonar/getting-started) — 克隆、安装并完成第一次本地验证。
-- [架构](/zh/projects/sonar/architecture) — 了解运行边界和包职责。
-- [FAQ](/zh/projects/sonar/faq) — 查看常见问题和范围说明。
-
-## 来源与边界
-
-- [GitHub 仓库](https://github.com/imba97/sonar)
-
-版本相关的安装命令以仓库为准。本页只描述 Sonar。
+[快速开始](/zh/projects/sonar/getting-started) · [架构](/zh/projects/sonar/architecture) · [常见问题](/zh/projects/sonar/faq) · [源码](https://github.com/imba97/sonar)

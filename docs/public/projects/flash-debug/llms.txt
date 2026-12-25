@@ -1,16 +1,17 @@
 ﻿# Flash Debug
-> A debugging SDK and inspector ecosystem for sending, viewing, and investigating runtime events.
+> A local Inspector for live logs from mobile devices, Flutter apps, and servers.
+> 在本地 Inspector 实时查看手机、Flutter 应用和服务端日志。
 Canonical project page: https://projects.imba97.dev/projects/flash-debug/
 GitHub: https://github.com/flash-debug-js/flash-debug
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [Flash Debug — project overview](https://projects.imba97.dev/projects/flash-debug/): A debugging SDK and inspector ecosystem for sending, viewing, and investigating runtime events.
-- [Flash Debug architecture](https://projects.imba97.dev/projects/flash-debug/architecture/): Runtime boundaries, package roles, and design facts for Flash Debug.
-- [Flash Debug FAQ](https://projects.imba97.dev/projects/flash-debug/faq/): Common questions about Flash Debug, its intended use, setup, runtime boundary, and source of truth.
-- [Flash Debug getting started](https://projects.imba97.dev/projects/flash-debug/getting-started/): Install and run Flash Debug from its source repository, then verify the first local workflow.
+- [Flash Debug](https://projects.imba97.dev/projects/flash-debug/): A local Inspector for live logs from mobile devices, Flutter apps, and servers.
+- [Flash Debug Architecture](https://projects.imba97.dev/projects/flash-debug/architecture): How the CLI, Nitro server, Inspector, and log producers fit together.
+- [Flash Debug FAQ](https://projects.imba97.dev/projects/flash-debug/faq): Common questions about local mode, shared environment variables, and log sources.
+- [Get started with Flash Debug](https://projects.imba97.dev/projects/flash-debug/getting-started): Start the Flash Debug Inspector locally, attach a device, or expose it over HTTPS.
 ## 中文文档
-- [Flash Debug — 项目总览](https://projects.imba97.dev/zh/projects/flash-debug/): 用于发送、查看和分析运行时事件的调试 SDK 与 Inspector 生态。
-- [Flash Debug 架构](https://projects.imba97.dev/zh/projects/flash-debug/architecture/): Flash Debug 的运行边界、包职责和设计事实。
-- [Flash Debug FAQ](https://projects.imba97.dev/zh/projects/flash-debug/faq/): 关于 Flash Debug 的用途、安装、运行边界和事实来源。
-- [Flash Debug 快速开始](https://projects.imba97.dev/zh/projects/flash-debug/getting-started/): 从源仓库安装并运行 Flash Debug，完成第一次本地验证。
+- [Flash Debug](https://projects.imba97.dev/zh/projects/flash-debug/): 在本地 Inspector 实时查看手机、Flutter 应用和服务端日志。
+- [Flash Debug 架构](https://projects.imba97.dev/zh/projects/flash-debug/architecture): Flash Debug 的 CLI、Nitro 服务、Inspector 和日志采集端如何配合。
+- [Flash Debug FAQ](https://projects.imba97.dev/zh/projects/flash-debug/faq): 关于本地模式、共享环境变量和日志来源的常见问题。
+- [Flash Debug 快速开始](https://projects.imba97.dev/zh/projects/flash-debug/getting-started): 启动本地 Inspector、连接设备，或让远程设备通过 HTTPS 上报日志。

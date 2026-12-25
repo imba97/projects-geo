@@ -1,44 +1,38 @@
 ---
-title: uno-colors 快速开始
-description: "从源仓库安装并运行 uno-colors，完成第一次本地验证。"
+title: "uno-colors — 快速开始"
+description: "uno-colors — 安装开发依赖 uno-colors。在 uno.config.ts 中将 theme.colors 设为 unoColors({ primary: '#64cc96' })，查看生成色阶。"
 project: uno-colors
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# uno-colors 快速开始
+# uno-colors — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+## 从源码运行
 
 ~~~bash
 git clone https://github.com/imba97/uno-colors.git
 cd uno-colors
-~~~
-
-## 2. 安装或构建运行环境
-
-Clone the package, install dependencies, and run the examples or tests to see the generated palette shape.
-
-~~~bash
 pnpm install
+pnpm test
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+## 实际用法
 
-## 3. 本地验证
+安装开发依赖 `uno-colors`。在 `uno.config.ts` 中将 `theme.colors` 设为 `unoColors({ primary: '#64cc96' })`，查看生成色阶。
 
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
+~~~ts
+import { defineConfig } from 'unocss'
+import { unoColors } from 'uno-colors'
 
-## 继续阅读
+export default defineConfig({
+  theme: {
+    colors: unoColors({ primary: '#64cc96' })
+  }
+})
+~~~
 
-- [项目总览](/zh/projects/uno-colors/)
-- [架构](/zh/projects/uno-colors/architecture)
-- [FAQ](/zh/projects/uno-colors/faq)
+[源码与说明](https://github.com/imba97/uno-colors#readme)
 
-[GitHub 仓库](https://github.com/imba97/uno-colors) 是版本相关安装说明的来源。
+[总览](/zh/projects/uno-colors/) · [架构](/zh/projects/uno-colors/architecture) · [常见问题](/zh/projects/uno-colors/faq)

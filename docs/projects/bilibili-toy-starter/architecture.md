@@ -1,42 +1,20 @@
 ---
-title: bilibili-toy-starter architecture
-description: "Runtime boundaries, package roles, and design facts for bilibili-toy-starter."
+title: "bilibili-toy-starter — Architecture"
+description: "How the starter connects Vue routes, mock data, Toy cloud saves and leaderboard updates."
 project: bilibili-toy-starter
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy-starter architecture
+# bilibili-toy-starter — Architecture
 
-The starter supplies the application shell and build conventions while the creator feature is added in the app layer.
+`src/pages/` contains the check-in, leaderboard and About views. Composables manage login, daily check-ins and ranking queries.
 
-## Boundary map
+1. Wait for the user to log in before reading their record.
+2. Read the cumulative count from `ci_total` in the user’s cloud storage.
+3. On a valid check-in, update the saved count and submit the score to the leaderboard.
 
-~~~text
-creator product features and API calls
-        │
-        ▼
-bilibili-toy-starter: Vue 3 application shell with Vite+ conventions
-        │
-        ▼
-a browser application for Bilibili Toy workflows
-~~~
+The handlers in `src/mock/` provide browser data during development and previews. In the production container the same views call the Toy platform. Hiding your own entry changes a display preference while keeping the platform score.
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
-
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/bilibili-toy-starter/getting-started)
-- [FAQ](/projects/bilibili-toy-starter/faq)
-- [Source repository](https://github.com/imba97/bilibili-toy-starter)
+[Overview](/projects/bilibili-toy-starter/) · [Getting started](/projects/bilibili-toy-starter/getting-started) · [FAQ](/projects/bilibili-toy-starter/faq) · [Source](https://github.com/imba97/bilibili-toy-starter)

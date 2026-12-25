@@ -1,44 +1,27 @@
 ---
-title: Sonar 快速开始
-description: "从源仓库安装并运行 Sonar，完成第一次本地验证。"
+title: "Sonar — 快速开始"
+description: "使用 DevEco Studio 构建 Sonar，连接 Navidrome 账号并验证离线播放。"
 project: sonar
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Sonar 快速开始
+# Sonar — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+## 构建鸿蒙应用
 
 ~~~bash
 git clone https://github.com/imba97/sonar.git
 cd sonar
 ~~~
 
-## 2. 安装或构建运行环境
+用安装了 HarmonyOS SDK 的 DevEco Studio 打开目录。项目使用 HarmonyOS 6.1.1。同步依赖后，在 IDE 中用自己的证书、描述文件和密钥库完成本地签名配置。请勿将签名文件和密码提交到仓库。
 
-Open the project in the HarmonyOS toolchain and follow the repository setup instructions for the target SDK.
+## 连接并验证
 
-~~~bash
-Read the repository README first
-~~~
+1. 在真机或模拟器运行应用，填写服务器基础地址与账号信息。首次连接先使用一个可访问的地址。
+2. 搜索一首服务器中已有的歌并播放。如果同一台服务器还有其他入口，再添加备用地址。
+3. 从歌曲详情保存歌曲，等待下载完成。断网后从离线曲库播放该歌曲。
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
-
-## 3. 本地验证
-
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
-
-## 继续阅读
-
-- [项目总览](/zh/projects/sonar/)
-- [架构](/zh/projects/sonar/architecture)
-- [FAQ](/zh/projects/sonar/faq)
-
-[GitHub 仓库](https://github.com/imba97/sonar) 是版本相关安装说明的来源。
+[总览](/zh/projects/sonar/) · [架构](/zh/projects/sonar/architecture) · [常见问题](/zh/projects/sonar/faq) · [源码](https://github.com/imba97/sonar)

@@ -26,7 +26,7 @@ This site is a VitePress documentation root with English as the default language
 | `/projects/<id>/llms.txt` | Independent machine-readable index for one project, including its English and Chinese pages. |
 | `llms-full.txt` | Full Markdown content with URL, language, project, and description metadata. |
 | `summary.json` | Structured site, project, page, language, and feed metadata. |
-| `sitemap.xml` | All English and Chinese routes with a build timestamp. |
+| `sitemap.xml` | English and Chinese URLs with their last modification dates. |
 | `robots.txt` | Allows crawling and points to the sitemap. |
 
 The two plain-text LLM files are written as UTF-8 with a BOM and are served with an explicit `charset=utf-8` header so browsers and text viewers do not fall back to a legacy encoding.
@@ -35,6 +35,12 @@ Set `SITE_URL` during deployment when the canonical hostname changes. The defaul
 
 Use `pnpm check:geo` in CI to verify that every source page is represented in the existing summary and `llms.txt` files without rewriting them.
 
-## Content contract for new projects
+## Adding a project
 
-Add a project with an overview, getting-started page, architecture page, reference page, constraints/security page, troubleshooting page, and FAQ in both language trees. Add project-specific decision, integration, or operations pages when the source repository contains enough facts to support them. Give every page a direct first paragraph, a single primary intent, a stable canonical route, and links to the source repository. Then run `pnpm generate:geo` and `pnpm build`.
+Register each project once in `scripts/projects/`. Supply an overview, getting started, architecture and FAQ in both languages. Add reference or troubleshooting pages when the content warrants them.
+
+- Handwritten projects use `authored: true`. The page generator leaves their Markdown intact.
+- Generated projects use translated examples and answers, source commands and a data flow in both languages.
+- Mark local experiments as unreleased. A project without a public checkout uses `localOnly: true` and the status `local-prototype`.
+
+Run `pnpm generate:project-pages`, `pnpm generate:geo`, `pnpm check:geo` and `pnpm build`. Only directory indexes end in a slash. The same path is used for canonical links, translations, discovery files and the sitemap.

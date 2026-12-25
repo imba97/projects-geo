@@ -1,16 +1,17 @@
 ﻿# cross-craft
 > A Vite+ monorepo starter for Web, Capacitor, and Electron applications.
+> 基于 Vite+ 的跨端项目脚手架，在同一仓库开发 Web、Capacitor 和 Electron 应用。
 Canonical project page: https://projects.imba97.dev/projects/cross-craft/
 GitHub: https://github.com/imba97/cross-craft
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [cross-craft — project overview](https://projects.imba97.dev/projects/cross-craft/): A Vite+ monorepo starter for Web, Capacitor, and Electron applications.
-- [cross-craft architecture](https://projects.imba97.dev/projects/cross-craft/architecture/): Runtime boundaries, package roles, and design facts for cross-craft.
-- [cross-craft FAQ](https://projects.imba97.dev/projects/cross-craft/faq/): Common questions about cross-craft, its intended use, setup, runtime boundary, and source of truth.
-- [cross-craft getting started](https://projects.imba97.dev/projects/cross-craft/getting-started/): Install and run cross-craft from its source repository, then verify the first local workflow.
+- [cross-craft — Overview](https://projects.imba97.dev/projects/cross-craft/): A Vite+ monorepo starter for Web, Capacitor, and Electron applications.
+- [cross-craft — Architecture](https://projects.imba97.dev/projects/cross-craft/architecture): cross-craft — The frontend holds common UI. Electron supplies the desktop shell and Capacitor connects the mobile app with native capabilities.
+- [cross-craft — FAQ](https://projects.imba97.dev/projects/cross-craft/faq): cross-craft — Where should I change a screen used on every platform?
+- [cross-craft — Getting started](https://projects.imba97.dev/projects/cross-craft/getting-started): cross-craft — Start with the browser build. Use pnpm dev:electron to check desktop integration or pnpm dev:android for an Android target.
 ## 中文文档
-- [cross-craft — 项目总览](https://projects.imba97.dev/zh/projects/cross-craft/): 基于 Vite+ 的 Web、Capacitor、Electron 跨端 monorepo starter。
-- [cross-craft 架构](https://projects.imba97.dev/zh/projects/cross-craft/architecture/): cross-craft 的运行边界、包职责和设计事实。
-- [cross-craft FAQ](https://projects.imba97.dev/zh/projects/cross-craft/faq/): 关于 cross-craft 的用途、安装、运行边界和事实来源。
-- [cross-craft 快速开始](https://projects.imba97.dev/zh/projects/cross-craft/getting-started/): 从源仓库安装并运行 cross-craft，完成第一次本地验证。
+- [cross-craft — 总览](https://projects.imba97.dev/zh/projects/cross-craft/): 基于 Vite+ 的跨端项目脚手架，在同一仓库开发 Web、Capacitor 和 Electron 应用。
+- [cross-craft — 架构](https://projects.imba97.dev/zh/projects/cross-craft/architecture): cross-craft — 公共界面由前端实现，Electron 提供桌面外壳，Capacitor 让移动端访问原生能力。
+- [cross-craft — 常见问题](https://projects.imba97.dev/zh/projects/cross-craft/faq): cross-craft — 多个平台共用的界面改在哪里？
+- [cross-craft — 快速开始](https://projects.imba97.dev/zh/projects/cross-craft/getting-started): cross-craft — 先在浏览器中启动应用，再用 pnpm dev:electron 检查桌面集成，或用 pnpm dev:android 调试安卓端。

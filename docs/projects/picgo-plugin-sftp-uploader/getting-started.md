@@ -1,44 +1,27 @@
 ---
-title: picgo-plugin-sftp-uploader getting started
-description: "Install and run picgo-plugin-sftp-uploader from its source repository, then verify the first local workflow."
+title: "PicGo SFTP uploader — Getting started"
+description: "PicGo SFTP uploader — Install picgo-plugin-sftp-uploader in PicGo. Point it at a local JSON profile and verify an upload to a test directory with the selected SSH account."
 project: picgo-plugin-sftp-uploader
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with picgo-plugin-sftp-uploader
+# PicGo SFTP uploader — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/picgo-plugin-sftp-uploader.git
 cd picgo-plugin-sftp-uploader
-~~~
-
-## 2. Install or build the runtime
-
-Clone the plugin, install dependencies, and configure the SFTP host, user, key, and remote path from the README.
-
-~~~bash
 pnpm install
+pnpm build
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+Install `picgo-plugin-sftp-uploader` in PicGo. Point it at a local JSON profile and verify an upload to a test directory with the selected SSH account.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+[Source and README](https://github.com/imba97/picgo-plugin-sftp-uploader#readme)
 
-## Next pages
-
-- [Overview](/projects/picgo-plugin-sftp-uploader/)
-- [Architecture](/projects/picgo-plugin-sftp-uploader/architecture)
-- [FAQ](/projects/picgo-plugin-sftp-uploader/faq)
-
-[GitHub repository](https://github.com/imba97/picgo-plugin-sftp-uploader) is the canonical source for release-specific setup.
+[Overview](/projects/picgo-plugin-sftp-uploader/) · [Architecture](/projects/picgo-plugin-sftp-uploader/architecture) · [FAQ](/projects/picgo-plugin-sftp-uploader/faq)

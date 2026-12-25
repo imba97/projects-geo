@@ -1,16 +1,17 @@
 ﻿# matchinitx
-> A small matching utility for comparing structured values and patterns.
+> A TypeScript matcher for turning input strings into structured results using custom rules.
+> 通过自定义规则把输入字符串转换为结构化结果的 TypeScript 匹配工具。
 Canonical project page: https://projects.imba97.dev/projects/matchinitx/
 GitHub: https://github.com/imba97/matchinitx
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [matchinitx — project overview](https://projects.imba97.dev/projects/matchinitx/): A small matching utility for comparing structured values and patterns.
-- [matchinitx architecture](https://projects.imba97.dev/projects/matchinitx/architecture/): Runtime boundaries, package roles, and design facts for matchinitx.
-- [matchinitx FAQ](https://projects.imba97.dev/projects/matchinitx/faq/): Common questions about matchinitx, its intended use, setup, runtime boundary, and source of truth.
-- [matchinitx getting started](https://projects.imba97.dev/projects/matchinitx/getting-started/): Install and run matchinitx from its source repository, then verify the first local workflow.
+- [matchinitx — Overview](https://projects.imba97.dev/projects/matchinitx/): A TypeScript matcher for turning input strings into structured results using custom rules.
+- [matchinitx — Architecture](https://projects.imba97.dev/projects/matchinitx/architecture): matchinitx — Rules carry custom fields alongside matching criteria. When a rule matches, the supplied result function builds a value from the rule data and remaining arguments.
+- [matchinitx — FAQ](https://projects.imba97.dev/projects/matchinitx/faq): matchinitx — How can I keep a command’s arguments?
+- [matchinitx — Getting started](https://projects.imba97.dev/projects/matchinitx/getting-started): matchinitx — Install matchinitx and create a matcher with useInitxMatcher(resultFn). Give a rule matching: ['foo', /^bar/] and compare the results for foo and bar123.
 ## 中文文档
-- [matchinitx — 项目总览](https://projects.imba97.dev/zh/projects/matchinitx/): 用于比较结构化值和模式的小型匹配工具。
-- [matchinitx 架构](https://projects.imba97.dev/zh/projects/matchinitx/architecture/): matchinitx 的运行边界、包职责和设计事实。
-- [matchinitx FAQ](https://projects.imba97.dev/zh/projects/matchinitx/faq/): 关于 matchinitx 的用途、安装、运行边界和事实来源。
-- [matchinitx 快速开始](https://projects.imba97.dev/zh/projects/matchinitx/getting-started/): 从源仓库安装并运行 matchinitx，完成第一次本地验证。
+- [matchinitx — 总览](https://projects.imba97.dev/zh/projects/matchinitx/): 通过自定义规则把输入字符串转换为结构化结果的 TypeScript 匹配工具。
+- [matchinitx — 架构](https://projects.imba97.dev/zh/projects/matchinitx/architecture): matchinitx — 规则同时携带匹配条件和自定义字段。命中后，结果函数使用规则数据和剩余参数生成返回值。
+- [matchinitx — 常见问题](https://projects.imba97.dev/zh/projects/matchinitx/faq): matchinitx — 如何保留命令后面的参数？
+- [matchinitx — 快速开始](https://projects.imba97.dev/zh/projects/matchinitx/getting-started): matchinitx — 安装 matchinitx，用 useInitxMatcher(resultFn) 创建匹配器。在规则中指定 matching: ['foo', /^bar/]，对比 foo 和 bar123 的结果。

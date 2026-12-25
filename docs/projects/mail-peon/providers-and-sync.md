@@ -4,6 +4,7 @@ description: Compare Mail Peon Gmail and IMAP connection paths and understand fi
 project: mail-peon
 type: operations
 lang: en
+updated: 2026-12-25
 ---
 
 # Mail Peon providers and sync
@@ -36,3 +37,7 @@ IMAP uses `UIDVALIDITY` to identify the meaning of message UIDs in a mailbox. If
 ## What the relay does not do
 
 The relay holds a long-lived IMAP `IDLE` connection and moves bytes between WebSocket and TCP. It does not own the UI, classify messages, call AI, or persist a hosted mailbox.
+
+## Local development preview (unreleased)
+
+A pending change addresses timeouts on servers such as QQ Mail. Opening the relay WebSocket only establishes transport. The modified client waits for the IMAP greeting before sending `LOGIN` and skips that command for `PREAUTH`. The relay WebSocket handshake has a separate ten-second timeout. These changes are outside the 0.2.1 release.

@@ -1,42 +1,26 @@
 ---
-title: triggerix 架构
-description: "triggerix 的运行边界、包职责和设计事实。"
+title: "Triggerix — 架构"
+description: "Triggerix — @triggerix/schema 构建规则，校验器检查规则结构。运行时匹配事件、判断条件，再通过注册表找到动作实现。"
 project: triggerix
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# triggerix 架构
+# Triggerix — 架构
 
-The project defines a portable schema boundary so producers can describe triggers without binding the event model to one runtime or language.
+`@triggerix/schema` 构建规则，校验器检查规则结构。运行时匹配事件、判断条件，再通过注册表找到动作实现。
 
-## 边界图
+## 数据流
 
 ~~~text
-event producers and trigger definitions
-        │
-        ▼
-triggerix: portable event, condition, and action schema
-        │
-        ▼
-language-specific trigger consumers
+事件、条件与动作
+  ↓
+校验规则并分发事件
+  ↓
+调用注册的动作
 ~~~
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+[源码与说明](https://github.com/triggerix-collective/triggerix#readme)
 
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/triggerix/getting-started)
-- [FAQ](/zh/projects/triggerix/faq)
-- [源仓库](https://github.com/triggerix-collective/triggerix)
+[总览](/zh/projects/triggerix/) · [快速开始](/zh/projects/triggerix/getting-started) · [常见问题](/zh/projects/triggerix/faq)

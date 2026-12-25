@@ -1,44 +1,27 @@
 ---
-title: ext-kit getting started
-description: "Install and run ext-kit from its source repository, then verify the first local workflow."
+title: "ext-kit — Getting started"
+description: "ext-kit — Install @ext-kit/messaging for request and reply handling or @ext-kit/storage for reactive state. Start with defineMessaging({ namespace: 'my-ext' }) on both sides."
 project: ext-kit
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with ext-kit
+# ext-kit — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/ext-kit.git
 cd ext-kit
-~~~
-
-## 2. Install or build the runtime
-
-Clone the package workspace, install dependencies, and inspect the package boundaries before selecting a building block.
-
-~~~bash
 pnpm install
+pnpm build
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+Install `@ext-kit/messaging` for request and reply handling or `@ext-kit/storage` for reactive state. Start with `defineMessaging({ namespace: 'my-ext' })` on both sides.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+[Source and README](https://github.com/imba97/ext-kit#readme)
 
-## Next pages
-
-- [Overview](/projects/ext-kit/)
-- [Architecture](/projects/ext-kit/architecture)
-- [FAQ](/projects/ext-kit/faq)
-
-[GitHub repository](https://github.com/imba97/ext-kit) is the canonical source for release-specific setup.
+[Overview](/projects/ext-kit/) · [Architecture](/projects/ext-kit/architecture) · [FAQ](/projects/ext-kit/faq)

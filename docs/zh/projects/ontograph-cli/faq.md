@@ -1,36 +1,22 @@
 ---
-title: ontograph-cli FAQ
-description: "关于 ontograph-cli 的用途、安装、运行边界和事实来源。"
+title: "ontograph-cli — 常见问题"
+description: "ontograph-cli — 如何让编程助手了解这些命令？"
 project: ontograph-cli
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# ontograph-cli FAQ
+# ontograph-cli — 常见问题
 
-## ontograph-cli 是什么？
+## 如何让编程助手了解这些命令？
 
-实体关系知识图谱 CLI，用于添加实体、建立关系并查询图谱。
+仓库提供 `skills/ontograph/SKILL.md`。将 `pnpx skills add imba97/ontograph-cli -g -a your-agent` 中的 `your-agent` 替换为助手名称即可安装技能。
 
-## 适合谁？
+## 如何在本地验证？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+按[快速开始](/zh/projects/ontograph-cli/getting-started)准备源码，然后运行 `pnpm test`。
 
-## 如何开始？
+[源码与说明](https://github.com/imba97/ontograph-cli#readme)
 
-克隆 [GitHub 仓库](https://github.com/imba97/ontograph-cli)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/ontograph-cli/getting-started)中的最小验证命令。
-
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/ontograph-cli)
-
-本 FAQ 只描述 ontograph-cli，不会把其他项目的假设混进来。
+[总览](/zh/projects/ontograph-cli/) · [快速开始](/zh/projects/ontograph-cli/getting-started) · [架构](/zh/projects/ontograph-cli/architecture)

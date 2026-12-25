@@ -1,42 +1,26 @@
 ---
-title: btools-vitesse architecture
-description: "Runtime boundaries, package roles, and design facts for btools-vitesse."
+title: "btools-vitesse — Architecture"
+description: "btools-vitesse — The build produces the web interface, background logic and content scripts separately. The manifest ties these parts together in the extension directory."
 project: btools-vitesse
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# btools-vitesse architecture
+# btools-vitesse — Architecture
 
-The extension combines content scripts, background logic, and a Vue interface to keep site enhancements isolated from browser lifecycle code.
+The build produces the web interface, background logic and content scripts separately. The manifest ties these parts together in the extension directory.
 
-## Boundary map
+## Data flow
 
 ~~~text
-Bilibili pages and content-script events
-        │
-        ▼
-btools-vitesse: Vitesse web extension background and content layers
-        │
-        ▼
-Bilibili-focused browser enhancements
+Bilibili page
+  ↓
+Content script and background process
+  ↓
+In-page extension controls
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/btools-vitesse#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/btools-vitesse/getting-started)
-- [FAQ](/projects/btools-vitesse/faq)
-- [Source repository](https://github.com/imba97/btools-vitesse)
+[Overview](/projects/btools-vitesse/) · [Getting started](/projects/btools-vitesse/getting-started) · [FAQ](/projects/btools-vitesse/faq)

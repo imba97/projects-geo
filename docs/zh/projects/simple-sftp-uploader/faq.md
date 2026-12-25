@@ -1,36 +1,22 @@
 ---
-title: simple-sftp-uploader FAQ
-description: "关于 simple-sftp-uploader 的用途、安装、运行边界和事实来源。"
+title: "simple-sftp-uploader — 常见问题"
+description: "simple-sftp-uploader — 上传单张图片该选哪个工具？"
 project: simple-sftp-uploader
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# simple-sftp-uploader FAQ
+# simple-sftp-uploader — 常见问题
 
-## simple-sftp-uploader 是什么？
+## 上传单张图片该选哪个工具？
 
-与 bundler 无关的插件，用于通过 SFTP 把项目 dist 上传到远端服务器。
+需要 PicGo 返回单张图片地址时选用 [PicGo SFTP](/zh/projects/picgo-plugin-sftp-uploader/)。本插件用于传输 `dist/` 等构建目录。
 
-## 适合谁？
+## 如何在本地验证？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+按[快速开始](/zh/projects/simple-sftp-uploader/getting-started)准备源码，然后运行 `pnpm test`。
 
-## 如何开始？
+[源码与说明](https://github.com/imba97/simple-sftp-uploader#readme)
 
-克隆 [GitHub 仓库](https://github.com/imba97/simple-sftp-uploader)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/simple-sftp-uploader/getting-started)中的最小验证命令。
-
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/simple-sftp-uploader)
-
-本 FAQ 只描述 simple-sftp-uploader，不会把其他项目的假设混进来。
+[总览](/zh/projects/simple-sftp-uploader/) · [快速开始](/zh/projects/simple-sftp-uploader/getting-started) · [架构](/zh/projects/simple-sftp-uploader/architecture)

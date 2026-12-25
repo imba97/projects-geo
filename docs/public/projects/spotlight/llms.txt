@@ -1,16 +1,17 @@
-﻿# spotlight
-> A tiny Rust overlay that lets AI agents mark screen regions with labels so users know where to click.
+﻿# Spotlight
+> Spotlight lets an AI assistant highlight a clickable region on a Windows desktop and guide users through a sequence of steps.
+> Spotlight 让 AI 助手在 Windows 桌面上高亮可点击区域，逐步引导用户操作。
 Canonical project page: https://projects.imba97.dev/projects/spotlight/
 GitHub: https://github.com/imba97/spotlight
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [spotlight — project overview](https://projects.imba97.dev/projects/spotlight/): A tiny Rust overlay that lets AI agents mark screen regions with labels so users know where to click.
-- [spotlight architecture](https://projects.imba97.dev/projects/spotlight/architecture/): Runtime boundaries, package roles, and design facts for spotlight.
-- [spotlight FAQ](https://projects.imba97.dev/projects/spotlight/faq/): Common questions about spotlight, its intended use, setup, runtime boundary, and source of truth.
-- [spotlight getting started](https://projects.imba97.dev/projects/spotlight/getting-started/): Install and run spotlight from its source repository, then verify the first local workflow.
+- [Spotlight — Overview](https://projects.imba97.dev/projects/spotlight/): Spotlight lets an AI assistant highlight a clickable region on a Windows desktop and guide users through a sequence of steps.
+- [Spotlight — Architecture](https://projects.imba97.dev/projects/spotlight/architecture): Spotlight — The overlay dims the surrounding screen. The highlighted area passes clicks to the application underneath. A scene file can describe several steps.
+- [Spotlight — FAQ](https://projects.imba97.dev/projects/spotlight/faq): Spotlight — How do I stop a walkthrough?
+- [Spotlight — Getting started](https://projects.imba97.dev/projects/spotlight/getting-started): Spotlight — On Windows with Rust 1.88 or newer, run spotlight capture --json with the built executable. Use the returned capture ID and its coordinate mapping for spotlight show.
 ## 中文文档
-- [spotlight — 项目总览](https://projects.imba97.dev/zh/projects/spotlight/): 一个 Rust overlay，让 AI agent 标记屏幕区域并告诉用户点击位置。
-- [spotlight 架构](https://projects.imba97.dev/zh/projects/spotlight/architecture/): spotlight 的运行边界、包职责和设计事实。
-- [spotlight FAQ](https://projects.imba97.dev/zh/projects/spotlight/faq/): 关于 spotlight 的用途、安装、运行边界和事实来源。
-- [spotlight 快速开始](https://projects.imba97.dev/zh/projects/spotlight/getting-started/): 从源仓库安装并运行 spotlight，完成第一次本地验证。
+- [Spotlight — 总览](https://projects.imba97.dev/zh/projects/spotlight/): Spotlight 让 AI 助手在 Windows 桌面上高亮可点击区域，逐步引导用户操作。
+- [Spotlight — 架构](https://projects.imba97.dev/zh/projects/spotlight/architecture): Spotlight — 遮罩压暗目标周围的屏幕，高亮区域允许点击穿透到下方应用。场景文件可以描述多个引导步骤。
+- [Spotlight — 常见问题](https://projects.imba97.dev/zh/projects/spotlight/faq): Spotlight — 如何结束引导？
+- [Spotlight — 快速开始](https://projects.imba97.dev/zh/projects/spotlight/getting-started): Spotlight — 在 Windows 上使用 Rust 1.88 或更高版本构建。用生成的程序执行 spotlight capture --json，将返回的截图 ID 和坐标映射交给 spotlight show。

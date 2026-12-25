@@ -1,42 +1,26 @@
 ---
-title: bigseek architecture
-description: "Runtime boundaries, package roles, and design facts for bigseek."
+title: "bigseek — Architecture"
+description: "bigseek — The Rust builder records bigram postings in a binary index. A compatible WebAssembly runtime can query that file in a browser without sending each query to a server."
 project: bigseek
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bigseek architecture
+# bigseek — Architecture
 
-The native side builds a compact binary index; the runtime reads that index for fast queries without requiring a server-side database.
+The Rust builder records bigram postings in a binary index. A compatible WebAssembly runtime can query that file in a browser without sending each query to a server.
 
-## Boundary map
+## Data flow
 
 ~~~text
-documents and searchable text
-        │
-        ▼
-bigseek: native CJK-aware bigram index builder
-        │
-        ▼
-compact binary index consumed by the query runtime
+Markdown or JSON documents
+  ↓
+Native tokenizer and index builder
+  ↓
+Portable search.idx file
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/bigseek#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/bigseek/getting-started)
-- [FAQ](/projects/bigseek/faq)
-- [Source repository](https://github.com/imba97/bigseek)
+[Overview](/projects/bigseek/) · [Getting started](/projects/bigseek/getting-started) · [FAQ](/projects/bigseek/faq)

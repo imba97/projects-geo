@@ -1,36 +1,22 @@
 ---
-title: stagetty FAQ
-description: "Common questions about stagetty, its intended use, setup, runtime boundary, and source of truth."
+title: "stagetty — FAQ"
+description: "stagetty — Can I supply my own log source?"
 project: stagetty
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# stagetty FAQ
+# stagetty — FAQ
 
-## What is stagetty?
+## Can I supply my own log source?
 
-A TTY stage renderer with rolling log output for CLI tools.
+Use `StageRenderer` directly to feed lines from an existing task. The command helper is convenient when the task is a subprocess.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/stagetty/getting-started) to prepare the checkout, then run `pnpm build`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/stagetty#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/stagetty), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/stagetty/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/stagetty)
-
-This FAQ describes only stagetty; it does not merge assumptions from other projects.
+[Overview](/projects/stagetty/) · [Getting started](/projects/stagetty/getting-started) · [Architecture](/projects/stagetty/architecture)

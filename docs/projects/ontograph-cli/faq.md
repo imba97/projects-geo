@@ -1,36 +1,22 @@
 ---
-title: ontograph-cli FAQ
-description: "Common questions about ontograph-cli, its intended use, setup, runtime boundary, and source of truth."
+title: "ontograph-cli — FAQ"
+description: "ontograph-cli — How can an agent learn the commands?"
 project: ontograph-cli
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# ontograph-cli FAQ
+# ontograph-cli — FAQ
 
-## What is ontograph-cli?
+## How can an agent learn the commands?
 
-An entity-relationship knowledge graph CLI for adding entities, relating them, and querying the graph.
+The repository includes `skills/ontograph/SKILL.md`. To install it, replace `your-agent` in `pnpx skills add imba97/ontograph-cli -g -a your-agent` with your agent name.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/ontograph-cli/getting-started) to prepare the checkout, then run `pnpm test`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/ontograph-cli#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/ontograph-cli), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/ontograph-cli/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/ontograph-cli)
-
-This FAQ describes only ontograph-cli; it does not merge assumptions from other projects.
+[Overview](/projects/ontograph-cli/) · [Getting started](/projects/ontograph-cli/getting-started) · [Architecture](/projects/ontograph-cli/architecture)

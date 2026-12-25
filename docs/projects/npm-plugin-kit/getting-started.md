@@ -1,44 +1,27 @@
 ---
-title: npm-plugin-kit getting started
-description: "Install and run npm-plugin-kit from its source repository, then verify the first local workflow."
+title: "npm-plugin-kit — Getting started"
+description: "npm-plugin-kit — Install npm-plugin-kit. Create a host with createNpmPlugin('my-app'), install a trusted package with install and load it by the same name with load."
 project: npm-plugin-kit
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with npm-plugin-kit
+# npm-plugin-kit — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/npm-plugin-kit.git
 cd npm-plugin-kit
-~~~
-
-## 2. Install or build the runtime
-
-Clone the repository, install workspace dependencies, and read the Quick Start before creating a plugin package.
-
-~~~bash
 pnpm install
+pnpm test
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+Install `npm-plugin-kit`. Create a host with `createNpmPlugin('my-app')`, install a trusted package with `install` and load it by the same name with `load`.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+[Source and README](https://github.com/imba97/npm-plugin-kit#readme)
 
-## Next pages
-
-- [Overview](/projects/npm-plugin-kit/)
-- [Architecture](/projects/npm-plugin-kit/architecture)
-- [FAQ](/projects/npm-plugin-kit/faq)
-
-[GitHub repository](https://github.com/imba97/npm-plugin-kit) is the canonical source for release-specific setup.
+[Overview](/projects/npm-plugin-kit/) · [Architecture](/projects/npm-plugin-kit/architecture) · [FAQ](/projects/npm-plugin-kit/faq)

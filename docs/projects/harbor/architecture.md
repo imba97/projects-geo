@@ -1,42 +1,26 @@
 ---
-title: harbor architecture
-description: "Runtime boundaries, package roles, and design facts for harbor."
+title: "Harbor — Architecture"
+description: "Harbor — Harbor sorts dependencies before their consumers. A preflight catches cycles and conflicts with publish = false before the registry receives an upload."
 project: harbor
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# harbor architecture
+# Harbor — Architecture
 
-Harbor treats a workspace release as a graph and policy problem: inspect members, calculate an order, preflight the tag, then execute the allowed release actions.
+Harbor sorts dependencies before their consumers. A preflight catches cycles and conflicts with `publish = false` before the registry receives an upload.
 
-## Boundary map
+## Data flow
 
 ~~~text
-Cargo workspace manifests, package graph, and release policy
-        │
-        ▼
-harbor: release ordering, tag preflight, and registry orchestration
-        │
-        ▼
-published crates, tags, and release metadata
+Workspace manifests
+  ↓
+Dependency graph and release checks
+  ↓
+Ordered list of publishable crates
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/harbor#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/harbor/getting-started)
-- [FAQ](/projects/harbor/faq)
-- [Source repository](https://github.com/imba97/harbor)
+[Overview](/projects/harbor/) · [Getting started](/projects/harbor/getting-started) · [FAQ](/projects/harbor/faq)

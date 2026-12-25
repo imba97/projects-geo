@@ -1,16 +1,17 @@
-﻿# picgo-plugin-ftp-uploader
+﻿# PicGo FTP uploader
 > A PicGo uploader plugin for sending images through FTP.
+> 通过 FTP 上传图片的 PicGo 插件。
 Canonical project page: https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/
 GitHub: https://github.com/imba97/picgo-plugin-ftp-uploader
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [picgo-plugin-ftp-uploader — project overview](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/): A PicGo uploader plugin for sending images through FTP.
-- [picgo-plugin-ftp-uploader architecture](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/architecture/): Runtime boundaries, package roles, and design facts for picgo-plugin-ftp-uploader.
-- [picgo-plugin-ftp-uploader FAQ](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/faq/): Common questions about picgo-plugin-ftp-uploader, its intended use, setup, runtime boundary, and source of truth.
-- [picgo-plugin-ftp-uploader getting started](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/getting-started/): Install and run picgo-plugin-ftp-uploader from its source repository, then verify the first local workflow.
+- [PicGo FTP uploader — Overview](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/): A PicGo uploader plugin for sending images through FTP.
+- [PicGo FTP uploader — Architecture](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/architecture): PicGo FTP uploader — The selected profile supplies a server and path templates. The adapter writes the file to uploadPath and combines url with path for the link.
+- [PicGo FTP uploader — FAQ](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/faq): PicGo FTP uploader — Why can an upload succeed while the link returns 404?
+- [PicGo FTP uploader — Getting started](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/getting-started): PicGo FTP uploader — In PicGo, install picgo-plugin-ftp-uploader and select a local JSON configuration. Test a small image against a staging FTP directory and open the returned URL.
 ## 中文文档
-- [picgo-plugin-ftp-uploader — 项目总览](https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/): 通过 FTP 上传图片的 PicGo 插件。
-- [picgo-plugin-ftp-uploader 架构](https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/architecture/): picgo-plugin-ftp-uploader 的运行边界、包职责和设计事实。
-- [picgo-plugin-ftp-uploader FAQ](https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/faq/): 关于 picgo-plugin-ftp-uploader 的用途、安装、运行边界和事实来源。
-- [picgo-plugin-ftp-uploader 快速开始](https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/getting-started/): 从源仓库安装并运行 picgo-plugin-ftp-uploader，完成第一次本地验证。
+- [PicGo FTP uploader — 总览](https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/): 通过 FTP 上传图片的 PicGo 插件。
+- [PicGo FTP uploader — 架构](https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/architecture): PicGo FTP uploader — 选中的配置提供服务器与路径模板。适配器把文件写入 uploadPath，再组合 url 与 path 生成链接。
+- [PicGo FTP uploader — 常见问题](https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/faq): PicGo FTP uploader — 为什么上传成功后访问链接却返回 404？
+- [PicGo FTP uploader — 快速开始](https://projects.imba97.dev/zh/projects/picgo-plugin-ftp-uploader/getting-started): PicGo FTP uploader — 在 PicGo 中安装 picgo-plugin-ftp-uploader，选择本地 JSON 配置。先将小图传入测试 FTP 目录，打开返回的网址检查。

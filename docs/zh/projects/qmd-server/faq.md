@@ -1,36 +1,20 @@
 ---
-title: qmd-server FAQ
-description: "关于 qmd-server 的用途、安装、运行边界和事实来源。"
+title: "qmd-server — 常见问题"
+description: "本地 qmd-server 查询数量限制与健康检查的含义。"
 project: qmd-server
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# qmd-server FAQ
+# qmd-server — 常见问题
 
-## qmd-server 是什么？
+## 一次查询最多返回多少条？
 
-轻量的 QMD 查询服务，通过简单 HTTP API 暴露 qmd CLI。
+`limit` 默认为 10，适配器将请求数量限制在 100 以内。
 
-## 适合谁？
+## 为什么健康检查正常，搜索却失败？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+健康检查返回固定响应。请检查可执行文件位置、运行服务的账号能访问的索引，以及命令是否超时。
 
-## 如何开始？
-
-克隆 [GitHub 仓库](https://github.com/imba97/qmd-server)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/qmd-server/getting-started)中的最小验证命令。
-
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/qmd-server)
-
-本 FAQ 只描述 qmd-server，不会把其他项目的假设混进来。
+[总览](/zh/projects/qmd-server/) · [快速开始](/zh/projects/qmd-server/getting-started) · [架构](/zh/projects/qmd-server/architecture)

@@ -1,0 +1,17 @@
+﻿# Draft Flow
+> Draft Flow turns public repositories and blog posts into illustrated drafts for WeChat Official Accounts.
+> Draft Flow 根据公开仓库和博客文章选题、查证、撰稿和配图，生成微信公众号草稿。
+Canonical project page: https://projects.imba97.dev/projects/draft-flow/
+GitHub: https://github.com/imba97/draft-flow
+Status: documented
+Last verified: 2026-12-25
+## English documentation
+- [Draft Flow — Overview](https://projects.imba97.dev/projects/draft-flow/): Draft Flow turns public repositories and blog posts into reviewed, illustrated drafts for a WeChat Official Account.
+- [Draft Flow — Architecture](https://projects.imba97.dev/projects/draft-flow/architecture): How Draft Flow records evidence, separates writing from review and resumes interrupted runs.
+- [Draft Flow — FAQ](https://projects.imba97.dev/projects/draft-flow/faq): What Draft Flow sends to WeChat, which credentials a preview needs and how to handle an incomplete review.
+- [Draft Flow — Getting started](https://projects.imba97.dev/projects/draft-flow/getting-started): Check Draft Flow without credentials, then optionally generate a local article preview with a text model.
+## 中文文档
+- [Draft Flow — 总览](https://projects.imba97.dev/zh/projects/draft-flow/): Draft Flow 将公开项目与博客转成有来源、配图和审核记录的微信公众号草稿。
+- [Draft Flow — 架构](https://projects.imba97.dev/zh/projects/draft-flow/architecture): Draft Flow 如何记录来源、分离撰稿与审核，并从检查点继续运行。
+- [Draft Flow — 常见问题](https://projects.imba97.dev/zh/projects/draft-flow/faq): 关于 Draft Flow 入稿与发布、跳过讨论和审核未通过后的处理。
+- [Draft Flow — 快速开始](https://projects.imba97.dev/zh/projects/draft-flow/getting-started): 无凭据检查 Draft Flow 项目，并按需使用文本模型生成本地文章预览。

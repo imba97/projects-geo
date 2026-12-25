@@ -1,13 +1,14 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { defineConfig } from 'vitepress'
+import { pageRoute } from '../../scripts/page-route.ts'
 import { projectCandidates } from '../../scripts/project-candidates.ts'
 
 const siteUrl = (process.env.SITE_URL || 'https://projects.imba97.dev').replace(/\/$/, '')
 
 const enNav = [
   { text: 'Projects', link: '/projects/' },
-  { text: 'About the author', link: '/about/' },
+  { text: 'About the author', link: '/about' },
   { text: 'GEO index', link: '/guide/geo' },
   { text: 'llms.txt', link: '/llms.txt' },
   { text: 'GitHub', link: 'https://github.com/imba97' }
@@ -15,7 +16,7 @@ const enNav = [
 
 const zhNav = [
   { text: '项目', link: '/zh/projects/' },
-  { text: '作者', link: '/zh/about/' },
+  { text: '作者', link: '/zh/about' },
   { text: 'GEO 索引', link: '/zh/guide/geo' },
   { text: 'llms.txt', link: '/llms.txt' },
   { text: 'GitHub', link: 'https://github.com/imba97' }
@@ -81,12 +82,11 @@ function projectGroups(language: 'en' | 'zh') {
 const projectGroupsEn = projectGroups('en')
 const projectGroupsZh = projectGroups('zh')
 
-const projectMeta = new Map([
-  ['initx', { repository: 'https://github.com/initx-collective/initx', programmingLanguage: 'TypeScript', license: 'MIT' }],
-  ['mail-peon', { repository: 'https://github.com/mail-peon/mail-peon', programmingLanguage: 'TypeScript', license: 'MIT' }],
-  ['cargo-bumpp', { repository: 'https://github.com/imba97/cargo-bumpp', programmingLanguage: 'Rust', license: 'MIT' }],
-  ...projectCandidates.map(project => [project.id, { repository: project.repo, programmingLanguage: project.runtime, documentation: project.docsUrl }] as const)
-])
+const projectMeta = new Map(projectCandidates.map(project => [project.id, {
+  repository: project.authored && project.localOnly ? undefined : project.repo,
+  programmingLanguage: project.runtime,
+  license: ['initx', 'mail-peon', 'cargo-bumpp'].includes(project.id) ? 'MIT' : undefined
+}] as const))
 
 const enSidebar = [
   { text: 'Projects', items: [
@@ -94,7 +94,7 @@ const enSidebar = [
     ...projectGroupsEn
   ] },
   { text: 'Site guide', items: [
-    { text: 'About the author', link: '/about/' },
+    { text: 'About the author', link: '/about' },
     { text: 'How this index works', link: '/guide/geo' }
   ] }
 ]
@@ -105,17 +105,10 @@ const zhSidebar = [
     ...projectGroupsZh
   ] },
   { text: '站点说明', items: [
-    { text: '作者介绍', link: '/zh/about/' },
+    { text: '作者介绍', link: '/zh/about' },
     { text: '这套索引如何工作', link: '/zh/guide/geo' }
   ] }
 ]
-
-function routeFor(pageData: any) {
-  const path = `/${pageData.relativePath.replace(/\.md$/, '')}`
-  if (path === '/index') return '/'
-  if (path.endsWith('/index')) return `${path.slice(0, -6)}/`
-  return `${path}/`
-}
 
 export default defineConfig({
   lang: 'en-US',
@@ -124,7 +117,6 @@ export default defineConfig({
   base: '/',
   cleanUrls: true,
   lastUpdated: true,
-  sitemap: { hostname: siteUrl },
   locales: {
     root: { label: 'English', lang: 'en-US', link: '/', themeConfig: { nav: enNav, sidebar: enSidebar } },
     zh: { label: '中文', lang: 'zh-CN', link: '/zh/', themeConfig: { nav: zhNav, sidebar: zhSidebar } }
@@ -136,7 +128,7 @@ export default defineConfig({
     ['link', { rel: 'alternate', type: 'text/plain', href: '/llms.txt', title: 'LLM index' }]
   ],
   transformHead({ pageData }) {
-    const route = routeFor(pageData)
+    const route = pageRoute(pageData.relativePath)
     const isZh = route === '/zh/' || route.startsWith('/zh/')
     const canonical = `${siteUrl}${route}`
     const title = pageData.frontmatter.title || pageData.title || 'Imba97 Projects'
@@ -147,7 +139,7 @@ export default defineConfig({
       '@type': 'Person',
       name: 'imba97 / imba久期',
       jobTitle: 'Frontend developer',
-      url: `${siteUrl}/about/`,
+      url: `${siteUrl}/about`,
       sameAs: [
         'https://github.com/imba97',
         'https://imba97.me',
@@ -184,7 +176,9 @@ export default defineConfig({
       ...(software ? { about: software, mainEntityOfPage: canonical } : {}),
       breadcrumb: { '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
     }
-    const alternate = isZh ? `${siteUrl}${route.replace(/^\/zh/, '') || '/'}` : `${siteUrl}/zh${route === '/' ? '/' : route}`
+    const englishPath = isZh ? route.slice(3) : route
+    const english = siteUrl + englishPath
+    const chinese = siteUrl + '/zh' + englishPath
     return [
       ['meta', { name: 'description', content: description }],
       ['meta', { name: 'author', content: 'imba97 / imba久期' }],
@@ -197,8 +191,9 @@ export default defineConfig({
       ['meta', { name: 'twitter:card', content: 'summary' }],
       ['meta', { name: 'twitter:image', content: `${siteUrl}/avatar.png` }],
       ['link', { rel: 'canonical', href: canonical }],
-      ['link', { rel: 'alternate', hreflang: isZh ? 'en' : 'zh-CN', href: alternate }],
-      ['link', { rel: 'alternate', hreflang: 'x-default', href: isZh ? `${siteUrl}${route.replace(/^\/zh/, '') || '/'}` : canonical }],
+      ['link', { rel: 'alternate', hreflang: 'en', href: english }],
+      ['link', { rel: 'alternate', hreflang: 'zh-CN', href: chinese }],
+      ['link', { rel: 'alternate', hreflang: 'x-default', href: english }],
       ['script', { type: 'application/ld+json' }, JSON.stringify(schema)]
     ]
   },
@@ -215,7 +210,7 @@ export default defineConfig({
     outline: { level: [2, 3] },
     socialLinks: [{ icon: 'github', link: 'https://github.com/imba97' }],
     footer: { message: 'Generated from project source facts and maintained as an index.', copyright: '© Imba97' },
-    editLink: { pattern: 'https://github.com/imba97/imba97-projects-geo/edit/main/docs/:path' },
+    editLink: { pattern: 'https://github.com/imba97/projects-geo/edit/main/docs/:path' },
     docFooter: { prev: 'Previous', next: 'Next' }
   }
 })

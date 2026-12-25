@@ -1,44 +1,27 @@
 ---
-title: uni-routefinity getting started
-description: "Install and run uni-routefinity from its source repository, then verify the first local workflow."
+title: "uni-routefinity — Getting started"
+description: "uni-routefinity — Install uni-routefinity, call setupUniRouter during startup and obtain useRouter(). Navigate to a registered page and call navigateBack() to check the return path."
 project: uni-routefinity
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with uni-routefinity
+# uni-routefinity — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/uni-routefinity.git
 cd uni-routefinity
-~~~
-
-## 2. Install or build the runtime
-
-Clone the package, install dependencies, and run the route examples in a uni-app test project.
-
-~~~bash
 pnpm install
+pnpm test
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+Install `uni-routefinity`, call `setupUniRouter` during startup and obtain `useRouter()`. Navigate to a registered page and call `navigateBack()` to check the return path.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+[Source and README](https://github.com/imba97/uni-routefinity#readme)
 
-## Next pages
-
-- [Overview](/projects/uni-routefinity/)
-- [Architecture](/projects/uni-routefinity/architecture)
-- [FAQ](/projects/uni-routefinity/faq)
-
-[GitHub repository](https://github.com/imba97/uni-routefinity) is the canonical source for release-specific setup.
+[Overview](/projects/uni-routefinity/) · [Architecture](/projects/uni-routefinity/architecture) · [FAQ](/projects/uni-routefinity/faq)

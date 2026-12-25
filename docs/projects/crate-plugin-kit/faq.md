@@ -1,36 +1,22 @@
 ---
-title: crate-plugin-kit FAQ
-description: "Common questions about crate-plugin-kit, its intended use, setup, runtime boundary, and source of truth."
+title: "crate-plugin-kit — FAQ"
+description: "crate-plugin-kit — How can a maintainer package prebuilt assets?"
 project: crate-plugin-kit
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# crate-plugin-kit FAQ
+# crate-plugin-kit — FAQ
 
-## What is crate-plugin-kit?
+## How can a maintainer package prebuilt assets?
 
-A Cargo-based plugin system that installs cdylib plugins from crates.io and loads them at runtime.
+Install the separate helper with `cargo install crate-plugin-kit --bin plugin-asset` and inspect `plugin-asset --help` for packaging options.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/crate-plugin-kit/getting-started) to prepare the checkout, then run `cargo test --workspace`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/crate-plugin-kit#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/crate-plugin-kit), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/crate-plugin-kit/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/crate-plugin-kit)
-
-This FAQ describes only crate-plugin-kit; it does not merge assumptions from other projects.
+[Overview](/projects/crate-plugin-kit/) · [Getting started](/projects/crate-plugin-kit/getting-started) · [Architecture](/projects/crate-plugin-kit/architecture)

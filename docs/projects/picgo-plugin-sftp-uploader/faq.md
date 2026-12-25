@@ -1,36 +1,22 @@
 ---
-title: picgo-plugin-sftp-uploader FAQ
-description: "Common questions about picgo-plugin-sftp-uploader, its intended use, setup, runtime boundary, and source of truth."
+title: "PicGo SFTP uploader — FAQ"
+description: "PicGo SFTP uploader — Which field sets the destination directory?"
 project: picgo-plugin-sftp-uploader
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# picgo-plugin-sftp-uploader FAQ
+# PicGo SFTP uploader — FAQ
 
-## What is picgo-plugin-sftp-uploader?
+## Which field sets the destination directory?
 
-A PicGo uploader plugin for sending images through SFTP.
+Set `uploadPath` to the remote filesystem path. Use `path` for the web-facing path and verify that the SSH user can write to the target.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/picgo-plugin-sftp-uploader/getting-started) to prepare the checkout, then run `pnpm build`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/picgo-plugin-sftp-uploader#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/picgo-plugin-sftp-uploader), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/picgo-plugin-sftp-uploader/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/picgo-plugin-sftp-uploader)
-
-This FAQ describes only picgo-plugin-sftp-uploader; it does not merge assumptions from other projects.
+[Overview](/projects/picgo-plugin-sftp-uploader/) · [Getting started](/projects/picgo-plugin-sftp-uploader/getting-started) · [Architecture](/projects/picgo-plugin-sftp-uploader/architecture)

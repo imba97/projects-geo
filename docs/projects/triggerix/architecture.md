@@ -1,42 +1,26 @@
 ---
-title: triggerix architecture
-description: "Runtime boundaries, package roles, and design facts for triggerix."
+title: "Triggerix — Architecture"
+description: "Triggerix — @triggerix/schema builds definitions. The validator checks them before the runtime matches an event and evaluates conditions. The registry gives action names their implementations."
 project: triggerix
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# triggerix architecture
+# Triggerix — Architecture
 
-The project defines a portable schema boundary so producers can describe triggers without binding the event model to one runtime or language.
+`@triggerix/schema` builds definitions. The validator checks them before the runtime matches an event and evaluates conditions. The registry gives action names their implementations.
 
-## Boundary map
+## Data flow
 
 ~~~text
-event producers and trigger definitions
-        │
-        ▼
-triggerix: portable event, condition, and action schema
-        │
-        ▼
-language-specific trigger consumers
+Event, conditions and actions
+  ↓
+Schema validation and runtime dispatch
+  ↓
+Registered action calls
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/triggerix-collective/triggerix#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/triggerix/getting-started)
-- [FAQ](/projects/triggerix/faq)
-- [Source repository](https://github.com/triggerix-collective/triggerix)
+[Overview](/projects/triggerix/) · [Getting started](/projects/triggerix/getting-started) · [FAQ](/projects/triggerix/faq)

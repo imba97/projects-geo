@@ -1,36 +1,24 @@
 ---
-title: bilibili-toy-starter FAQ
-description: "关于 bilibili-toy-starter 的用途、安装、运行边界和事实来源。"
+title: "bilibili-toy-starter — 常见问题"
+description: "说明 Toy 预览数据、首次创建和通过 GitHub Actions 自动送审的区别。"
 project: bilibili-toy-starter
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy-starter FAQ
+# bilibili-toy-starter — 常见问题
 
-## bilibili-toy-starter 是什么？
+## 为什么预览链接里是示例成绩？
 
-用于构建 Bilibili Toy creator 工具的 Vue 3 与 Vite+ starter。
+脚手架在本地开发和 Toy 预览链接中都启用应用的模拟处理器。平台成绩需要在正式容器中查看。
 
-## 适合谁？
+## 第一次创建 Toy 能直接推送标签吗？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+[发布工作流](https://github.com/imba97/bilibili-toy-starter/blob/main/.github/workflows/release.yaml)用于更新已有 Toy。首次创建请按 README 中的 Toy CLI 登录与预览流程操作。
 
-## 如何开始？
+## 推送版本标签后会发生什么？
 
-克隆 [GitHub 仓库](https://github.com/imba97/bilibili-toy-starter)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/bilibili-toy-starter/getting-started)中的最小验证命令。
+在仓库 Secrets 中配置 `TOY_ID` 和 `TOY_SESSION_TOKEN` 后，推送 `v*` 标签会触发测试和构建，随后将更新提交给平台审核。部署令牌只放在 CI 中。上线时间由平台审核结果决定。
 
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/bilibili-toy-starter)
-
-本 FAQ 只描述 bilibili-toy-starter，不会把其他项目的假设混进来。
+[总览](/zh/projects/bilibili-toy-starter/) · [快速开始](/zh/projects/bilibili-toy-starter/getting-started) · [架构](/zh/projects/bilibili-toy-starter/architecture) · [源码](https://github.com/imba97/bilibili-toy-starter)

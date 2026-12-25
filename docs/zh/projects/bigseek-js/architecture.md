@@ -1,42 +1,26 @@
 ---
-title: bigseek-js 架构
-description: "bigseek-js 的运行边界、包职责和设计事实。"
+title: "bigseek-js — 架构"
+description: "bigseek-js — 客户端加载 Bigseek 生成的二进制索引。界面可订阅就绪状态、当前引擎和错误，并在加载失败时提示用户。"
 project: bigseek-js
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bigseek-js 架构
+# bigseek-js — 架构
 
-The client loads a compact index in the browser, uses the WebAssembly query engine when available, and can fall back to a JavaScript search path.
+客户端加载 [Bigseek](/zh/projects/bigseek/) 生成的二进制索引。界面可订阅就绪状态、当前引擎和错误，并在加载失败时提示用户。
 
-## 边界图
+## 数据流
 
 ~~~text
-browser search terms and a Bigseek index
-        │
-        ▼
-bigseek-js: TypeScript tokenizer and WebAssembly index reader
-        │
-        ▼
-ranked browser results or MiniSearch fallback results
+关键词与筛选条件
+  ↓
+搜索客户端与 Worker
+  ↓
+排序后的匹配项与引擎状态
 ~~~
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+[源码与说明](https://github.com/imba97/bigseek-js#readme)
 
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/bigseek-js/getting-started)
-- [FAQ](/zh/projects/bigseek-js/faq)
-- [源仓库](https://github.com/imba97/bigseek-js)
+[总览](/zh/projects/bigseek-js/) · [快速开始](/zh/projects/bigseek-js/getting-started) · [常见问题](/zh/projects/bigseek-js/faq)

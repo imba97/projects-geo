@@ -1,44 +1,33 @@
 ---
-title: bilibili-toy-starter getting started
-description: "Install and run bilibili-toy-starter from its source repository, then verify the first local workflow."
+title: "bilibili-toy-starter — Getting started"
+description: "Run the Bilibili Toy check-in example locally and verify the production build."
 project: bilibili-toy-starter
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with bilibili-toy-starter
+# bilibili-toy-starter — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+Use Node.js 22.13 or later in the 22.x line, 24.x, or 26 and above. Use the pnpm version listed in `package.json`.
 
 ~~~bash
 git clone https://github.com/imba97/bilibili-toy-starter.git
 cd bilibili-toy-starter
+pnpm install
+pnpm dev
 ~~~
 
-## 2. Install or build the runtime
+Open the Vite URL, normally `http://localhost:5173`. Log in with the demo user, check in and open the leaderboard. Reload the page to verify local state.
 
-Clone the starter, install dependencies, and start the development app before adding creator API calls.
+## Check the application
 
 ~~~bash
-pnpm install
+pnpm check
+pnpm test
+pnpm build
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+These commands produce a local `dist/` directory. Review submission is a separate operation.
 
-## 3. Verify locally
-
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
-
-## Next pages
-
-- [Overview](/projects/bilibili-toy-starter/)
-- [Architecture](/projects/bilibili-toy-starter/architecture)
-- [FAQ](/projects/bilibili-toy-starter/faq)
-
-[GitHub repository](https://github.com/imba97/bilibili-toy-starter) is the canonical source for release-specific setup.
+[Overview](/projects/bilibili-toy-starter/) · [Architecture](/projects/bilibili-toy-starter/architecture) · [FAQ](/projects/bilibili-toy-starter/faq) · [Source](https://github.com/imba97/bilibili-toy-starter)

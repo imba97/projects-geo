@@ -1,42 +1,30 @@
 ---
-title: Synra architecture
-description: "Runtime boundaries, package roles, and design facts for Synra."
+title: "Synra — Architecture"
+description: "Synra — apps/frontend renders the shared interface. apps/electron and apps/mobile integrate it with each platform. The host manages plugin registration and lifecycle."
 project: synra
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Synra architecture
+# Synra — Architecture
 
-The monorepo separates product applications, shared packages, and runtime integrations so the platform can evolve without putting every concern in one frontend.
+`apps/frontend` renders the shared interface. `apps/electron` and `apps/mobile` integrate it with each platform. The host manages plugin registration and lifecycle.
 
-## Boundary map
+## Data flow
 
 ~~~text
-web product interactions and platform requests
-        │
-        ▼
-Synra: Synra application and AI platform runtime
-        │
-        ▼
-web UI state and AI-assisted results
+User opens a feature
+  ↓
+Vue frontend and plugin host
+  ↓
+Web, Electron or mobile view
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+## Local development preview (unreleased)
 
-## What to inspect
+The plugin SDK prototype adds `ctx.page.register` on entry and `useSynraNavigate()` for switching pages by path or key. Both depend on a matching host.
 
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
+[Source and README](https://github.com/synra-app/synra#readme)
 
-## Related pages
-
-- [Getting started](/projects/synra/getting-started)
-- [FAQ](/projects/synra/faq)
-- [Source repository](https://github.com/synra-app/synra)
+[Overview](/projects/synra/) · [Getting started](/projects/synra/getting-started) · [FAQ](/projects/synra/faq)

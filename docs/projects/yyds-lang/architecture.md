@@ -1,42 +1,26 @@
 ---
-title: yyds-lang architecture
-description: "Runtime boundaries, package roles, and design facts for yyds-lang."
+title: "yyds-lang — Architecture"
+description: "yyds-lang — The parser produces the syntax tree specified in docs/ast-contract.md. The semantic and language-service packages use it for diagnostics and editing. The workspace also includes a formatter and TextMate grammar."
 project: yyds-lang
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# yyds-lang architecture
+# yyds-lang — Architecture
 
-The workspace separates language packages from the Web Studio application, with a Web Worker and Go WebAssembly runtime for browser execution.
+The parser produces the syntax tree specified in `docs/ast-contract.md`. The semantic and language-service packages use it for diagnostics and editing. The workspace also includes a formatter and TextMate grammar.
 
-## Boundary map
+## Data flow
 
 ~~~text
-YYDS source text and editor requests
-        │
-        ▼
-yyds-lang: grammar, lexer, parser, semantic, and language-service packages
-        │
-        ▼
-diagnostics, editor intelligence, and WebAssembly execution
+YYDS source
+  ↓
+Lexer, parser and semantic analysis
+  ↓
+Diagnostics and editor information
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/yyds-lang/yyds#readme) · [Documentation](https://github.com/yyds-lang/yyds/tree/main/docs)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/yyds-lang/getting-started)
-- [FAQ](/projects/yyds-lang/faq)
-- [Source repository](https://github.com/yyds-lang/yyds)
+[Overview](/projects/yyds-lang/) · [Getting started](/projects/yyds-lang/getting-started) · [FAQ](/projects/yyds-lang/faq)

@@ -1,44 +1,35 @@
 ---
-title: nano-pastel 快速开始
-description: "从源仓库安装并运行 nano-pastel，完成第一次本地验证。"
+title: "nano-pastel — 快速开始"
+description: "nano-pastel — 安装 nano-pastel 并导入 pastelsFor。运行 pastelsFor(['one', 'two'])，再传入第二个参数 { strategy: 'hash' } 比较结果。"
 project: nano-pastel
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# nano-pastel 快速开始
+# nano-pastel — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+## 从源码运行
 
 ~~~bash
 git clone https://github.com/imba97/nano-pastel.git
 cd nano-pastel
-~~~
-
-## 2. 安装或构建运行环境
-
-Clone the package, install dependencies, and run the examples to inspect stable output for repeated inputs.
-
-~~~bash
 pnpm install
+pnpm test
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+## 实际用法
 
-## 3. 本地验证
+安装 `nano-pastel` 并导入 `pastelsFor`。运行 `pastelsFor(['one', 'two'])`，再传入第二个参数 `{ strategy: 'hash' }` 比较结果。
 
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
+~~~ts
+import { pastelsFor } from 'nano-pastel'
 
-## 继续阅读
+const keys = ['design', 'engineering']
+const colors = pastelsFor(keys, { strategy: 'hash' })
+console.log(colors.design)
+~~~
 
-- [项目总览](/zh/projects/nano-pastel/)
-- [架构](/zh/projects/nano-pastel/architecture)
-- [FAQ](/zh/projects/nano-pastel/faq)
+[源码与说明](https://github.com/imba97/nano-pastel#readme)
 
-[GitHub 仓库](https://github.com/imba97/nano-pastel) 是版本相关安装说明的来源。
+[总览](/zh/projects/nano-pastel/) · [架构](/zh/projects/nano-pastel/architecture) · [常见问题](/zh/projects/nano-pastel/faq)

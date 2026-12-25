@@ -1,45 +1,25 @@
 ---
-title: nano-pastel — project overview
-description: "A parity-alternating pastel palette generator with hash-stable colors."
+title: "nano-pastel — Overview"
+description: "A color generator that can separate neighboring groups by hue or assign stable pastels by key."
 project: nano-pastel
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # nano-pastel
 
-<p class="lead"><strong>nano-pastel</strong> is a parity-alternating pastel palette generator with hash-stable colors.</p>
+A color generator that can separate neighboring groups by hue or assign stable pastels by key.
 
-Maintainer: [imba97](/about).
-
-## What is nano-pastel?
-
-A parity-alternating pastel palette generator with hash-stable colors. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | nano-pastel |
-| Category | Color utility |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/imba97/nano-pastel) |
+| Stack | TypeScript |
+| Input | Group keys and palette |
+| Output | Color values keyed by group |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[How can I keep colors stable after sorting?](/projects/nano-pastel/faq)
 
-- The project has a focused scope: a parity-alternating pastel palette generator with hash-stable colors.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/imba97/nano-pastel#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/imba97/nano-pastel#readme)
 
-## Continue with this project
-
-- [Getting started](/projects/nano-pastel/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/nano-pastel/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/nano-pastel/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/imba97/nano-pastel)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only nano-pastel.
+[Getting started](/projects/nano-pastel/getting-started) · [Architecture](/projects/nano-pastel/architecture) · [FAQ](/projects/nano-pastel/faq)

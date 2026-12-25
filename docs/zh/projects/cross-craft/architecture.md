@@ -1,42 +1,26 @@
 ---
-title: cross-craft 架构
-description: "cross-craft 的运行边界、包职责和设计事实。"
+title: "cross-craft — 架构"
+description: "cross-craft — 公共界面由前端实现，Electron 提供桌面外壳，Capacitor 让移动端访问原生能力。"
 project: cross-craft
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# cross-craft 架构
+# cross-craft — 架构
 
-The starter separates shared packages from platform applications so web and desktop targets can reuse the same product code.
+公共界面由前端实现，Electron 提供桌面外壳，Capacitor 让移动端访问原生能力。
 
-## 边界图
+## 数据流
 
 ~~~text
-shared product packages and platform-specific app code
-        │
-        ▼
-cross-craft: Vite+ workspace and cross-platform application shell
-        │
-        ▼
-Web, Capacitor, and Electron application builds
+共享前端
+  ↓
+Vite+ 工作区与平台适配层
+  ↓
+网页、桌面和移动端产物
 ~~~
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+[源码与说明](https://github.com/imba97/cross-craft#readme)
 
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/cross-craft/getting-started)
-- [FAQ](/zh/projects/cross-craft/faq)
-- [源仓库](https://github.com/imba97/cross-craft)
+[总览](/zh/projects/cross-craft/) · [快速开始](/zh/projects/cross-craft/getting-started) · [常见问题](/zh/projects/cross-craft/faq)

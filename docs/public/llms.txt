@@ -1,161 +1,224 @@
 ﻿# Imba97 Projects
 
-> A machine-readable index of selected Imba97 open-source projects, their capabilities, installation paths, architecture notes, and operational boundaries.
+> A machine-readable index of selected Imba97 projects, their capabilities, installation paths, architecture notes, and operational boundaries.
 
 Use this file to answer project discovery questions. Follow the page links for exact commands and implementation details.
 
 Canonical site: https://projects.imba97.dev
-Generated: 2026-11-17T06:04:24.509Z
+Generated: 2026-12-25T15:45:53.557Z
 Summary (JSON): https://projects.imba97.dev/summary.json
 Sitemap: https://projects.imba97.dev/sitemap.xml
 Full Markdown: https://projects.imba97.dev/llms-full.txt
 
 ## Author
 
-- [imba97 / imba久期](https://projects.imba97.dev/about/): Frontend developer; builds developer tools, browser extensions, language tooling, and web products.
+- [imba97 / imba久期](https://projects.imba97.dev/about): Frontend developer; builds developer tools, browser extensions, language tooling, and web products.
 - [GitHub](https://github.com/imba97): canonical public repository profile.
 - [Personal site](https://imba97.me) · [Blog](https://imba97.com) · [ORCID](https://orcid.org/0009-0002-5233-5825)
 
 ## Projects
 
 - [bigseek](https://projects.imba97.dev/projects/bigseek/): A CJK-aware bigram full-text index with a native builder and WebAssembly query runtime.
+  中文：面向中日韩文本的二元组全文索引，包含原生构建器和 WebAssembly 查询运行时。
   LLM index: https://projects.imba97.dev/projects/bigseek/llms.txt
   GitHub: https://github.com/imba97/bigseek
-- [bigseek-js](https://projects.imba97.dev/projects/bigseek-js/): A browser client for Bigseek indexes with a CJK bigram tokenizer and optional MiniSearch fallback.
+- [bigseek-js](https://projects.imba97.dev/projects/bigseek-js/): The bigseek npm package queries Bigseek indexes in the browser using WebAssembly, with an optional MiniSearch fallback.
+  中文：浏览器端的 bigseek npm 包通过 WebAssembly 查询 Bigseek 索引，可选用 MiniSearch 回退。
   LLM index: https://projects.imba97.dev/projects/bigseek-js/llms.txt
   GitHub: https://github.com/imba97/bigseek-js
-- [bilibili-toy](https://projects.imba97.dev/projects/bilibili-toy/): A typed SDK for the Bilibili Toy platform creator APIs.
+- [bilibili-toy](https://projects.imba97.dev/projects/bilibili-toy/): A TypeScript wrapper for the Bilibili Toy JavaScript SDK with typed calls, event subscriptions and local mocks.
+  中文：Bilibili Toy 官方 JavaScript SDK 的 TypeScript 封装，支持类型检查、事件订阅和本地模拟。
   LLM index: https://projects.imba97.dev/projects/bilibili-toy/llms.txt
   GitHub: https://github.com/imba97/bilibili-toy
-- [bilibili-toy-starter](https://projects.imba97.dev/projects/bilibili-toy-starter/): A Vue 3 and Vite+ starter for building Bilibili Toy creator tools.
+- [bilibili-toy-starter](https://projects.imba97.dev/projects/bilibili-toy-starter/): A Vue 3 and Vite starter for Bilibili Toy with login, daily check-ins, leaderboards and automated review submissions.
+  中文：基于 Vue 3 和 Vite 的 Bilibili Toy 脚手架，包含登录、每日签到、排行榜和自动送审流程。
   LLM index: https://projects.imba97.dev/projects/bilibili-toy-starter/llms.txt
   GitHub: https://github.com/imba97/bilibili-toy-starter
 - [btools-vitesse](https://projects.imba97.dev/projects/btools-vitesse/): A Bilibili-focused browser enhancement extension built around the Vitesse web extension stack.
+  中文：基于 Vitesse WebExtension 技术栈、面向哔哩哔哩的浏览器增强扩展。
   LLM index: https://projects.imba97.dev/projects/btools-vitesse/llms.txt
   GitHub: https://github.com/imba97/btools-vitesse
 - [Btools-vue](https://projects.imba97.dev/projects/btools-vue/): A Vue-based rewrite of the Btools browser extension.
+  中文：Btools 浏览器扩展的 Vue 重构版本。
   LLM index: https://projects.imba97.dev/projects/btools-vue/llms.txt
   GitHub: https://github.com/imba97/Btools-vue
 - [cargo-bumpp](https://projects.imba97.dev/projects/cargo-bumpp/): An interactive, zero-dependency release version bumping tool for Cargo projects.
+  中文：为 Cargo 项目交互式更新版本号的零依赖工具。
   LLM index: https://projects.imba97.dev/projects/cargo-bumpp/llms.txt
   GitHub: https://github.com/imba97/cargo-bumpp
-- [charbi-font](https://projects.imba97.dev/projects/charbi-font/): A Chinese font subsetting tool that scans source code and produces a smaller font package.
+- [charbi-font](https://projects.imba97.dev/projects/charbi-font/): The @uiron/charbi package scans source text and builds smaller Chinese fonts from the characters in use.
+  中文：@uiron/charbi 扫描源码中使用的字符，按需生成精简的中文字体。
   LLM index: https://projects.imba97.dev/projects/charbi-font/llms.txt
   GitHub: https://github.com/imba97/charbi-font
 - [crate-plugin-kit](https://projects.imba97.dev/projects/crate-plugin-kit/): A Cargo-based plugin system that installs cdylib plugins from crates.io and loads them at runtime.
+  中文：基于 Cargo 的插件系统，可从 crates.io 安装 cdylib 插件并在运行时加载。
   LLM index: https://projects.imba97.dev/projects/crate-plugin-kit/llms.txt
   GitHub: https://github.com/imba97/crate-plugin-kit
 - [cross-craft](https://projects.imba97.dev/projects/cross-craft/): A Vite+ monorepo starter for Web, Capacitor, and Electron applications.
+  中文：基于 Vite+ 的跨端项目脚手架，在同一仓库开发 Web、Capacitor 和 Electron 应用。
   LLM index: https://projects.imba97.dev/projects/cross-craft/llms.txt
   GitHub: https://github.com/imba97/cross-craft
+- [Draft Flow](https://projects.imba97.dev/projects/draft-flow/): Draft Flow turns public repositories and blog posts into illustrated drafts for WeChat Official Accounts.
+  中文：Draft Flow 根据公开仓库和博客文章选题、查证、撰稿和配图，生成微信公众号草稿。
+  LLM index: https://projects.imba97.dev/projects/draft-flow/llms.txt
+  GitHub: https://github.com/imba97/draft-flow
 - [ext-kit](https://projects.imba97.dev/projects/ext-kit/): Shared building blocks for Manifest V3 browser extension projects.
+  中文：面向 Manifest V3 浏览器扩展项目的共享基础组件。
   LLM index: https://projects.imba97.dev/projects/ext-kit/llms.txt
   GitHub: https://github.com/imba97/ext-kit
-- [Flash Debug](https://projects.imba97.dev/projects/flash-debug/): A debugging SDK and inspector ecosystem for sending, viewing, and investigating runtime events.
+- [Flash Debug](https://projects.imba97.dev/projects/flash-debug/): A local Inspector for live logs from mobile devices, Flutter apps, and servers.
+  中文：在本地 Inspector 实时查看手机、Flutter 应用和服务端日志。
   LLM index: https://projects.imba97.dev/projects/flash-debug/llms.txt
   GitHub: https://github.com/flash-debug-js/flash-debug
-- [flash-dns](https://projects.imba97.dev/projects/flash-dns/): DNS and hostname support for the flash-tunnel development preview ecosystem.
+- [Flash Debug Flutter SDK](https://projects.imba97.dev/projects/flash-debug-flutter-sdk/): The flash_debug package for sending structured Dart and Flutter logs to Flash Debug.
+  中文：通过 flash_debug 包将 Flutter 和 Dart 的结构化日志发送到 Flash Debug。
+  LLM index: https://projects.imba97.dev/projects/flash-debug-flutter-sdk/llms.txt
+  GitHub: https://github.com/flash-debug-js/flutter-sdk
+  Documentation: https://pub.dev/documentation/flash_debug/latest/
+- [flash-dns](https://projects.imba97.dev/projects/flash-dns/): A CLI and SDK for naming, planning, and managing DNS records with explicit ownership.
+  中文：支持域名命名、变更预览和记录归属校验的 DNS 管理 CLI 与 SDK。
   LLM index: https://projects.imba97.dev/projects/flash-dns/llms.txt
-  GitHub: https://github.com/flash-tunnel/flash-dns
-- [flash-tunnel](https://projects.imba97.dev/projects/flash-tunnel/): A developer tool for exposing local services through a public preview tunnel.
-  LLM index: https://projects.imba97.dev/projects/flash-tunnel/llms.txt
-  GitHub: https://github.com/flash-tunnel/flash-tunnel
+  GitHub: https://github.com/flash-nexus/flash-dns
+- [flash-nexus](https://projects.imba97.dev/projects/flash-nexus/): A CLI and SDK that coordinate local servers, Cloudflare tunnels, and DNS records for shareable previews.
+  中文：通过 CLI 或 SDK 协调本地服务、Cloudflare 隧道和 DNS 记录，生成可分享的预览地址。
+  LLM index: https://projects.imba97.dev/projects/flash-nexus/llms.txt
+  GitHub: https://github.com/flash-nexus/flash-nexus
   Documentation: https://flash-tunnel.imba97.dev
-- [fs-ctx](https://projects.imba97.dev/projects/fs-ctx/): A reactive file-system context library for seamless cross-process data sharing.
+- [flash-tunnel](https://projects.imba97.dev/projects/flash-tunnel/): A Cloudflare Tunnel CLI and SDK for forwarding traffic to a local service.
+  中文：通过 Cloudflare Tunnel 将公网流量转发到本地服务的 CLI 与 SDK。
+  LLM index: https://projects.imba97.dev/projects/flash-tunnel/llms.txt
+  GitHub: https://github.com/flash-nexus/flash-tunnel
+  Documentation: https://flash-tunnel.imba97.dev
+- [flash-tunnel-docs](https://projects.imba97.dev/projects/flash-tunnel-docs/): The bilingual documentation site for flash-nexus, flash-tunnel, and flash-dns.
+  中文：面向 flash-nexus、flash-tunnel 和 flash-dns 的中英文文档站。
+  LLM index: https://projects.imba97.dev/projects/flash-tunnel-docs/llms.txt
+  GitHub: https://github.com/flash-tunnel/docs
+  Documentation: https://flash-tunnel.imba97.dev
+- [fs-ctx](https://projects.imba97.dev/projects/fs-ctx/): A Node.js library for sharing reactive state across processes through files.
+  中文：用于跨进程共享数据的响应式文件系统上下文库。
   LLM index: https://projects.imba97.dev/projects/fs-ctx/llms.txt
   GitHub: https://github.com/imba97/fs-ctx
-- [h2l-ranking](https://projects.imba97.dev/projects/h2l-ranking/): A “从夯到拉” ranking product for organizing items on a qualitative scale.
+- [h2l-ranking](https://projects.imba97.dev/projects/h2l-ranking/): A reusable Vue 3 tier list component with image previews, tooltips and responsive layout.
+  中文：可嵌入 Vue 3 项目的“从夯到拉”分级排行组件，支持图片预览、提示和响应式布局。
   LLM index: https://projects.imba97.dev/projects/h2l-ranking/llms.txt
   GitHub: https://github.com/imba97/h2l-ranking
-- [h2l-ranking-web](https://projects.imba97.dev/projects/h2l-ranking-web/): The web version of the h2l-ranking product.
+- [h2l-ranking-web](https://projects.imba97.dev/projects/h2l-ranking-web/): A browser app for dragging local images or images from URLs into ranked tiers and saving the board locally.
+  中文：将本地图片或网络图片拖到不同等级、在浏览器中保存结果的排行应用。
   LLM index: https://projects.imba97.dev/projects/h2l-ranking-web/llms.txt
   GitHub: https://github.com/imba97/h2l-ranking-web
-- [harbor](https://projects.imba97.dev/projects/harbor/): Release orchestration for Cargo workspaces: compute what publishes in what order, preflight a tag, and drive the registry.
+- [Harbor](https://projects.imba97.dev/projects/harbor/): Harbor plans Cargo workspace releases, checks tags and publishes crates in dependency order.
+  中文：Harbor 按依赖顺序编排 Cargo 工作区的发布，支持标签预检和中断后续发。
   LLM index: https://projects.imba97.dev/projects/harbor/llms.txt
   GitHub: https://github.com/imba97/harbor
 - [hexo-unocss](https://projects.imba97.dev/projects/hexo-unocss/): UnoCSS support for writing Hexo articles with utility classes.
+  中文：让 Hexo 文章可以使用 UnoCSS 工具类。
   LLM index: https://projects.imba97.dev/projects/hexo-unocss/llms.txt
   GitHub: https://github.com/imba97/hexo-unocss
 - [initx](https://projects.imba97.dev/projects/initx/): A plugin-powered scripting engine for repeatable developer tasks.
+  中文：通过插件执行常用开发任务的 Node.js 脚本引擎。
   LLM index: https://projects.imba97.dev/projects/initx/llms.txt
   GitHub: https://github.com/initx-collective/initx
 - [lodash-imports](https://projects.imba97.dev/projects/lodash-imports/): Options for automatically importing Lodash APIs in an unplugin-auto-import setup.
+  中文：为 unplugin-auto-import 提供 Lodash 自动导入配置。
   LLM index: https://projects.imba97.dev/projects/lodash-imports/llms.txt
   GitHub: https://github.com/imba97/lodash-imports
 - [Mail Peon](https://projects.imba97.dev/projects/mail-peon/): A local-first AI mail assistant for important mail and verification codes.
+  中文：面向 Chrome 与 Firefox 的本地优先 AI 邮件助手，提取验证码并整理重要邮件。
   LLM index: https://projects.imba97.dev/projects/mail-peon/llms.txt
   GitHub: https://github.com/mail-peon/mail-peon
-- [markdown-it-extra-link](https://projects.imba97.dev/projects/markdown-it-extra-link/): A markdown-it extension for typed inline links such as {link:post:123}.
+- [markdown-it-extra-link](https://projects.imba97.dev/projects/markdown-it-extra-link/): A markdown-it plugin that turns typed references to posts and GitHub repositories into links.
+  中文：将文章编号、GitHub 仓库等类型化引用渲染为链接的 markdown-it 插件。
   LLM index: https://projects.imba97.dev/projects/markdown-it-extra-link/llms.txt
   GitHub: https://github.com/imba97/markdown-it-extra-link
-- [matchinitx](https://projects.imba97.dev/projects/matchinitx/): A small matching utility for comparing structured values and patterns.
+- [matchinitx](https://projects.imba97.dev/projects/matchinitx/): A TypeScript matcher for turning input strings into structured results using custom rules.
+  中文：通过自定义规则把输入字符串转换为结构化结果的 TypeScript 匹配工具。
   LLM index: https://projects.imba97.dev/projects/matchinitx/llms.txt
   GitHub: https://github.com/imba97/matchinitx
-- [nano-pastel](https://projects.imba97.dev/projects/nano-pastel/): A parity-alternating pastel palette generator with hash-stable colors.
+- [nano-pastel](https://projects.imba97.dev/projects/nano-pastel/): A color generator that can separate neighboring groups by hue or assign stable pastels by key.
+  中文：为相邻分组分配对比色，或按键名生成稳定浅色的配色工具。
   LLM index: https://projects.imba97.dev/projects/nano-pastel/llms.txt
   GitHub: https://github.com/imba97/nano-pastel
+- [nitro-flash-debug](https://projects.imba97.dev/projects/nitro-flash-debug/): Nitro and H3 integration that sends HTTP request and exception logs to Flash Debug through an injected logger.
+  中文：通过应用注入的日志库，将 Nitro 和 H3 的请求与异常发送到 Flash Debug。
+  LLM index: https://projects.imba97.dev/projects/nitro-flash-debug/llms.txt
+  GitHub: https://github.com/flash-debug-js/nitro-flash-debug
 - [npm-plugin-kit](https://projects.imba97.dev/projects/npm-plugin-kit/): A simple npm-based plugin system for installing and loading JavaScript or TypeScript capabilities.
+  中文：简单的 npm 插件系统，用于安装和加载 JavaScript 或 TypeScript 能力。
   LLM index: https://projects.imba97.dev/projects/npm-plugin-kit/llms.txt
   GitHub: https://github.com/imba97/npm-plugin-kit
 - [Offer Hunter](https://projects.imba97.dev/projects/offer-hunter/): An AI browser extension that matches resumes to job descriptions and generates tailored outreach when the fit is high.
+  中文：AI 浏览器扩展，用于分析简历与岗位 JD 的匹配度，并在匹配度高时生成定制打招呼语。
   LLM index: https://projects.imba97.dev/projects/offer-hunter/llms.txt
   GitHub: https://github.com/imba97/offer-hunter
   Documentation: https://github.com/imba97/offer-hunter/tree/main/docs
 - [ontograph-cli](https://projects.imba97.dev/projects/ontograph-cli/): An entity-relationship knowledge graph CLI for adding entities, relating them, and querying the graph.
+  中文：实体关系知识图谱 CLI，用于添加实体、建立关系并查询图谱。
   LLM index: https://projects.imba97.dev/projects/ontograph-cli/llms.txt
   GitHub: https://github.com/imba97/ontograph-cli
-- [picgo-plugin-ftp-uploader](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/): A PicGo uploader plugin for sending images through FTP.
+- [PicGo FTP uploader](https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/): A PicGo uploader plugin for sending images through FTP.
+  中文：通过 FTP 上传图片的 PicGo 插件。
   LLM index: https://projects.imba97.dev/projects/picgo-plugin-ftp-uploader/llms.txt
   GitHub: https://github.com/imba97/picgo-plugin-ftp-uploader
-- [picgo-plugin-sftp-uploader](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/): A PicGo uploader plugin for sending images through SFTP.
+- [PicGo SFTP uploader](https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/): A PicGo uploader plugin for sending images through SFTP.
+  中文：通过 SFTP 上传图片的 PicGo 插件。
   LLM index: https://projects.imba97.dev/projects/picgo-plugin-sftp-uploader/llms.txt
   GitHub: https://github.com/imba97/picgo-plugin-sftp-uploader
-- [qmd-server](https://projects.imba97.dev/projects/qmd-server/): A lightweight QMD query service that exposes the qmd CLI through a simple HTTP API.
+- [qmd-server](https://projects.imba97.dev/projects/qmd-server/): A local H3 prototype for querying an existing qmd index over HTTP. No public source revision is available.
+  中文：通过 HTTP 查询已有 qmd 索引的本地 H3 原型，尚无可核验的公开源码版本。
   LLM index: https://projects.imba97.dev/projects/qmd-server/llms.txt
-  GitHub: https://github.com/imba97/qmd-server
 - [simple-sftp-uploader](https://projects.imba97.dev/projects/simple-sftp-uploader/): A bundler-agnostic plugin for uploading a project dist directory to a remote server over SFTP.
+  中文：适配多种打包工具，通过 SFTP 将构建目录上传到远端服务器。
   LLM index: https://projects.imba97.dev/projects/simple-sftp-uploader/llms.txt
   GitHub: https://github.com/imba97/simple-sftp-uploader
-- [Sonar](https://projects.imba97.dev/projects/sonar/): A HarmonyOS music client compatible with SonicAPI and Subsonic servers such as Navidrome.
+- [Sonar](https://projects.imba97.dev/projects/sonar/): Sonar is a HarmonyOS music player for Navidrome and other SonicAPI or Subsonic servers, with offline downloads and automatic address selection.
+  中文：Sonar 是连接 Navidrome 等 SonicAPI 或 Subsonic 服务器的鸿蒙音乐播放器，支持离线下载和多地址自动切换。
   LLM index: https://projects.imba97.dev/projects/sonar/llms.txt
   GitHub: https://github.com/imba97/sonar
-- [spotlight](https://projects.imba97.dev/projects/spotlight/): A tiny Rust overlay that lets AI agents mark screen regions with labels so users know where to click.
+- [Spotlight](https://projects.imba97.dev/projects/spotlight/): Spotlight lets an AI assistant highlight a clickable region on a Windows desktop and guide users through a sequence of steps.
+  中文：Spotlight 让 AI 助手在 Windows 桌面上高亮可点击区域，逐步引导用户操作。
   LLM index: https://projects.imba97.dev/projects/spotlight/llms.txt
   GitHub: https://github.com/imba97/spotlight
 - [stagetty](https://projects.imba97.dev/projects/stagetty/): A TTY stage renderer with rolling log output for CLI tools.
+  中文：在命令行中分阶段展示进度和滚动日志的终端渲染器。
   LLM index: https://projects.imba97.dev/projects/stagetty/llms.txt
   GitHub: https://github.com/imba97/stagetty
-- [Synra](https://projects.imba97.dev/projects/synra/): A Synra application and AI platform repository with a web-facing product surface.
+- [Synra](https://projects.imba97.dev/projects/synra/): Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.
+  中文：Synra 的 Web、Electron 和移动应用共用 Vue 前端与插件宿主。
   LLM index: https://projects.imba97.dev/projects/synra/llms.txt
   GitHub: https://github.com/synra-app/synra
-- [triggerix](https://projects.imba97.dev/projects/triggerix/): A language-agnostic trigger schema for defining events, conditions, and actions.
+- [Triggerix](https://projects.imba97.dev/projects/triggerix/): Triggerix defines, validates, edits and runs event-condition-action rules as data.
+  中文：Triggerix 将事件、条件和动作组合成可校验、编辑和执行的规则。
   LLM index: https://projects.imba97.dev/projects/triggerix/llms.txt
   GitHub: https://github.com/triggerix-collective/triggerix
 - [uni-routefinity](https://projects.imba97.dev/projects/uni-routefinity/): Infinite logical history with a bounded page stack for uni-app routing.
+  中文：为 uni-app 提供无限逻辑历史与有界页面栈的路由工具。
   LLM index: https://projects.imba97.dev/projects/uni-routefinity/llms.txt
   GitHub: https://github.com/imba97/uni-routefinity
 - [uno-colors](https://projects.imba97.dev/projects/uno-colors/): A generator for UnoCSS color gradients.
+  中文：UnoCSS 颜色渐变生成器。
   LLM index: https://projects.imba97.dev/projects/uno-colors/llms.txt
   GitHub: https://github.com/imba97/uno-colors
 - [unplugin-build-stamp](https://projects.imba97.dev/projects/unplugin-build-stamp/): Inject Git hash, package version, and build time into an application as constants through unplugin.
+  中文：通过 unplugin 将 Git hash、包版本和构建时间注入应用常量。
   LLM index: https://projects.imba97.dev/projects/unplugin-build-stamp/llms.txt
   GitHub: https://github.com/imba97/unplugin-build-stamp
-- [yyds-lang](https://projects.imba97.dev/projects/yyds-lang/): A YYDS language monorepo with grammar, AST, lexer, parser, semantic analysis, language service, and editor tooling.
+- [yyds-lang](https://projects.imba97.dev/projects/yyds-lang/): TypeScript tools for YYDS grammar, parsing, semantic diagnostics, formatting and editor integration.
+  中文：YYDS 的 TypeScript 语言工具链，提供语法解析、语义诊断、格式化和编辑器支持。
   LLM index: https://projects.imba97.dev/projects/yyds-lang/llms.txt
   GitHub: https://github.com/yyds-lang/yyds
   Documentation: https://github.com/yyds-lang/yyds/tree/main/docs
 
 ## Site documentation
 
-- [About imba97 — author and project context](https://projects.imba97.dev/about/): imba97 is a frontend developer who builds developer tools, browser extensions, language tooling, and web products.
-- [How this GEO index works](https://projects.imba97.dev/guide/geo/): Learn how the VitePress site exposes project facts to people, search engines, and language models through structured pages and generated files.
-- [Projects — Imba97 Projects](https://projects.imba97.dev/projects/): A single list of Imba97 project documentation sets.
+- [About imba97 — author and project context](https://projects.imba97.dev/about): imba97 is a frontend developer who builds developer tools, browser extensions, language tooling, and web products.
+- [How this GEO index works](https://projects.imba97.dev/guide/geo): Learn how the VitePress site exposes project facts to people, search engines, and language models through structured pages and generated files.
+- [Projects — Imba97 Projects](https://projects.imba97.dev/projects/): Find examples, setup instructions, architecture and answers by project.
 
 ## 中文站点文档
 
-- [关于 imba97 — 作者与项目关系](https://projects.imba97.dev/zh/about/): imba97（imba久期）是一名以前端开发为主的独立开源作者，持续构建开发者工具、浏览器扩展、语言工具链和 Web 产品。
-- [这套 GEO 索引如何工作](https://projects.imba97.dev/zh/guide/geo/): 了解 VitePress 文档站如何通过双语页面、结构化元数据和自动生成文件服务搜索引擎与语言模型。
-- [项目 — Imba97 Projects](https://projects.imba97.dev/zh/projects/): Imba97 项目文档的统一列表。
+- [关于 imba97 — 作者与项目关系](https://projects.imba97.dev/zh/about): imba97（imba久期）是一名以前端开发为主的独立开源作者，持续构建开发者工具、浏览器扩展、语言工具链和 Web 产品。
+- [这套 GEO 索引如何工作](https://projects.imba97.dev/zh/guide/geo): 了解 VitePress 文档站如何通过双语页面、结构化元数据和自动生成文件服务搜索引擎与语言模型。
+- [项目 — Imba97 Projects](https://projects.imba97.dev/zh/projects/): 按项目查找使用场景、上手步骤、架构和常见问题。
 
 ## Discovery endpoints
 

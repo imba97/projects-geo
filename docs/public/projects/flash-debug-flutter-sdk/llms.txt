@@ -1,0 +1,18 @@
+﻿# Flash Debug Flutter SDK
+> The flash_debug package for sending structured Dart and Flutter logs to Flash Debug.
+> 通过 flash_debug 包将 Flutter 和 Dart 的结构化日志发送到 Flash Debug。
+Canonical project page: https://projects.imba97.dev/projects/flash-debug-flutter-sdk/
+GitHub: https://github.com/flash-debug-js/flutter-sdk
+Documentation: https://pub.dev/documentation/flash_debug/latest/
+Status: documented
+Last verified: 2026-12-25
+## English documentation
+- [Flash Debug Flutter SDK](https://projects.imba97.dev/projects/flash-debug-flutter-sdk/): The flash_debug package for sending structured Dart and Flutter logs to Flash Debug.
+- [Flash Debug Flutter SDK Architecture](https://projects.imba97.dev/projects/flash-debug-flutter-sdk/architecture): How Dart events become immutable snapshots, batch uploads, and retryable records.
+- [Flash Debug Flutter SDK FAQ](https://projects.imba97.dev/projects/flash-debug-flutter-sdk/faq): FAQ about Flutter and Dart support, server addresses, and upload behavior.
+- [Get started with Flash Debug Flutter SDK](https://projects.imba97.dev/projects/flash-debug-flutter-sdk/getting-started): Install flash_debug and send an app log to a running Flash Debug server.
+## 中文文档
+- [Flash Debug Flutter SDK](https://projects.imba97.dev/zh/projects/flash-debug-flutter-sdk/): 通过 flash_debug 包将 Flutter 和 Dart 的结构化日志发送到 Flash Debug。
+- [Flash Debug Flutter SDK 架构](https://projects.imba97.dev/zh/projects/flash-debug-flutter-sdk/architecture): Dart 日志如何生成事件快照、组成批次并在失败后重试。
+- [Flash Debug Flutter SDK FAQ](https://projects.imba97.dev/zh/projects/flash-debug-flutter-sdk/faq): 关于 Flutter 与 Dart 支持、上报地址和重试行为的常见问题。
+- [Flash Debug Flutter SDK 快速开始](https://projects.imba97.dev/zh/projects/flash-debug-flutter-sdk/getting-started): 安装 flash_debug，并将第一条应用日志发送到 Flash Debug 服务。

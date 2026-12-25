@@ -1,16 +1,17 @@
 ﻿# h2l-ranking-web
-> The web version of the h2l-ranking product.
+> A browser app for dragging local images or images from URLs into ranked tiers and saving the board locally.
+> 将本地图片或网络图片拖到不同等级、在浏览器中保存结果的排行应用。
 Canonical project page: https://projects.imba97.dev/projects/h2l-ranking-web/
 GitHub: https://github.com/imba97/h2l-ranking-web
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [h2l-ranking-web — project overview](https://projects.imba97.dev/projects/h2l-ranking-web/): The web version of the h2l-ranking product.
-- [h2l-ranking-web architecture](https://projects.imba97.dev/projects/h2l-ranking-web/architecture/): Runtime boundaries, package roles, and design facts for h2l-ranking-web.
-- [h2l-ranking-web FAQ](https://projects.imba97.dev/projects/h2l-ranking-web/faq/): Common questions about h2l-ranking-web, its intended use, setup, runtime boundary, and source of truth.
-- [h2l-ranking-web getting started](https://projects.imba97.dev/projects/h2l-ranking-web/getting-started/): Install and run h2l-ranking-web from its source repository, then verify the first local workflow.
+- [h2l-ranking-web — Overview](https://projects.imba97.dev/projects/h2l-ranking-web/): A browser app for dragging local images or images from URLs into ranked tiers and saving the board locally.
+- [h2l-ranking-web — Architecture](https://projects.imba97.dev/projects/h2l-ranking-web/architecture): h2l-ranking-web — The app manages image input and drag events around the Vue component. IndexedDB and localStorage keep the board in the current browser.
+- [h2l-ranking-web — FAQ](https://projects.imba97.dev/projects/h2l-ranking-web/faq): h2l-ranking-web — Why is a board missing in another browser?
+- [h2l-ranking-web — Getting started](https://projects.imba97.dev/projects/h2l-ranking-web/getting-started): h2l-ranking-web — Open the development URL, add an image from disk or a URL and drag it into a tier. Reload the same browser profile to check persistence.
 ## 中文文档
-- [h2l-ranking-web — 项目总览](https://projects.imba97.dev/zh/projects/h2l-ranking-web/): h2l-ranking 的网页版。
-- [h2l-ranking-web 架构](https://projects.imba97.dev/zh/projects/h2l-ranking-web/architecture/): h2l-ranking-web 的运行边界、包职责和设计事实。
-- [h2l-ranking-web FAQ](https://projects.imba97.dev/zh/projects/h2l-ranking-web/faq/): 关于 h2l-ranking-web 的用途、安装、运行边界和事实来源。
-- [h2l-ranking-web 快速开始](https://projects.imba97.dev/zh/projects/h2l-ranking-web/getting-started/): 从源仓库安装并运行 h2l-ranking-web，完成第一次本地验证。
+- [h2l-ranking-web — 总览](https://projects.imba97.dev/zh/projects/h2l-ranking-web/): 将本地图片或网络图片拖到不同等级、在浏览器中保存结果的排行应用。
+- [h2l-ranking-web — 架构](https://projects.imba97.dev/zh/projects/h2l-ranking-web/architecture): h2l-ranking-web — 应用围绕 Vue 组件 处理图片输入和拖动事件。IndexedDB 与 localStorage 保存当前浏览器中的数据。
+- [h2l-ranking-web — 常见问题](https://projects.imba97.dev/zh/projects/h2l-ranking-web/faq): h2l-ranking-web — 为什么换浏览器后找不到排行？
+- [h2l-ranking-web — 快速开始](https://projects.imba97.dev/zh/projects/h2l-ranking-web/getting-started): h2l-ranking-web — 打开开发服务器地址，从本地或网址添加图片，拖到一个等级中。用同一浏览器配置刷新页面，检查结果是否保留。

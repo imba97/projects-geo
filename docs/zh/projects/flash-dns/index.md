@@ -1,45 +1,18 @@
 ---
-title: flash-dns — 项目总览
-description: "为 flash-tunnel 开发预览生态提供 DNS 与 hostname 支持。"
+title: "flash-dns"
+description: "支持域名命名、变更预览和记录归属校验的 DNS 管理 CLI 与 SDK。"
 project: flash-dns
 type: project
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-dns
 
-<p class="lead"><strong>flash-dns</strong> 是为 flash-tunnel 开发预览生态提供 DNS 与 hostname 支持。</p>
+`flash-dns` 根据项目标识和命名规则生成 DNS 记录，支持 A、AAAA、CNAME 和 TXT。可以在终端或 CI 中预览、应用 DNS 变更，并删除调用方所拥有的记录。
 
-维护者：[imba97](/zh/about)。
+使用 CLI 可以直接管理 DNS。需要嵌入自动化流程时，可组合 `@flash-dns/core` 和 Cloudflare 适配器。[flash-nexus](/zh/projects/flash-nexus/) 的命名预览也调用这套 DNS 能力。
 
-## flash-dns 是什么？
+[GitHub 源码](https://github.com/flash-nexus/flash-dns) · [npm CLI](https://www.npmjs.com/package/flash-dns)
 
-为 flash-tunnel 开发预览生态提供 DNS 与 hostname 支持。 本页只介绍这个项目本身，记录它的身份、用途、运行边界和后续页面。
-
-## 身份信息
-
-| 事实 | 值 |
-| --- | --- |
-| 项目 | flash-dns |
-| 方向 | DNS tooling |
-| 运行环境 | TypeScript |
-| 仓库 | [GitHub](https://github.com/flash-tunnel/flash-dns) |
-
-## 项目范围
-
-- 项目有明确边界：为 flash-tunnel 开发预览生态提供 DNS 与 hostname 支持。
-- 具体版本、命令和发布行为以 [仓库 README](https://github.com/flash-tunnel/flash-dns#readme)、源码、测试和 release 信息为准。
-- 这个页面可以单独用于理解和引用，不依赖其他项目的说明。
-
-## 继续阅读这个项目
-
-- [快速开始](/zh/projects/flash-dns/getting-started) — 克隆、安装并完成第一次本地验证。
-- [架构](/zh/projects/flash-dns/architecture) — 了解运行边界和包职责。
-- [FAQ](/zh/projects/flash-dns/faq) — 查看常见问题和范围说明。
-
-## 来源与边界
-
-- [GitHub 仓库](https://github.com/flash-tunnel/flash-dns)
-
-版本相关的安装命令以仓库为准。本页只描述 flash-dns。
+[快速开始](/zh/projects/flash-dns/getting-started) · [架构](/zh/projects/flash-dns/architecture) · [FAQ](/zh/projects/flash-dns/faq)

@@ -1,36 +1,22 @@
 ---
-title: unplugin-build-stamp FAQ
-description: "关于 unplugin-build-stamp 的用途、安装、运行边界和事实来源。"
+title: "unplugin-build-stamp — 常见问题"
+description: "unplugin-build-stamp — 提交新代码后，旧页面的版本信息会变化吗？"
 project: unplugin-build-stamp
 type: faq
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# unplugin-build-stamp FAQ
+# unplugin-build-stamp — 常见问题
 
-## unplugin-build-stamp 是什么？
+## 提交新代码后，旧页面的版本信息会变化吗？
 
-通过 unplugin 将 Git hash、包版本和构建时间注入应用常量。
+标记对应生成文件时的版本。需要重新构建和部署，页面才会显示新的提交信息。
 
-## 适合谁？
+## 如何在本地验证？
 
-它适合需要这个项目所描述能力的用户或开发者。支持的工作流和当前版本行为以仓库 README 为准。
+按[快速开始](/zh/projects/unplugin-build-stamp/getting-started)准备源码，然后运行 `pnpm test`。
 
-## 如何开始？
+[源码与说明](https://github.com/imba97/unplugin-build-stamp#readme)
 
-克隆 [GitHub 仓库](https://github.com/imba97/unplugin-build-stamp)，阅读 README，安装声明的工具链，然后运行[快速开始](/zh/projects/unplugin-build-stamp/getting-started)中的最小验证命令。
-
-## 有公开文档站吗？
-
-当前项目清单中没有确认到已部署的文档域名，应以仓库 README 和源文档为准。
-
-## 出错时先检查什么？
-
-先检查运行时版本、包管理器、生成产物，以及 README 中的准确命令，再对照测试和 issue 信息定位问题。
-
-## 事实来源在哪里？
-
-[GitHub 仓库](https://github.com/imba97/unplugin-build-stamp)
-
-本 FAQ 只描述 unplugin-build-stamp，不会把其他项目的假设混进来。
+[总览](/zh/projects/unplugin-build-stamp/) · [快速开始](/zh/projects/unplugin-build-stamp/getting-started) · [架构](/zh/projects/unplugin-build-stamp/architecture)

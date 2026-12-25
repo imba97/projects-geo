@@ -1,36 +1,24 @@
 ---
-title: flash-tunnel FAQ
-description: "Common questions about flash-tunnel, its intended use, setup, runtime boundary, and source of truth."
+title: "flash-tunnel FAQ"
+description: "FAQ about Cloudflare credentials, named tunnels, and DNS management."
 project: flash-tunnel
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-tunnel FAQ
 
-## What is flash-tunnel?
+## What do I need for a quick preview?
 
-A developer tool for exposing local services through a public preview tunnel.
+Install `cloudflared` and run a local service. Quick Tunnel assigns a temporary public address without using your DNS zone.
 
-## Who is it for?
+## Does flash-tunnel create my DNS record?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+No. Named mode expects a hostname your DNS already points at the tunnel. Use [flash-dns](/projects/flash-dns/) for record management or [flash-nexus](/projects/flash-nexus/) for the complete named preview flow.
 
-## How do I start?
+## Can I call it from an application?
 
-Clone [the GitHub repository](https://github.com/flash-tunnel/flash-tunnel), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/flash-tunnel/getting-started).
+Yes. `startTunnel()` from `@flash-tunnel/sdk` returns a session with its public URL and a `stop()` method.
 
-## Is there a public documentation site?
-
-Yes. Use [the verified documentation entry point](https://flash-tunnel.imba97.dev).
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/flash-tunnel/flash-tunnel)
-
-This FAQ describes only flash-tunnel; it does not merge assumptions from other projects.
+[Overview](/projects/flash-tunnel/) · [Getting started](/projects/flash-tunnel/getting-started) · [Architecture](/projects/flash-tunnel/architecture)

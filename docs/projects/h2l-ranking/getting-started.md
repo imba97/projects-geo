@@ -1,44 +1,46 @@
 ---
-title: h2l-ranking getting started
-description: "Install and run h2l-ranking from its source repository, then verify the first local workflow."
+title: "h2l-ranking — Getting started"
+description: "h2l-ranking — In a Vue 3 app, run pnpm add h2l-ranking. Import the default H2lRanking component and h2l-ranking/style.css, then pass your tier data to the component."
 project: h2l-ranking
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with h2l-ranking
+# h2l-ranking — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/h2l-ranking.git
 cd h2l-ranking
-~~~
-
-## 2. Install or build the runtime
-
-Clone the app, install dependencies, and run the local development server to inspect the ranking workflow.
-
-~~~bash
 pnpm install
+pnpm dev
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+In a Vue 3 app, run `pnpm add h2l-ranking`. Import the default `H2lRanking` component and `h2l-ranking/style.css`, then pass your tier data to the component.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+~~~vue
+<script setup lang="ts">
+import H2lRanking from 'h2l-ranking'
+import 'h2l-ranking/style.css'
 
-## Next pages
+const rankings = {
+  hang: [{ title: 'Sunrise', cover: '/sunrise.jpg' }],
+  upper: [],
+  middle: [],
+  lower: [],
+  la: []
+}
+</script>
 
-- [Overview](/projects/h2l-ranking/)
-- [Architecture](/projects/h2l-ranking/architecture)
-- [FAQ](/projects/h2l-ranking/faq)
+<template>
+  <H2lRanking :rankings="rankings" />
+</template>
+~~~
 
-[GitHub repository](https://github.com/imba97/h2l-ranking) is the canonical source for release-specific setup.
+[Source and README](https://github.com/imba97/h2l-ranking#readme)
+
+[Overview](/projects/h2l-ranking/) · [Architecture](/projects/h2l-ranking/architecture) · [FAQ](/projects/h2l-ranking/faq)

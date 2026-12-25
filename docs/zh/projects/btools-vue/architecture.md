@@ -1,42 +1,26 @@
 ---
-title: Btools-vue 架构
-description: "Btools-vue 的运行边界、包职责和设计事实。"
+title: "Btools-vue — 架构"
+description: "Btools-vue — webpack 脚本在打包前选择目标浏览器，扩展监听器把站点操作连接到 Vue 界面。"
 project: btools-vue
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Btools-vue 架构
+# Btools-vue — 架构
 
-The extension separates browser integration from Vue UI components so site-specific actions can evolve without coupling all screens together.
+webpack 脚本在打包前选择目标浏览器，扩展监听器把站点操作连接到 Vue 界面。
 
-## 边界图
+## 数据流
 
 ~~~text
-browser pages and extension events
-        │
-        ▼
-Btools-vue: Vue UI plus browser integration layers
-        │
-        ▼
-Btools enhancement actions in the browser
+哔哩哔哩页面操作
+  ↓
+Vue 界面与扩展监听器
+  ↓
+快捷菜单、封面查看与链接转换
 ~~~
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+[源码与说明](https://github.com/imba97/Btools-vue#readme)
 
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/btools-vue/getting-started)
-- [FAQ](/zh/projects/btools-vue/faq)
-- [源仓库](https://github.com/imba97/Btools-vue)
+[总览](/zh/projects/btools-vue/) · [快速开始](/zh/projects/btools-vue/getting-started) · [常见问题](/zh/projects/btools-vue/faq)

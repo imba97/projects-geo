@@ -1,46 +1,133 @@
+type Flow = [input: string, process: string, output: string]
+
 export interface ProjectBoundary {
-  input: string
-  core: string
-  output: string
+  en: Flow
+  zh: Flow
 }
 
 export const projectBoundaries: Record<string, ProjectBoundary> = {
-  triggerix: { input: 'event producers and trigger definitions', core: 'portable event, condition, and action schema', output: 'language-specific trigger consumers' },
-  synra: { input: 'web product interactions and platform requests', core: 'Synra application and AI platform runtime', output: 'web UI state and AI-assisted results' },
-  'flash-debug': { input: 'runtime events from producer SDKs', core: 'event transport, inspection, and debugging SDKs', output: 'inspector views and diagnostic records' },
-  'flash-tunnel': { input: 'a local service listening on a developer machine', core: 'local tunnel client and public edge connection', output: 'a public preview hostname and forwarded traffic' },
-  'flash-dns': { input: 'tunnel hostnames and DNS configuration', core: 'hostname and DNS management for the tunnel ecosystem', output: 'resolvable names pointing at public tunnel endpoints' },
-  harbor: { input: 'Cargo workspace manifests, package graph, and release policy', core: 'release ordering, tag preflight, and registry orchestration', output: 'published crates, tags, and release metadata' },
-  bigseek: { input: 'documents and searchable text', core: 'native CJK-aware bigram index builder', output: 'compact binary index consumed by the query runtime' },
-  'bigseek-js': { input: 'browser search terms and a Bigseek index', core: 'TypeScript tokenizer and WebAssembly index reader', output: 'ranked browser results or MiniSearch fallback results' },
-  'crate-plugin-kit': { input: 'a Rust host and a plugin crate from crates.io', core: 'Cargo plugin installation and cdylib loading boundary', output: 'runtime plugin capabilities exposed to the host' },
-  'npm-plugin-kit': { input: 'npm package names and host plugin requests', core: 'JavaScript or TypeScript package resolution and loading', output: 'a capability object available to the host application' },
-  'ontograph-cli': { input: 'entity and relationship commands', core: 'graph mutation and query operations', output: 'stored knowledge graph data and query results' },
-  spotlight: { input: 'agent-produced screen regions and labels', core: 'native desktop overlay renderer', output: 'visible click targets on the user screen' },
-  'qmd-server': { input: 'HTTP query parameters', core: 'h3 request adapter around the qmd command', output: 'HTTP responses containing query results' },
-  'offer-hunter': { input: 'resume data, job descriptions, and browser page context', core: 'Manifest V3 extension storage, adapters, and AI provider calls', output: 'match analysis and tailored outreach in the browser UI' },
-  'fs-ctx': { input: 'file-backed state changes from multiple processes', core: 'reactive file-system context and change propagation', output: 'observable shared state for other processes' },
-  'ext-kit': { input: 'browser extension contexts and product events', core: 'shared Manifest V3 storage, messaging, and lifecycle primitives', output: 'reusable extension capabilities for product packages' },
-  'unplugin-build-stamp': { input: 'Git hash, package version, and build time', core: 'bundler-time unplugin transform', output: 'compile-time constants imported by application code' },
-  stagetty: { input: 'CLI work events and log messages', core: 'TTY stage and rolling output renderer', output: 'live terminal progress and retained log lines' },
-  'picgo-plugin-ftp-uploader': { input: 'PicGo image upload events and FTP configuration', core: 'PicGo-to-FTP upload adapter', output: 'remote image URL returned to PicGo' },
-  'picgo-plugin-sftp-uploader': { input: 'PicGo image upload events and SFTP configuration', core: 'PicGo-to-SFTP upload adapter', output: 'remote image URL returned to PicGo' },
-  'simple-sftp-uploader': { input: 'bundler build output and SFTP deployment settings', core: 'post-build dist directory transfer plugin', output: 'uploaded files on the remote SFTP server' },
-  'markdown-it-extra-link': { input: 'Markdown containing typed inline link syntax', core: 'markdown-it token parser and host URL resolver', output: 'rendered links in the host application' },
-  'uno-colors': { input: 'color values and gradient options', core: 'deterministic UnoCSS palette generator', output: 'UnoCSS-compatible color tokens' },
-  'hexo-unocss': { input: 'Hexo article content with utility classes', core: 'Hexo rendering and UnoCSS generation bridge', output: 'generated CSS used by the rendered article' },
-  'lodash-imports': { input: 'Lodash API usage detected by auto-import tooling', core: 'import metadata and unplugin-auto-import configuration', output: 'generated Lodash import statements' },
-  matchinitx: { input: 'structured values and matching patterns', core: 'pure matching function', output: 'a match decision for the calling workflow' },
-  'charbi-font': { input: 'source code and the project character set', core: 'character scan and font subsetting pipeline', output: 'a smaller font package containing required glyphs' },
-  'nano-pastel': { input: 'stable hash and parity values', core: 'hash-stable pastel palette generator', output: 'repeatable pastel colors for the same input' },
-  'uni-routefinity': { input: 'uni-app navigation intents', core: 'logical history and bounded page-stack router', output: 'runtime page transitions with preserved history' },
-  'cross-craft': { input: 'shared product packages and platform-specific app code', core: 'Vite+ workspace and cross-platform application shell', output: 'Web, Capacitor, and Electron application builds' },
-  'bilibili-toy': { input: 'typed creator API requests', core: 'Bilibili Toy protocol types and SDK client', output: 'typed creator API responses' },
-  'bilibili-toy-starter': { input: 'creator product features and API calls', core: 'Vue 3 application shell with Vite+ conventions', output: 'a browser application for Bilibili Toy workflows' },
-  sonar: { input: 'SonicAPI or Subsonic server data', core: 'HarmonyOS music client and protocol adapter', output: 'library, playback, and device UI state' },
-  'h2l-ranking': { input: 'items and qualitative ranking decisions', core: 'ranking data model and product interface', output: 'a “从夯到拉” ranking presentation' },
-  'h2l-ranking-web': { input: 'browser ranking interactions and persisted state', core: 'web routing, rendering, and ranking application state', output: 'shareable ranking views in the browser' },
-  'btools-vue': { input: 'browser pages and extension events', core: 'Vue UI plus browser integration layers', output: 'Btools enhancement actions in the browser' },
-  'btools-vitesse': { input: 'Bilibili pages and content-script events', core: 'Vitesse web extension background and content layers', output: 'Bilibili-focused browser enhancements' },
-  'yyds-lang': { input: 'YYDS source text and editor requests', core: 'grammar, lexer, parser, semantic, and language-service packages', output: 'diagnostics, editor intelligence, and WebAssembly execution' }
+  "triggerix": {
+    en: ["Event, conditions and actions", "Schema validation and runtime dispatch", "Registered action calls"],
+    zh: ["事件、条件与动作", "校验规则并分发事件", "调用注册的动作"],
+  },
+  "synra": {
+    en: ["User opens a feature", "Vue frontend and plugin host", "Web, Electron or mobile view"],
+    zh: ["用户打开功能", "Vue 前端与插件宿主", "Web、Electron 或移动端界面"],
+  },
+  "cross-craft": {
+    en: ["Shared frontend", "Vite+ workspace and platform adapters", "Web, desktop and mobile builds"],
+    zh: ["共享前端", "Vite+ 工作区与平台适配层", "网页、桌面和移动端产物"],
+  },
+  "offer-hunter": {
+    en: ["Job description and résumé", "Site adapter and model provider", "Match analysis and outreach draft"],
+    zh: ["岗位描述与简历", "站点适配器与模型服务", "匹配分析与打招呼草稿"],
+  },
+  "spotlight": {
+    en: ["Capture ID and rectangle", "Native overlay and step controller", "Highlight with a clickable target"],
+    zh: ["截图 ID 和矩形坐标", "原生遮罩与步骤控制", "带可点击目标的高亮提示"],
+  },
+  "h2l-ranking": {
+    en: ["Tier data and images", "Vue component layout", "Responsive rows and image preview"],
+    zh: ["等级数据与图片", "Vue 组件布局", "响应式行与图片预览"],
+  },
+  "h2l-ranking-web": {
+    en: ["Image files or URLs", "Drag-and-drop board with h2l-ranking", "Tiers stored in the browser"],
+    zh: ["本地图片或网址", "基于 h2l-ranking 的拖拽面板", "在浏览器中保存分级结果"],
+  },
+  "btools-vue": {
+    en: ["Bilibili page actions", "Vue interface and extension listeners", "Shortcuts, cover access and link conversion"],
+    zh: ["哔哩哔哩页面操作", "Vue 界面与扩展监听器", "快捷菜单、封面查看与链接转换"],
+  },
+  "btools-vitesse": {
+    en: ["Bilibili page", "Content script and background process", "In-page extension controls"],
+    zh: ["哔哩哔哩页面", "内容脚本与后台进程", "页面内扩展控件"],
+  },
+  "harbor": {
+    en: ["Workspace manifests", "Dependency graph and release checks", "Ordered list of publishable crates"],
+    zh: ["工作区清单", "依赖图与发布预检", "按顺序排列的待发布包"],
+  },
+  "ontograph-cli": {
+    en: ["Entities and named relations", "Graph storage and traversal", "Search results and connected entities"],
+    zh: ["实体与命名关系", "图谱存储与遍历", "搜索结果与关联实体"],
+  },
+  "unplugin-build-stamp": {
+    en: ["Git revision, package version and build time", "Bundler plugin", "Build metadata embedded in the app"],
+    zh: ["Git 版本、包版本与构建时间", "构建插件", "嵌入应用的构建信息"],
+  },
+  "stagetty": {
+    en: ["Command output", "TTY stage renderer", "Progress title and rolling log lines"],
+    zh: ["命令输出", "终端阶段渲染器", "进度标题与滚动日志"],
+  },
+  "picgo-plugin-ftp-uploader": {
+    en: ["PicGo image and server profile", "FTP upload and path expansion", "Public image URL"],
+    zh: ["PicGo 图片与服务器配置", "FTP 上传与路径展开", "图片访问地址"],
+  },
+  "picgo-plugin-sftp-uploader": {
+    en: ["Image and SSH account", "SFTP transfer with path templates", "Link returned to PicGo"],
+    zh: ["图片与 SSH 账号", "按路径模板通过 SFTP 传输", "返回给 PicGo 的图片链接"],
+  },
+  "simple-sftp-uploader": {
+    en: ["Built assets and deployment settings", "Bundler hook and SFTP client", "Files on the remote server"],
+    zh: ["构建产物与部署配置", "构建钩子与 SFTP 客户端", "远端服务器文件"],
+  },
+  "charbi-font": {
+    en: ["Source files and font faces", "Character collection and subsetting", "Smaller font assets per weight"],
+    zh: ["源文件与字体", "字符收集与子集化", "各字重的精简字体文件"],
+  },
+  "yyds-lang": {
+    en: ["YYDS source", "Lexer, parser and semantic analysis", "Diagnostics and editor information"],
+    zh: ["YYDS 源码", "词法分析、语法解析与语义分析", "诊断与编辑器信息"],
+  },
+  "bigseek": {
+    en: ["Markdown or JSON documents", "Native tokenizer and index builder", "Portable search.idx file"],
+    zh: ["Markdown 或 JSON 文档", "原生分词与索引构建", "可分发的 search.idx 文件"],
+  },
+  "bigseek-js": {
+    en: ["Keywords and filters", "Search client and worker", "Ranked matches and engine status"],
+    zh: ["关键词与筛选条件", "搜索客户端与 Worker", "排序后的匹配项与引擎状态"],
+  },
+  "crate-plugin-kit": {
+    en: ["Crate and target platform", "Plugin installation and dynamic loading", "Native functions in the host"],
+    zh: ["包与目标平台", "安装插件并动态加载", "宿主中的原生函数"],
+  },
+  "npm-plugin-kit": {
+    en: ["Plugin package name", "npm installation and module loading", "Plugin exports for the host"],
+    zh: ["插件包名", "npm 安装与模块加载", "供宿主调用的插件导出"],
+  },
+  "fs-ctx": {
+    en: ["Process writes a value", "File persistence and change observation", "Reactive state in another process"],
+    zh: ["进程写入数据", "文件持久化与变更监听", "另一进程的响应式状态"],
+  },
+  "ext-kit": {
+    en: ["Extension pages and background worker", "Namespaced messaging and storage adapters", "Replies and synchronized values"],
+    zh: ["扩展页面与后台工作线程", "按命名空间通信与存储适配", "应答与同步后的值"],
+  },
+  "markdown-it-extra-link": {
+    en: ["Typed inline reference", "magic-mark parsing and type-specific formatting", "Rendered anchor"],
+    zh: ["类型化行内引用", "magic-mark 解析与按类型格式化", "渲染后的链接"],
+  },
+  "uno-colors": {
+    en: ["Named base colors", "Shade generation", "UnoCSS theme colors"],
+    zh: ["带名称的基础色", "生成色阶", "UnoCSS 主题颜色"],
+  },
+  "hexo-unocss": {
+    en: ["Hexo article markup", "UnoCSS integration during site generation", "CSS for article utilities"],
+    zh: ["Hexo 文章标记", "建站时集成 UnoCSS", "文章中使用的原子样式"],
+  },
+  "lodash-imports": {
+    en: ["Lodash API names", "Auto-import configuration and source transform", "Imports in the compiled module"],
+    zh: ["Lodash API 名称", "自动导入配置与源码转换", "编译模块中的导入语句"],
+  },
+  "matchinitx": {
+    en: ["Input text and extra arguments", "String and regular expression rules", "Structured results"],
+    zh: ["输入文本与附加参数", "字符串与正则规则", "结构化结果"],
+  },
+  "nano-pastel": {
+    en: ["Group keys and palette", "Alternating or hash-based color selection", "Color values keyed by group"],
+    zh: ["分组键与色板", "交替选色或哈希选色", "按分组键索引的颜色"],
+  },
+  "uni-routefinity": {
+    en: ["Navigation requests", "Logical history and native stack policy", "Page transition or fallback"],
+    zh: ["导航请求", "逻辑历史与原生栈策略", "页面跳转或回退"],
+  },
 }

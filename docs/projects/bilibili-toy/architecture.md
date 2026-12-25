@@ -1,42 +1,22 @@
 ---
-title: bilibili-toy architecture
-description: "Runtime boundaries, package roles, and design facts for bilibili-toy."
+title: "bilibili-toy — Architecture"
+description: "How bilibili-toy dispatches calls to the host, handles synchronous subscriptions and substitutes mock responses."
 project: bilibili-toy
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy architecture
+# bilibili-toy — Architecture
 
-The SDK keeps API request types and response models in a reusable package so creator tools do not duplicate protocol definitions.
+## Host calls and mocks
 
-## Boundary map
+A namespace method forwards the call to the corresponding method of `window.toy`. For example, `llm.chat` uses `llmChat`. Check `await toy.isSupport('llmChat')` first.
 
-~~~text
-typed creator API requests
-        │
-        ▼
-bilibili-toy: Bilibili Toy protocol types and SDK client
-        │
-        ▼
-typed creator API responses
-~~~
+After `toy.enableMock()`, methods with mock handlers can run locally. The default identity mock cannot issue a real token. The AI mock reports `no_credential` unless you provide a response through `llm.override('chat').mock(...)`. Host readiness and capability checks still require the host.
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+## Subscription lifetime
 
-## What to inspect
+`container.onChange`, `container.onClose`, `player.onChange` and `charge.onUnlockChange` return an unsubscribe function synchronously. Store that function and invoke it when the view unmounts. When migrating from older code, remove the `.then(...)` wrapper around `container.onChange`.
 
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/bilibili-toy/getting-started)
-- [FAQ](/projects/bilibili-toy/faq)
-- [Source repository](https://github.com/imba97/bilibili-toy)
+[Overview](/projects/bilibili-toy/) · [Getting started](/projects/bilibili-toy/getting-started) · [FAQ](/projects/bilibili-toy/faq) · [Source](https://github.com/imba97/bilibili-toy)

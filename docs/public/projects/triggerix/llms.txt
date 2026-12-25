@@ -1,16 +1,17 @@
-﻿# triggerix
-> A language-agnostic trigger schema for defining events, conditions, and actions.
+﻿# Triggerix
+> Triggerix defines, validates, edits and runs event-condition-action rules as data.
+> Triggerix 将事件、条件和动作组合成可校验、编辑和执行的规则。
 Canonical project page: https://projects.imba97.dev/projects/triggerix/
 GitHub: https://github.com/triggerix-collective/triggerix
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [triggerix — project overview](https://projects.imba97.dev/projects/triggerix/): A language-agnostic trigger schema for defining events, conditions, and actions.
-- [triggerix architecture](https://projects.imba97.dev/projects/triggerix/architecture/): Runtime boundaries, package roles, and design facts for triggerix.
-- [triggerix FAQ](https://projects.imba97.dev/projects/triggerix/faq/): Common questions about triggerix, its intended use, setup, runtime boundary, and source of truth.
-- [triggerix getting started](https://projects.imba97.dev/projects/triggerix/getting-started/): Install and run triggerix from its source repository, then verify the first local workflow.
+- [Triggerix — Overview](https://projects.imba97.dev/projects/triggerix/): Triggerix defines, validates, edits and runs event-condition-action rules as data.
+- [Triggerix — Architecture](https://projects.imba97.dev/projects/triggerix/architecture): Triggerix — @triggerix/schema builds definitions. The validator checks them before the runtime matches an event and evaluates conditions. The registry gives action names their implementations.
+- [Triggerix — FAQ](https://projects.imba97.dev/projects/triggerix/faq): Triggerix — Can I build a rule editor without executing actions?
+- [Triggerix — Getting started](https://projects.imba97.dev/projects/triggerix/getting-started): Triggerix — Run npm install triggerix in a consumer project. Define a button event with defineTrigger, register a log action on createRuntime() and emit the matching event.
 ## 中文文档
-- [triggerix — 项目总览](https://projects.imba97.dev/zh/projects/triggerix/): 用于定义事件、条件和动作的语言无关 trigger schema。
-- [triggerix 架构](https://projects.imba97.dev/zh/projects/triggerix/architecture/): triggerix 的运行边界、包职责和设计事实。
-- [triggerix FAQ](https://projects.imba97.dev/zh/projects/triggerix/faq/): 关于 triggerix 的用途、安装、运行边界和事实来源。
-- [triggerix 快速开始](https://projects.imba97.dev/zh/projects/triggerix/getting-started/): 从源仓库安装并运行 triggerix，完成第一次本地验证。
+- [Triggerix — 总览](https://projects.imba97.dev/zh/projects/triggerix/): Triggerix 将事件、条件和动作组合成可校验、编辑和执行的规则。
+- [Triggerix — 架构](https://projects.imba97.dev/zh/projects/triggerix/architecture): Triggerix — @triggerix/schema 构建规则，校验器检查规则结构。运行时匹配事件、判断条件，再通过注册表找到动作实现。
+- [Triggerix — 常见问题](https://projects.imba97.dev/zh/projects/triggerix/faq): Triggerix — 可以只编辑规则而不执行动作吗？
+- [Triggerix — 快速开始](https://projects.imba97.dev/zh/projects/triggerix/getting-started): Triggerix — 在应用中执行 npm install triggerix。用 defineTrigger 描述按钮事件，在 createRuntime() 创建的运行时上注册日志动作，再触发对应事件。

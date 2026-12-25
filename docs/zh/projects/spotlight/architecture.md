@@ -1,42 +1,30 @@
 ---
-title: spotlight 架构
-description: "spotlight 的运行边界、包职责和设计事实。"
+title: "Spotlight — 架构"
+description: "Spotlight — 遮罩压暗目标周围的屏幕，高亮区域允许点击穿透到下方应用。场景文件可以描述多个引导步骤。"
 project: spotlight
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# spotlight 架构
+# Spotlight — 架构
 
-The tool bridges an agent-produced region description and a visible desktop overlay, keeping screen annotation separate from the agent that generated it.
+遮罩压暗目标周围的屏幕，高亮区域允许点击穿透到下方应用。场景文件可以描述多个引导步骤。
 
-## 边界图
+## 数据流
 
 ~~~text
-agent-produced screen regions and labels
-        │
-        ▼
-spotlight: native desktop overlay renderer
-        │
-        ▼
-visible click targets on the user screen
+截图 ID 和矩形坐标
+  ↓
+原生遮罩与步骤控制
+  ↓
+带可点击目标的高亮提示
 ~~~
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+## 本地开发中，尚未发布
 
-## 应该检查什么？
+自定义 `buttons` 可指定标签、返回值和动作。原型通过 `status.last_action` 提供最近一次操作结果。
 
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
+[源码与说明](https://github.com/imba97/spotlight#readme)
 
-## 相关页面
-
-- [快速开始](/zh/projects/spotlight/getting-started)
-- [FAQ](/zh/projects/spotlight/faq)
-- [源仓库](https://github.com/imba97/spotlight)
+[总览](/zh/projects/spotlight/) · [快速开始](/zh/projects/spotlight/getting-started) · [常见问题](/zh/projects/spotlight/faq)

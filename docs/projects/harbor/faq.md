@@ -1,36 +1,22 @@
 ---
-title: harbor FAQ
-description: "Common questions about harbor, its intended use, setup, runtime boundary, and source of truth."
+title: "Harbor — FAQ"
+description: "Harbor — What happens after a partial release?"
 project: harbor
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# harbor FAQ
+# Harbor — FAQ
 
-## What is harbor?
+## What happens after a partial release?
 
-Release orchestration for Cargo workspaces: compute what publishes in what order, preflight a tag, and drive the registry.
+A retry treats versions already on the registry as complete. Check the plan and tag again before resuming.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/harbor/getting-started) to prepare the checkout, then run `cargo test --workspace`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/harbor#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/harbor), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/harbor/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/harbor)
-
-This FAQ describes only harbor; it does not merge assumptions from other projects.
+[Overview](/projects/harbor/) · [Getting started](/projects/harbor/getting-started) · [Architecture](/projects/harbor/architecture)

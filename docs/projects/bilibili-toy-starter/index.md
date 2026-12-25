@@ -1,45 +1,20 @@
 ---
-title: bilibili-toy-starter — project overview
-description: "A Vue 3 and Vite+ starter for building Bilibili Toy creator tools."
+title: "bilibili-toy-starter — Overview"
+description: "Build a Vue 3 Toy app with login, daily check-ins, cloud saves, a leaderboard and a tag-triggered review workflow."
 project: bilibili-toy-starter
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # bilibili-toy-starter
 
-<p class="lead"><strong>bilibili-toy-starter</strong> is a vue 3 and vite+ starter for building bilibili toy creator tools.</p>
+This Vue 3 and Vite starter demonstrates a complete Bilibili Toy workflow. A user logs in, checks in for the day and sees their cumulative count on the leaderboard.
 
-Maintainer: [imba97](/about).
+- Use local mock data for development and Toy preview links.
+- Use the platform SDK in the production Toy container.
+- Test with Vitest and check the source with ESLint and vue-tsc.
 
-## What is bilibili-toy-starter?
+[Starter 1.3.0](https://github.com/imba97/bilibili-toy-starter/tree/v1.3.0) uses the 0.2 series of [bilibili-toy](/projects/bilibili-toy/). Check the dependency before using methods introduced in SDK 0.3.0.
 
-A Vue 3 and Vite+ starter for building Bilibili Toy creator tools. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
-| --- | --- |
-| Project | bilibili-toy-starter |
-| Category | Platform starter |
-| Runtime | Vue 3 + Vite+ |
-| Repository | [GitHub](https://github.com/imba97/bilibili-toy-starter) |
-
-## What it covers
-
-- The project has a focused scope: a vue 3 and vite+ starter for building bilibili toy creator tools.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/imba97/bilibili-toy-starter#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
-
-## Continue with this project
-
-- [Getting started](/projects/bilibili-toy-starter/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/bilibili-toy-starter/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/bilibili-toy-starter/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/imba97/bilibili-toy-starter)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only bilibili-toy-starter.
+[Getting started](/projects/bilibili-toy-starter/getting-started) · [Architecture](/projects/bilibili-toy-starter/architecture) · [FAQ](/projects/bilibili-toy-starter/faq) · [Source](https://github.com/imba97/bilibili-toy-starter)

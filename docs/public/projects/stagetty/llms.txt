@@ -1,16 +1,17 @@
 ﻿# stagetty
 > A TTY stage renderer with rolling log output for CLI tools.
+> 在命令行中分阶段展示进度和滚动日志的终端渲染器。
 Canonical project page: https://projects.imba97.dev/projects/stagetty/
 GitHub: https://github.com/imba97/stagetty
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [stagetty — project overview](https://projects.imba97.dev/projects/stagetty/): A TTY stage renderer with rolling log output for CLI tools.
-- [stagetty architecture](https://projects.imba97.dev/projects/stagetty/architecture/): Runtime boundaries, package roles, and design facts for stagetty.
-- [stagetty FAQ](https://projects.imba97.dev/projects/stagetty/faq/): Common questions about stagetty, its intended use, setup, runtime boundary, and source of truth.
-- [stagetty getting started](https://projects.imba97.dev/projects/stagetty/getting-started/): Install and run stagetty from its source repository, then verify the first local workflow.
+- [stagetty — Overview](https://projects.imba97.dev/projects/stagetty/): A TTY stage renderer with rolling log output for CLI tools.
+- [stagetty — Architecture](https://projects.imba97.dev/projects/stagetty/architecture): stagetty — A command produces lines while the renderer updates a bounded terminal region. The caller supplies the work and chooses how to present each stage.
+- [stagetty — FAQ](https://projects.imba97.dev/projects/stagetty/faq): stagetty — Can I supply my own log source?
+- [stagetty — Getting started](https://projects.imba97.dev/projects/stagetty/getting-started): stagetty — Run pnpm add stagetty in a Node.js CLI project. Use runStageCommand to run a build with a stage title and a rolling view of its output.
 ## 中文文档
-- [stagetty — 项目总览](https://projects.imba97.dev/zh/projects/stagetty/): 为 CLI 工具提供滚动日志输出的 TTY stage renderer。
-- [stagetty 架构](https://projects.imba97.dev/zh/projects/stagetty/architecture/): stagetty 的运行边界、包职责和设计事实。
-- [stagetty FAQ](https://projects.imba97.dev/zh/projects/stagetty/faq/): 关于 stagetty 的用途、安装、运行边界和事实来源。
-- [stagetty 快速开始](https://projects.imba97.dev/zh/projects/stagetty/getting-started/): 从源仓库安装并运行 stagetty，完成第一次本地验证。
+- [stagetty — 总览](https://projects.imba97.dev/zh/projects/stagetty/): 在命令行中分阶段展示进度和滚动日志的终端渲染器。
+- [stagetty — 架构](https://projects.imba97.dev/zh/projects/stagetty/architecture): stagetty — 命令持续输出日志，渲染器更新终端中的有限区域。调用方提供任务并决定每个阶段的展示方式。
+- [stagetty — 常见问题](https://projects.imba97.dev/zh/projects/stagetty/faq): stagetty — 能接入已有的日志来源吗？
+- [stagetty — 快速开始](https://projects.imba97.dev/zh/projects/stagetty/getting-started): stagetty — 在 Node.js 命令行项目运行 pnpm add stagetty。用 runStageCommand 执行构建，并显示阶段标题和滚动日志。

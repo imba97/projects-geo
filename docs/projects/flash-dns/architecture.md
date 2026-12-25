@@ -1,42 +1,16 @@
 ---
-title: flash-dns architecture
-description: "Runtime boundaries, package roles, and design facts for flash-dns."
+title: "flash-dns Architecture"
+description: "How flash-dns resolves hostnames, checks ownership, and reconciles DNS through a provider adapter."
 project: flash-dns
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
-# flash-dns architecture
+# flash-dns Architecture
 
-The project owns hostname and DNS-facing behavior, keeping public naming concerns separate from the local tunnel client.
+The configuration layer resolves an explicit hostname or renders one from a template and a normalized project name. It validates the hostname against the DNS zone before the core compares the desired record with existing records.
 
-## Boundary map
+The core classifies a plan as `create`, `update`, `noop`, or `conflict`. Records carry an ownership marker. The Cloudflare adapter handles provider requests, and removal checks the record ID and its ownership and snapshot before deletion. The CLI and embedded core share these operations.
 
-~~~text
-tunnel hostnames and DNS configuration
-        │
-        ▼
-flash-dns: hostname and DNS management for the tunnel ecosystem
-        │
-        ▼
-resolvable names pointing at public tunnel endpoints
-~~~
-
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
-
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/flash-dns/getting-started)
-- [FAQ](/projects/flash-dns/faq)
-- [Source repository](https://github.com/flash-tunnel/flash-dns)
+[Overview](/projects/flash-dns/) · [Getting started](/projects/flash-dns/getting-started) · [FAQ](/projects/flash-dns/faq)

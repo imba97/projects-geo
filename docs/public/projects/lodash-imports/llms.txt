@@ -1,16 +1,17 @@
 ﻿# lodash-imports
 > Options for automatically importing Lodash APIs in an unplugin-auto-import setup.
+> 为 unplugin-auto-import 提供 Lodash 自动导入配置。
 Canonical project page: https://projects.imba97.dev/projects/lodash-imports/
 GitHub: https://github.com/imba97/lodash-imports
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [lodash-imports — project overview](https://projects.imba97.dev/projects/lodash-imports/): Options for automatically importing Lodash APIs in an unplugin-auto-import setup.
-- [lodash-imports architecture](https://projects.imba97.dev/projects/lodash-imports/architecture/): Runtime boundaries, package roles, and design facts for lodash-imports.
-- [lodash-imports FAQ](https://projects.imba97.dev/projects/lodash-imports/faq/): Common questions about lodash-imports, its intended use, setup, runtime boundary, and source of truth.
-- [lodash-imports getting started](https://projects.imba97.dev/projects/lodash-imports/getting-started/): Install and run lodash-imports from its source repository, then verify the first local workflow.
+- [lodash-imports — Overview](https://projects.imba97.dev/projects/lodash-imports/): Options for automatically importing Lodash APIs in an unplugin-auto-import setup.
+- [lodash-imports — Architecture](https://projects.imba97.dev/projects/lodash-imports/architecture): lodash-imports — The package supplies a mapping of identifiers to modules. The auto-import plugin uses it during the build to insert imports for referenced names.
+- [lodash-imports — FAQ](https://projects.imba97.dev/projects/lodash-imports/faq): lodash-imports — Why are the helper names still undefined?
+- [lodash-imports — Getting started](https://projects.imba97.dev/projects/lodash-imports/getting-started): lodash-imports — In a Vite project with unplugin-auto-import, install lodash-imports as a dev dependency and add LodashImports() to the imports array of AutoImport.
 ## 中文文档
-- [lodash-imports — 项目总览](https://projects.imba97.dev/zh/projects/lodash-imports/): 为 unplugin-auto-import 提供 Lodash 自动导入配置。
-- [lodash-imports 架构](https://projects.imba97.dev/zh/projects/lodash-imports/architecture/): lodash-imports 的运行边界、包职责和设计事实。
-- [lodash-imports FAQ](https://projects.imba97.dev/zh/projects/lodash-imports/faq/): 关于 lodash-imports 的用途、安装、运行边界和事实来源。
-- [lodash-imports 快速开始](https://projects.imba97.dev/zh/projects/lodash-imports/getting-started/): 从源仓库安装并运行 lodash-imports，完成第一次本地验证。
+- [lodash-imports — 总览](https://projects.imba97.dev/zh/projects/lodash-imports/): 为 unplugin-auto-import 提供 Lodash 自动导入配置。
+- [lodash-imports — 架构](https://projects.imba97.dev/zh/projects/lodash-imports/architecture): lodash-imports — 该包提供标识符到模块的映射，自动导入插件在构建时据此为使用到的名称插入导入语句。
+- [lodash-imports — 常见问题](https://projects.imba97.dev/zh/projects/lodash-imports/faq): lodash-imports — 为什么函数名仍然未定义？
+- [lodash-imports — 快速开始](https://projects.imba97.dev/zh/projects/lodash-imports/getting-started): lodash-imports — 在已有 unplugin-auto-import 的 Vite 项目中安装开发依赖 lodash-imports，将 LodashImports() 加入 AutoImport 的 imports 数组。

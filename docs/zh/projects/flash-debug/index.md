@@ -1,45 +1,20 @@
 ---
-title: Flash Debug — 项目总览
-description: "用于发送、查看和分析运行时事件的调试 SDK 与 Inspector 生态。"
+title: "Flash Debug"
+description: "在本地 Inspector 实时查看手机、Flutter 应用和服务端日志。"
 project: flash-debug
 type: project
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # Flash Debug
 
-<p class="lead"><strong>Flash Debug</strong> 是用于发送、查看和分析运行时事件的调试 SDK 与 Inspector 生态。</p>
+Flash Debug 把设备、应用和服务端的日志集中到一个浏览器 Inspector 中。CLI 在电脑上启动 Nitro 服务。你可以直接在本地查看，也可以通过 [flash-nexus](/zh/projects/flash-nexus/) 获取 HTTPS 地址，让远程设备上报日志。
 
-维护者：[imba97](/zh/about)。
+- 用 ADB 采集 Android 的 logcat，用 HDC 采集 HarmonyOS 的 HiLog。
+- 应用代码可通过 `@flash-debug/logger` 或 [Flutter SDK](/zh/projects/flash-debug-flutter-sdk/) 发送结构化事件。Nitro 应用可接入 [nitro-flash-debug](/zh/projects/nitro-flash-debug/)。
+- Inspector 支持实时搜索与筛选、查看结构化详情，以及复制和粘贴日志原始 JSON。
 
-## Flash Debug 是什么？
+[GitHub 源码](https://github.com/flash-debug-js/flash-debug) · [npm CLI](https://www.npmjs.com/package/flash-debug)
 
-用于发送、查看和分析运行时事件的调试 SDK 与 Inspector 生态。 本页只介绍这个项目本身，记录它的身份、用途、运行边界和后续页面。
-
-## 身份信息
-
-| 事实 | 值 |
-| --- | --- |
-| 项目 | Flash Debug |
-| 方向 | Debugging SDK |
-| 运行环境 | TypeScript |
-| 仓库 | [GitHub](https://github.com/flash-debug-js/flash-debug) |
-
-## 项目范围
-
-- 项目有明确边界：用于发送、查看和分析运行时事件的调试 SDK 与 Inspector 生态。
-- 具体版本、命令和发布行为以 [仓库 README](https://github.com/flash-debug-js/flash-debug#readme)、源码、测试和 release 信息为准。
-- 这个页面可以单独用于理解和引用，不依赖其他项目的说明。
-
-## 继续阅读这个项目
-
-- [快速开始](/zh/projects/flash-debug/getting-started) — 克隆、安装并完成第一次本地验证。
-- [架构](/zh/projects/flash-debug/architecture) — 了解运行边界和包职责。
-- [FAQ](/zh/projects/flash-debug/faq) — 查看常见问题和范围说明。
-
-## 来源与边界
-
-- [GitHub 仓库](https://github.com/flash-debug-js/flash-debug)
-
-版本相关的安装命令以仓库为准。本页只描述 Flash Debug。
+[快速开始](/zh/projects/flash-debug/getting-started) · [架构](/zh/projects/flash-debug/architecture) · [FAQ](/zh/projects/flash-debug/faq)

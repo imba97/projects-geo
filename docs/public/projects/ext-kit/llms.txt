@@ -1,16 +1,17 @@
 ﻿# ext-kit
 > Shared building blocks for Manifest V3 browser extension projects.
+> 面向 Manifest V3 浏览器扩展项目的共享基础组件。
 Canonical project page: https://projects.imba97.dev/projects/ext-kit/
 GitHub: https://github.com/imba97/ext-kit
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [ext-kit — project overview](https://projects.imba97.dev/projects/ext-kit/): Shared building blocks for Manifest V3 browser extension projects.
-- [ext-kit architecture](https://projects.imba97.dev/projects/ext-kit/architecture/): Runtime boundaries, package roles, and design facts for ext-kit.
-- [ext-kit FAQ](https://projects.imba97.dev/projects/ext-kit/faq/): Common questions about ext-kit, its intended use, setup, runtime boundary, and source of truth.
-- [ext-kit getting started](https://projects.imba97.dev/projects/ext-kit/getting-started/): Install and run ext-kit from its source repository, then verify the first local workflow.
+- [ext-kit — Overview](https://projects.imba97.dev/projects/ext-kit/): Shared building blocks for Manifest V3 browser extension projects.
+- [ext-kit — Architecture](https://projects.imba97.dev/projects/ext-kit/architecture): ext-kit — Messaging connects the extension pages and background worker. Storage exposes a Vue ref over a local browser storage backend and propagates changes across contexts.
+- [ext-kit — FAQ](https://projects.imba97.dev/projects/ext-kit/faq): ext-kit — Can I choose IndexedDB for storage?
+- [ext-kit — Getting started](https://projects.imba97.dev/projects/ext-kit/getting-started): ext-kit — Install @ext-kit/messaging for request and reply handling or @ext-kit/storage for reactive state. Start with defineMessaging({ namespace: 'my-ext' }) on both sides.
 ## 中文文档
-- [ext-kit — 项目总览](https://projects.imba97.dev/zh/projects/ext-kit/): 面向 Manifest V3 浏览器扩展项目的共享基础组件。
-- [ext-kit 架构](https://projects.imba97.dev/zh/projects/ext-kit/architecture/): ext-kit 的运行边界、包职责和设计事实。
-- [ext-kit FAQ](https://projects.imba97.dev/zh/projects/ext-kit/faq/): 关于 ext-kit 的用途、安装、运行边界和事实来源。
-- [ext-kit 快速开始](https://projects.imba97.dev/zh/projects/ext-kit/getting-started/): 从源仓库安装并运行 ext-kit，完成第一次本地验证。
+- [ext-kit — 总览](https://projects.imba97.dev/zh/projects/ext-kit/): 面向 Manifest V3 浏览器扩展项目的共享基础组件。
+- [ext-kit — 架构](https://projects.imba97.dev/zh/projects/ext-kit/architecture): ext-kit — 消息模块连接扩展页面与后台工作线程。存储模块通过 Vue ref 暴露浏览器本地数据并在多个上下文中同步变化。
+- [ext-kit — 常见问题](https://projects.imba97.dev/zh/projects/ext-kit/faq): ext-kit — 存储可以选择 IndexedDB 吗？
+- [ext-kit — 快速开始](https://projects.imba97.dev/zh/projects/ext-kit/getting-started): ext-kit — 用 @ext-kit/messaging 处理请求和应答，用 @ext-kit/storage 管理响应式状态。通信两端可先调用 defineMessaging({ namespace: 'my-ext' })。

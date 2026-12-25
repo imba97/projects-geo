@@ -1,44 +1,21 @@
 ---
-title: qmd-server 快速开始
-description: "从源仓库安装并运行 qmd-server，完成第一次本地验证。"
+title: "qmd-server — 快速开始"
+description: "在已有的本地 qmd-server 实例上检查服务响应和关键词查询。"
 project: qmd-server
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# qmd-server 快速开始
+# qmd-server — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+以下步骤要求已有本地实例，并已配置 qmd 可执行文件和索引。当前没有可核验的公开克隆步骤。默认端口为 3000。
 
 ~~~bash
-git clone https://github.com/imba97/qmd-server.git
-cd qmd-server
+curl "http://127.0.0.1:3000/health"
+curl "http://127.0.0.1:3000/simple?q=example&limit=5"
 ~~~
 
-## 2. 安装或构建运行环境
+将示例词替换为索引中存在的关键词。健康检查有响应仅说明 HTTP 服务可访问，还需执行查询以验证 qmd 进程。
 
-Clone the repository, install dependencies, and inspect the server entrypoint and environment variables before starting it.
-
-~~~bash
-pnpm install
-~~~
-
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
-
-## 3. 本地验证
-
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
-
-## 继续阅读
-
-- [项目总览](/zh/projects/qmd-server/)
-- [架构](/zh/projects/qmd-server/architecture)
-- [FAQ](/zh/projects/qmd-server/faq)
-
-[GitHub 仓库](https://github.com/imba97/qmd-server) 是版本相关安装说明的来源。
+[总览](/zh/projects/qmd-server/) · [架构](/zh/projects/qmd-server/architecture) · [常见问题](/zh/projects/qmd-server/faq)

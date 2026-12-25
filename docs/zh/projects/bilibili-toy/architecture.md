@@ -1,42 +1,22 @@
 ---
-title: bilibili-toy 架构
-description: "bilibili-toy 的运行边界、包职责和设计事实。"
+title: "bilibili-toy — 架构"
+description: "bilibili-toy 如何转发宿主调用、处理同步订阅和替换模拟响应。"
 project: bilibili-toy
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bilibili-toy 架构
+# bilibili-toy — 架构
 
-The SDK keeps API request types and response models in a reusable package so creator tools do not duplicate protocol definitions.
+## 宿主调用与模拟
 
-## 边界图
+命名空间方法将调用转发给 `window.toy` 对应的方法。例如 `llm.chat` 对应 `llmChat`，调用前先通过 `await toy.isSupport('llmChat')` 检查支持情况。
 
-~~~text
-typed creator API requests
-        │
-        ▼
-bilibili-toy: Bilibili Toy protocol types and SDK client
-        │
-        ▼
-typed creator API responses
-~~~
+启用 `toy.enableMock()` 后，有模拟处理器的方法可以在本地运行。默认身份模拟无法签发真实令牌。AI 模拟默认返回 `no_credential` 错误，可通过 `llm.override('chat').mock(...)` 提供测试响应。宿主就绪与能力探测仍依赖实际宿主。
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+## 订阅生命周期
 
-## 应该检查什么？
+`container.onChange`、`container.onClose`、`player.onChange` 和 `charge.onUnlockChange` 都同步返回取消函数。保存该函数，在界面卸载时调用。迁移旧代码时，去掉 `container.onChange` 外层的 `.then(...)`。
 
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/bilibili-toy/getting-started)
-- [FAQ](/zh/projects/bilibili-toy/faq)
-- [源仓库](https://github.com/imba97/bilibili-toy)
+[总览](/zh/projects/bilibili-toy/) · [快速开始](/zh/projects/bilibili-toy/getting-started) · [常见问题](/zh/projects/bilibili-toy/faq) · [源码](https://github.com/imba97/bilibili-toy)

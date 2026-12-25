@@ -1,45 +1,25 @@
 ---
-title: uno-colors — project overview
+title: "uno-colors — Overview"
 description: "A generator for UnoCSS color gradients."
 project: uno-colors
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # uno-colors
 
-<p class="lead"><strong>uno-colors</strong> is a generator for unocss color gradients.</p>
+A generator for UnoCSS color gradients.
 
-Maintainer: [imba97](/about).
-
-## What is uno-colors?
-
-A generator for UnoCSS color gradients. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | uno-colors |
-| Category | CSS tooling |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/imba97/uno-colors) |
+| Stack | TypeScript |
+| Input | Named base colors |
+| Output | UnoCSS theme colors |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[Where should I change a brand color?](/projects/uno-colors/faq)
 
-- The project has a focused scope: a generator for unocss color gradients.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/imba97/uno-colors#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/imba97/uno-colors#readme)
 
-## Continue with this project
-
-- [Getting started](/projects/uno-colors/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/uno-colors/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/uno-colors/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/imba97/uno-colors)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only uno-colors.
+[Getting started](/projects/uno-colors/getting-started) · [Architecture](/projects/uno-colors/architecture) · [FAQ](/projects/uno-colors/faq)

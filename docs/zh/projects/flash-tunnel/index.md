@@ -1,47 +1,18 @@
 ---
-title: flash-tunnel — 项目总览
-description: "用于把本地服务暴露为公网预览地址的开发者工具。"
+title: "flash-tunnel"
+description: "通过 Cloudflare Tunnel 将公网流量转发到本地服务的 CLI 与 SDK。"
 project: flash-tunnel
 type: project
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-tunnel
 
-<p class="lead"><strong>flash-tunnel</strong> 是用于把本地服务暴露为公网预览地址的开发者工具。</p>
+`flash-tunnel` 通过 Cloudflare Tunnel 将本地服务暴露到公网。CLI 与 SDK 可以连接已运行的本地服务、获取临时 `trycloudflare.com` 地址，或使用已配置 DNS 的主机名运行命名隧道。
 
-维护者：[imba97](/zh/about)。
+它负责隧道和 `cloudflared` 的生命周期。[flash-dns](/zh/projects/flash-dns/) 负责 DNS 记录，[flash-nexus](/zh/projects/flash-nexus/) 可以将两者组合成一个预览会话。
 
-## flash-tunnel 是什么？
+[GitHub 源码](https://github.com/flash-nexus/flash-tunnel) · [npm CLI](https://www.npmjs.com/package/flash-tunnel) · [文档站](/zh/projects/flash-tunnel-docs/)
 
-用于把本地服务暴露为公网预览地址的开发者工具。 本页只介绍这个项目本身，记录它的身份、用途、运行边界和后续页面。
-已确认的文档入口： [https://flash-tunnel.imba97.dev](https://flash-tunnel.imba97.dev)。
-
-## 身份信息
-
-| 事实 | 值 |
-| --- | --- |
-| 项目 | flash-tunnel |
-| 方向 | Developer networking |
-| 运行环境 | TypeScript |
-| 仓库 | [GitHub](https://github.com/flash-tunnel/flash-tunnel) |
-
-## 项目范围
-
-- 项目有明确边界：用于把本地服务暴露为公网预览地址的开发者工具。
-- 具体版本、命令和发布行为以 [仓库 README](https://github.com/flash-tunnel/flash-tunnel#readme)、源码、测试和 release 信息为准。
-- 这个页面可以单独用于理解和引用，不依赖其他项目的说明。
-
-## 继续阅读这个项目
-
-- [快速开始](/zh/projects/flash-tunnel/getting-started) — 克隆、安装并完成第一次本地验证。
-- [架构](/zh/projects/flash-tunnel/architecture) — 了解运行边界和包职责。
-- [FAQ](/zh/projects/flash-tunnel/faq) — 查看常见问题和范围说明。
-
-## 来源与边界
-
-- [GitHub 仓库](https://github.com/flash-tunnel/flash-tunnel)
-- [文档入口](https://flash-tunnel.imba97.dev)
-
-版本相关的安装命令以仓库为准。本页只描述 flash-tunnel。
+[快速开始](/zh/projects/flash-tunnel/getting-started) · [架构](/zh/projects/flash-tunnel/architecture) · [FAQ](/zh/projects/flash-tunnel/faq)

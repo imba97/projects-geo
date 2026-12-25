@@ -1,44 +1,32 @@
 ---
-title: flash-dns 快速开始
-description: "从源仓库安装并运行 flash-dns，完成第一次本地验证。"
+title: "flash-dns 快速开始"
+description: "使用 Cloudflare 为项目预览、创建或更新 DNS 记录。"
 project: flash-dns
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # flash-dns 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
+使用 Node.js 22.14 或以上版本，设置具有目标 zone 权限的 `CLOUDFLARE_API_TOKEN`。在项目目录保存 `flash-dns.config.json`：
 
-## 1. 克隆仓库
-
-~~~bash
-git clone https://github.com/flash-tunnel/flash-dns.git
-cd flash-dns
+~~~json
+{
+  "zone": "example.com",
+  "project": { "name": "my-app", "id": "ci:my-app" },
+  "naming": { "template": "{project}.preview.example.com" },
+  "record": { "type": "A", "content": "192.0.2.1" }
+}
 ~~~
 
-## 2. 安装或构建运行环境
-
-Clone the repository, install dependencies, and follow the root README for provider and environment requirements.
+将示例域名、主机名模板与文档示例 IP 替换为实际值，同时保持 `project.id` 稳定。
 
 ~~~bash
-pnpm install
+npx flash-dns plan
+npx flash-dns ensure
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+`plan` 只读取 DNS 并展示计划。`ensure` 可以创建记录，也可以更新归调用方所有的记录。还可以使用 `npx flash-dns init` 生成初始配置。
 
-## 3. 本地验证
-
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
-
-## 继续阅读
-
-- [项目总览](/zh/projects/flash-dns/)
-- [架构](/zh/projects/flash-dns/architecture)
-- [FAQ](/zh/projects/flash-dns/faq)
-
-[GitHub 仓库](https://github.com/flash-tunnel/flash-dns) 是版本相关安装说明的来源。
+[总览](/zh/projects/flash-dns/) · [架构](/zh/projects/flash-dns/architecture) · [FAQ](/zh/projects/flash-dns/faq)

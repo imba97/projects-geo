@@ -1,16 +1,17 @@
 ﻿# bigseek-js
-> A browser client for Bigseek indexes with a CJK bigram tokenizer and optional MiniSearch fallback.
+> The bigseek npm package queries Bigseek indexes in the browser using WebAssembly, with an optional MiniSearch fallback.
+> 浏览器端的 bigseek npm 包通过 WebAssembly 查询 Bigseek 索引，可选用 MiniSearch 回退。
 Canonical project page: https://projects.imba97.dev/projects/bigseek-js/
 GitHub: https://github.com/imba97/bigseek-js
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [bigseek-js — project overview](https://projects.imba97.dev/projects/bigseek-js/): A browser client for Bigseek indexes with a CJK bigram tokenizer and optional MiniSearch fallback.
-- [bigseek-js architecture](https://projects.imba97.dev/projects/bigseek-js/architecture/): Runtime boundaries, package roles, and design facts for bigseek-js.
-- [bigseek-js FAQ](https://projects.imba97.dev/projects/bigseek-js/faq/): Common questions about bigseek-js, its intended use, setup, runtime boundary, and source of truth.
-- [bigseek-js getting started](https://projects.imba97.dev/projects/bigseek-js/getting-started/): Install and run bigseek-js from its source repository, then verify the first local workflow.
+- [bigseek-js — Overview](https://projects.imba97.dev/projects/bigseek-js/): The bigseek npm package queries Bigseek indexes in the browser using WebAssembly, with an optional MiniSearch fallback.
+- [bigseek-js — Architecture](https://projects.imba97.dev/projects/bigseek-js/architecture): bigseek-js — The client loads a binary index built by Bigseek. Subscriptions expose readiness, the active engine and errors so the search UI can respond to loading failures.
+- [bigseek-js — FAQ](https://projects.imba97.dev/projects/bigseek-js/faq): bigseek-js — What if the Wasm files are missing?
+- [bigseek-js — Getting started](https://projects.imba97.dev/projects/bigseek-js/getting-started): bigseek-js — Run pnpm add bigseek in the web app. Configure serveSearch in a worker with the JavaScript glue, Wasm and index URLs. Query it from the page with createSearchClient.
 ## 中文文档
-- [bigseek-js — 项目总览](https://projects.imba97.dev/zh/projects/bigseek-js/): Bigseek 索引的浏览器客户端，提供 CJK bigram 分词和可选 MiniSearch fallback。
-- [bigseek-js 架构](https://projects.imba97.dev/zh/projects/bigseek-js/architecture/): bigseek-js 的运行边界、包职责和设计事实。
-- [bigseek-js FAQ](https://projects.imba97.dev/zh/projects/bigseek-js/faq/): 关于 bigseek-js 的用途、安装、运行边界和事实来源。
-- [bigseek-js 快速开始](https://projects.imba97.dev/zh/projects/bigseek-js/getting-started/): 从源仓库安装并运行 bigseek-js，完成第一次本地验证。
+- [bigseek-js — 总览](https://projects.imba97.dev/zh/projects/bigseek-js/): 浏览器端的 bigseek npm 包通过 WebAssembly 查询 Bigseek 索引，可选用 MiniSearch 回退。
+- [bigseek-js — 架构](https://projects.imba97.dev/zh/projects/bigseek-js/architecture): bigseek-js — 客户端加载 Bigseek 生成的二进制索引。界面可订阅就绪状态、当前引擎和错误，并在加载失败时提示用户。
+- [bigseek-js — 常见问题](https://projects.imba97.dev/zh/projects/bigseek-js/faq): bigseek-js — Wasm 文件缺失时怎么办？
+- [bigseek-js — 快速开始](https://projects.imba97.dev/zh/projects/bigseek-js/getting-started): bigseek-js — 在应用中执行 pnpm add bigseek。在 Worker 里为 serveSearch 配置加载脚本、Wasm 和索引地址，在页面中用 createSearchClient 查询。

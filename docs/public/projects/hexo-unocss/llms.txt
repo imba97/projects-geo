@@ -1,16 +1,17 @@
 ﻿# hexo-unocss
 > UnoCSS support for writing Hexo articles with utility classes.
+> 让 Hexo 文章可以使用 UnoCSS 工具类。
 Canonical project page: https://projects.imba97.dev/projects/hexo-unocss/
 GitHub: https://github.com/imba97/hexo-unocss
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [hexo-unocss — project overview](https://projects.imba97.dev/projects/hexo-unocss/): UnoCSS support for writing Hexo articles with utility classes.
-- [hexo-unocss architecture](https://projects.imba97.dev/projects/hexo-unocss/architecture/): Runtime boundaries, package roles, and design facts for hexo-unocss.
-- [hexo-unocss FAQ](https://projects.imba97.dev/projects/hexo-unocss/faq/): Common questions about hexo-unocss, its intended use, setup, runtime boundary, and source of truth.
-- [hexo-unocss getting started](https://projects.imba97.dev/projects/hexo-unocss/getting-started/): Install and run hexo-unocss from its source repository, then verify the first local workflow.
+- [hexo-unocss — Overview](https://projects.imba97.dev/projects/hexo-unocss/): UnoCSS support for writing Hexo articles with utility classes.
+- [hexo-unocss — Architecture](https://projects.imba97.dev/projects/hexo-unocss/architecture): hexo-unocss — The plugin connects Hexo’s rendering lifecycle to UnoCSS. Utility classes found in article markup determine which styles are needed.
+- [hexo-unocss — FAQ](https://projects.imba97.dev/projects/hexo-unocss/faq): hexo-unocss — Are icons included with the plugin?
+- [hexo-unocss — Getting started](https://projects.imba97.dev/projects/hexo-unocss/getting-started): hexo-unocss — Run pnpm add hexo-unocss unocss in a Hexo site. Configure the unocss section, add a utility class to an article and inspect the generated page.
 ## 中文文档
-- [hexo-unocss — 项目总览](https://projects.imba97.dev/zh/projects/hexo-unocss/): 让 Hexo 文章可以使用 UnoCSS 工具类。
-- [hexo-unocss 架构](https://projects.imba97.dev/zh/projects/hexo-unocss/architecture/): hexo-unocss 的运行边界、包职责和设计事实。
-- [hexo-unocss FAQ](https://projects.imba97.dev/zh/projects/hexo-unocss/faq/): 关于 hexo-unocss 的用途、安装、运行边界和事实来源。
-- [hexo-unocss 快速开始](https://projects.imba97.dev/zh/projects/hexo-unocss/getting-started/): 从源仓库安装并运行 hexo-unocss，完成第一次本地验证。
+- [hexo-unocss — 总览](https://projects.imba97.dev/zh/projects/hexo-unocss/): 让 Hexo 文章可以使用 UnoCSS 工具类。
+- [hexo-unocss — 架构](https://projects.imba97.dev/zh/projects/hexo-unocss/architecture): hexo-unocss — 插件把 Hexo 的渲染流程与 UnoCSS 连接起来，根据文章标记中使用的类名生成对应样式。
+- [hexo-unocss — 常见问题](https://projects.imba97.dev/zh/projects/hexo-unocss/faq): hexo-unocss — 插件自带图标数据吗？
+- [hexo-unocss — 快速开始](https://projects.imba97.dev/zh/projects/hexo-unocss/getting-started): hexo-unocss — 在 Hexo 站点运行 pnpm add hexo-unocss unocss，设置 unocss 配置项，在一篇文章中添加原子类并检查生成页面。

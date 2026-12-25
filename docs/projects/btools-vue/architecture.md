@@ -1,42 +1,26 @@
 ---
-title: Btools-vue architecture
-description: "Runtime boundaries, package roles, and design facts for Btools-vue."
+title: "Btools-vue — Architecture"
+description: "Btools-vue — The webpack scripts choose a browser target before packaging. Browser listeners connect site actions with the Vue interface."
 project: btools-vue
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Btools-vue architecture
+# Btools-vue — Architecture
 
-The extension separates browser integration from Vue UI components so site-specific actions can evolve without coupling all screens together.
+The webpack scripts choose a browser target before packaging. Browser listeners connect site actions with the Vue interface.
 
-## Boundary map
+## Data flow
 
 ~~~text
-browser pages and extension events
-        │
-        ▼
-Btools-vue: Vue UI plus browser integration layers
-        │
-        ▼
-Btools enhancement actions in the browser
+Bilibili page actions
+  ↓
+Vue interface and extension listeners
+  ↓
+Shortcuts, cover access and link conversion
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/Btools-vue#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/btools-vue/getting-started)
-- [FAQ](/projects/btools-vue/faq)
-- [Source repository](https://github.com/imba97/Btools-vue)
+[Overview](/projects/btools-vue/) · [Getting started](/projects/btools-vue/getting-started) · [FAQ](/projects/btools-vue/faq)

@@ -1,16 +1,17 @@
 ﻿# fs-ctx
-> A reactive file-system context library for seamless cross-process data sharing.
+> A Node.js library for sharing reactive state across processes through files.
+> 用于跨进程共享数据的响应式文件系统上下文库。
 Canonical project page: https://projects.imba97.dev/projects/fs-ctx/
 GitHub: https://github.com/imba97/fs-ctx
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [fs-ctx — project overview](https://projects.imba97.dev/projects/fs-ctx/): A reactive file-system context library for seamless cross-process data sharing.
-- [fs-ctx architecture](https://projects.imba97.dev/projects/fs-ctx/architecture/): Runtime boundaries, package roles, and design facts for fs-ctx.
-- [fs-ctx FAQ](https://projects.imba97.dev/projects/fs-ctx/faq/): Common questions about fs-ctx, its intended use, setup, runtime boundary, and source of truth.
-- [fs-ctx getting started](https://projects.imba97.dev/projects/fs-ctx/getting-started/): Install and run fs-ctx from its source repository, then verify the first local workflow.
+- [fs-ctx — Overview](https://projects.imba97.dev/projects/fs-ctx/): A Node.js library for sharing reactive state across processes through files.
+- [fs-ctx — Architecture](https://projects.imba97.dev/projects/fs-ctx/architecture): fs-ctx — Both processes resolve a context name to shared file-backed state. Changes flow in either direction when both sides observe the same context.
+- [fs-ctx — FAQ](https://projects.imba97.dev/projects/fs-ctx/faq): fs-ctx — Why is the first read empty?
+- [fs-ctx — Getting started](https://projects.imba97.dev/projects/fs-ctx/getting-started): fs-ctx — Install fs-ctx in two Node.js programs. In one, set ctx.value.count on a file context. In the other, call createFileContext with the same name and await ctx.ready().
 ## 中文文档
-- [fs-ctx — 项目总览](https://projects.imba97.dev/zh/projects/fs-ctx/): 用于跨进程共享数据的响应式文件系统上下文库。
-- [fs-ctx 架构](https://projects.imba97.dev/zh/projects/fs-ctx/architecture/): fs-ctx 的运行边界、包职责和设计事实。
-- [fs-ctx FAQ](https://projects.imba97.dev/zh/projects/fs-ctx/faq/): 关于 fs-ctx 的用途、安装、运行边界和事实来源。
-- [fs-ctx 快速开始](https://projects.imba97.dev/zh/projects/fs-ctx/getting-started/): 从源仓库安装并运行 fs-ctx，完成第一次本地验证。
+- [fs-ctx — 总览](https://projects.imba97.dev/zh/projects/fs-ctx/): 用于跨进程共享数据的响应式文件系统上下文库。
+- [fs-ctx — 架构](https://projects.imba97.dev/zh/projects/fs-ctx/architecture): fs-ctx — 两个进程通过上下文名称定位同一份文件状态。双方观察同一上下文时，任意一端的更改都可以同步给另一端。
+- [fs-ctx — 常见问题](https://projects.imba97.dev/zh/projects/fs-ctx/faq): fs-ctx — 为什么第一次读取为空？
+- [fs-ctx — 快速开始](https://projects.imba97.dev/zh/projects/fs-ctx/getting-started): fs-ctx — 在两个 Node.js 程序中安装 fs-ctx。在一端修改文件上下文的 ctx.value.count，另一端用相同名称调用 createFileContext 并等待 ctx.ready()。

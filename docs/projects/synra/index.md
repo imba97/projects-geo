@@ -1,45 +1,25 @@
 ---
-title: Synra — project overview
-description: "A Synra application and AI platform repository with a web-facing product surface."
+title: "Synra — Overview"
+description: "Synra shares a Vue frontend and plugin host across web, Electron and mobile applications."
 project: synra
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # Synra
 
-<p class="lead"><strong>Synra</strong> is a synra application and ai platform repository with a web-facing product surface.</p>
+Synra shares a Vue frontend and plugin host across web, Electron and mobile applications.
 
-Maintainer: [imba97](/about).
-
-## What is Synra?
-
-A Synra application and AI platform repository with a web-facing product surface. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | Synra |
-| Category | AI application platform |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/synra-app/synra) |
+| Stack | TypeScript |
+| Input | User opens a feature |
+| Output | Web, Electron or mobile view |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[How do I start a mobile target?](/projects/synra/faq)
 
-- The project has a focused scope: a synra application and ai platform repository with a web-facing product surface.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/synra-app/synra#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/synra-app/synra#readme)
 
-## Continue with this project
-
-- [Getting started](/projects/synra/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/synra/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/synra/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/synra-app/synra)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only Synra.
+[Getting started](/projects/synra/getting-started) · [Architecture](/projects/synra/architecture) · [FAQ](/projects/synra/faq)

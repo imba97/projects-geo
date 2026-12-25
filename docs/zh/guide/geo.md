@@ -35,6 +35,12 @@ lang: zh-CN
 
 CI 中可以执行 `pnpm check:geo`，校验现有 `summary.json` 和 `llms.txt` 是否覆盖所有源页面，且不会改写生成文件。
 
-## 新增项目的内容约定
+## 新增项目
 
-中英文各增加项目总览、快速开始、架构、参考手册、约束/安全、故障排查和 FAQ；如果源仓库有足够事实，再增加项目自己的设计决策、集成或运维页面。每页首段直接回答一个主要问题，给出稳定 canonical 路由，并链接到源仓库。完成后执行 `pnpm generate:geo` 与 `pnpm build`。
+在 `scripts/projects/` 中登记项目。中英文都提供总览、快速开始、架构与常见问题。需要时再增加参考手册和故障排查等页面。
+
+- 手写文档项目使用 `authored: true`，页面生成器会保留现有 Markdown。
+- 模板项目提供双语示例、问答、源码运行命令和双语数据流。
+- 本地实验功能标明尚未发布。无法公开检出源码的项目使用 `localOnly: true`，索引状态为 `local-prototype`。
+
+依次运行 `pnpm generate:project-pages`、`pnpm generate:geo`、`pnpm check:geo` 和 `pnpm build`。只有目录首页地址以斜杠结尾。规范链接、语言版本、机器索引和站点地图共用同一套路径规则。

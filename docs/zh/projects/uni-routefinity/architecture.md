@@ -1,42 +1,26 @@
 ---
-title: uni-routefinity 架构
-description: "uni-routefinity 的运行边界、包职责和设计事实。"
+title: "uni-routefinity — 架构"
+description: "uni-routefinity — 路由器在有限的原生页面栈之外记录逻辑路径。当原生栈无法完整表示访问过程时，路由器可根据历史选择回退路径。"
 project: uni-routefinity
 type: architecture
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# uni-routefinity 架构
+# uni-routefinity — 架构
 
-The router separates logical navigation history from the finite number of pages retained by the runtime.
+路由器在有限的原生页面栈之外记录逻辑路径。当原生栈无法完整表示访问过程时，路由器可根据历史选择回退路径。
 
-## 边界图
+## 数据流
 
 ~~~text
-uni-app navigation intents
-        │
-        ▼
-uni-routefinity: logical history and bounded page-stack router
-        │
-        ▼
-runtime page transitions with preserved history
+导航请求
+  ↓
+逻辑历史与原生栈策略
+  ↓
+页面跳转或回退
 ~~~
 
-具体模块名和包图以当前仓库版本为准。先从 README 和源码入口开始，再沿 import 进入实现边界。
+[源码与说明](https://github.com/imba97/uni-routefinity#readme)
 
-## 应该检查什么？
-
-| 区域 | 问题 |
-| --- | --- |
-| 入口 | 哪个命令、包、应用或 API 启动项目？ |
-| 数据边界 | 哪些输入进入项目，哪些输出离开项目？ |
-| 运行边界 | 哪些工作发生在浏览器、CLI、本机进程或服务中？ |
-| 失败边界 | 哪些错误返回调用方，哪些会重试或记录？ |
-| 发布边界 | 哪些产物会构建、发布或交给后续流程？ |
-
-## 相关页面
-
-- [快速开始](/zh/projects/uni-routefinity/getting-started)
-- [FAQ](/zh/projects/uni-routefinity/faq)
-- [源仓库](https://github.com/imba97/uni-routefinity)
+[总览](/zh/projects/uni-routefinity/) · [快速开始](/zh/projects/uni-routefinity/getting-started) · [常见问题](/zh/projects/uni-routefinity/faq)

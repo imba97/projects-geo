@@ -1,45 +1,25 @@
 ---
-title: charbi-font — project overview
-description: "A Chinese font subsetting tool that scans source code and produces a smaller font package."
+title: "charbi-font — Overview"
+description: "The @uiron/charbi package scans source text and builds smaller Chinese fonts from the characters in use."
 project: charbi-font
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # charbi-font
 
-<p class="lead"><strong>charbi-font</strong> is a chinese font subsetting tool that scans source code and produces a smaller font package.</p>
+The @uiron/charbi package scans source text and builds smaller Chinese fonts from the characters in use.
 
-Maintainer: [imba97](/about).
-
-## What is charbi-font?
-
-A Chinese font subsetting tool that scans source code and produces a smaller font package. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | charbi-font |
-| Category | Font tooling |
-| Runtime | TypeScript |
-| Repository | [GitHub](https://github.com/imba97/charbi-font) |
+| Stack | TypeScript |
+| Input | Source files and font faces |
+| Output | Smaller font assets per weight |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[Why does text from an API use a fallback font?](/projects/charbi-font/faq)
 
-- The project has a focused scope: a chinese font subsetting tool that scans source code and produces a smaller font package.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/imba97/charbi-font#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/imba97/charbi-font#readme)
 
-## Continue with this project
-
-- [Getting started](/projects/charbi-font/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/charbi-font/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/charbi-font/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/imba97/charbi-font)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only charbi-font.
+[Getting started](/projects/charbi-font/getting-started) · [Architecture](/projects/charbi-font/architecture) · [FAQ](/projects/charbi-font/faq)

@@ -1,44 +1,26 @@
 ---
-title: bigseek getting started
-description: "Install and run bigseek from its source repository, then verify the first local workflow."
+title: "bigseek — Getting started"
+description: "bigseek — With Markdown posts in posts/, run cargo run --release --bin build-index -- --posts-dir ./posts --output ./search.idx --verify to build and check the binary index."
 project: bigseek
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with bigseek
+# bigseek — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/bigseek.git
 cd bigseek
-~~~
-
-## 2. Install or build the runtime
-
-Clone the Rust repository, build the workspace, and inspect the sample index flow before integrating it into another application.
-
-~~~bash
 cargo test --workspace
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+With Markdown posts in `posts/`, run `cargo run --release --bin build-index -- --posts-dir ./posts --output ./search.idx --verify` to build and check the binary index.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+[Source and README](https://github.com/imba97/bigseek#readme)
 
-## Next pages
-
-- [Overview](/projects/bigseek/)
-- [Architecture](/projects/bigseek/architecture)
-- [FAQ](/projects/bigseek/faq)
-
-[GitHub repository](https://github.com/imba97/bigseek) is the canonical source for release-specific setup.
+[Overview](/projects/bigseek/) · [Architecture](/projects/bigseek/architecture) · [FAQ](/projects/bigseek/faq)

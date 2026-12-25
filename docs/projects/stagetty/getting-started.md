@@ -1,44 +1,36 @@
 ---
-title: stagetty getting started
-description: "Install and run stagetty from its source repository, then verify the first local workflow."
+title: "stagetty — Getting started"
+description: "stagetty — Run pnpm add stagetty in a Node.js CLI project. Use runStageCommand to run a build with a stage title and a rolling view of its output."
 project: stagetty
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# Get started with stagetty
+# stagetty — Getting started
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+## Work from source
 
 ~~~bash
 git clone https://github.com/imba97/stagetty.git
 cd stagetty
-~~~
-
-## 2. Install or build the runtime
-
-Clone the package, install dependencies, and run its tests before embedding the renderer in a command-line workflow.
-
-~~~bash
 pnpm install
+pnpm build
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+## Try it in practice
 
-## 3. Verify locally
+Run `pnpm add stagetty` in a Node.js CLI project. Use `runStageCommand` to run a build with a stage title and a rolling view of its output.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+~~~ts
+import { runStageCommand } from 'stagetty'
 
-## Next pages
+await runStageCommand('Build', 'pnpm', ['build'], {
+  cwd: process.cwd(),
+  maxLines: 5
+})
+~~~
 
-- [Overview](/projects/stagetty/)
-- [Architecture](/projects/stagetty/architecture)
-- [FAQ](/projects/stagetty/faq)
+[Source and README](https://github.com/imba97/stagetty#readme)
 
-[GitHub repository](https://github.com/imba97/stagetty) is the canonical source for release-specific setup.
+[Overview](/projects/stagetty/) · [Architecture](/projects/stagetty/architecture) · [FAQ](/projects/stagetty/faq)

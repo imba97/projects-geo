@@ -1,36 +1,22 @@
 ---
-title: picgo-plugin-ftp-uploader FAQ
-description: "Common questions about picgo-plugin-ftp-uploader, its intended use, setup, runtime boundary, and source of truth."
+title: "PicGo FTP uploader — FAQ"
+description: "PicGo FTP uploader — Why can an upload succeed while the link returns 404?"
 project: picgo-plugin-ftp-uploader
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# picgo-plugin-ftp-uploader FAQ
+# PicGo FTP uploader — FAQ
 
-## What is picgo-plugin-ftp-uploader?
+## Why can an upload succeed while the link returns 404?
 
-A PicGo uploader plugin for sending images through FTP.
+Check how the web server maps the FTP directory to the public URL. Compare the expanded filename in both templates.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/picgo-plugin-ftp-uploader/getting-started) to prepare the checkout, then run `pnpm build`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/picgo-plugin-ftp-uploader#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/picgo-plugin-ftp-uploader), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/picgo-plugin-ftp-uploader/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/picgo-plugin-ftp-uploader)
-
-This FAQ describes only picgo-plugin-ftp-uploader; it does not merge assumptions from other projects.
+[Overview](/projects/picgo-plugin-ftp-uploader/) · [Getting started](/projects/picgo-plugin-ftp-uploader/getting-started) · [Architecture](/projects/picgo-plugin-ftp-uploader/architecture)

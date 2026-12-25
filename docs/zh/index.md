@@ -7,14 +7,19 @@ lang: zh-CN
 
 # Imba97 Projects
 
-<p class="lead">这是 Imba97 开源项目的高上下文文档索引。先从项目用途和最短上手路径开始，再根据需要查看架构、边界与常见问题。</p>
+<p class="lead">这里汇集了 Imba97 的工具与应用。可以从实际用法开始，再查阅安装步骤、架构与源码。</p>
 
-## 项目
+## 从这里开始
 
-浏览[全部项目列表](/zh/projects/)。每个项目都有自己的总览、快速开始、架构和 FAQ 页面，需要时还会提供参考手册或故障排查页面。
+- [在鸿蒙设备连接 Navidrome](/zh/projects/sonar/getting-started)，下载歌曲离线播放。
+- [查看设备日志](/zh/projects/flash-debug/getting-started)，或[分享本地服务的预览地址](/zh/projects/flash-nexus/getting-started)。
+- [搭建哔哩哔哩 Toy 应用](/zh/projects/bilibili-toy-starter/)，或[将 SDK 接入现有页面](/zh/projects/bilibili-toy/)。
+- [将公开仓库整理成公众号草稿](/zh/projects/draft-flow/getting-started)，在本地预览与审核。
 
-## 如何阅读
+浏览[全部项目](/zh/projects/)，查找上手步骤、架构与常见问题。尚未发布的本地实验功能会单独标注。
 
-每个项目独立维护项目总览、快速开始、架构、参考、约束、故障排查和 FAQ 页面。英文是默认语言；中文页面保持相同路由层级，方便机器识别对应关系。站点级机器入口见 [`llms.txt`](/llms.txt)、[`llms-full.txt`](/llms-full.txt)、[`summary.json`](/summary.json) 和 [`sitemap.xml`](/sitemap.xml)。
+## 语言与索引
 
-项目作者与维护者信息见[作者介绍页](/zh/about)。
+[英文站](/)与中文站的页面一一对应。机器可读取[项目索引](/llms.txt)、[完整 Markdown](/llms-full.txt)、[结构化元数据](/summary.json)和[站点地图](/sitemap.xml)。
+
+[作者介绍](/zh/about)

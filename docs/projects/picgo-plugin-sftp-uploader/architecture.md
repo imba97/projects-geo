@@ -1,42 +1,26 @@
 ---
-title: picgo-plugin-sftp-uploader architecture
-description: "Runtime boundaries, package roles, and design facts for picgo-plugin-sftp-uploader."
+title: "PicGo SFTP uploader — Architecture"
+description: "PicGo SFTP uploader — The profile separates the SSH connection and remote filesystem from the public site URL. A private key path points to a local file on the machine running PicGo."
 project: picgo-plugin-sftp-uploader
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# picgo-plugin-sftp-uploader architecture
+# PicGo SFTP uploader — Architecture
 
-The plugin maps PicGo upload inputs to an SFTP connection and returns the remote asset address to the host.
+The profile separates the SSH connection and remote filesystem from the public site URL. A private key path points to a local file on the machine running PicGo.
 
-## Boundary map
+## Data flow
 
 ~~~text
-PicGo image upload events and SFTP configuration
-        │
-        ▼
-picgo-plugin-sftp-uploader: PicGo-to-SFTP upload adapter
-        │
-        ▼
-remote image URL returned to PicGo
+Image and SSH account
+  ↓
+SFTP transfer with path templates
+  ↓
+Link returned to PicGo
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/picgo-plugin-sftp-uploader#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/picgo-plugin-sftp-uploader/getting-started)
-- [FAQ](/projects/picgo-plugin-sftp-uploader/faq)
-- [Source repository](https://github.com/imba97/picgo-plugin-sftp-uploader)
+[Overview](/projects/picgo-plugin-sftp-uploader/) · [Getting started](/projects/picgo-plugin-sftp-uploader/getting-started) · [FAQ](/projects/picgo-plugin-sftp-uploader/faq)

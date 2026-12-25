@@ -1,44 +1,39 @@
 ---
-title: bigseek-js 快速开始
-description: "从源仓库安装并运行 bigseek-js，完成第一次本地验证。"
+title: "bigseek-js — 快速开始"
+description: "bigseek-js — 在应用中执行 pnpm add bigseek。在 Worker 里为 serveSearch 配置加载脚本、Wasm 和索引地址，在页面中用 createSearchClient 查询。"
 project: bigseek-js
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# bigseek-js 快速开始
+# bigseek-js — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+## 从源码运行
 
 ~~~bash
 git clone https://github.com/imba97/bigseek-js.git
 cd bigseek-js
-~~~
-
-## 2. 安装或构建运行环境
-
-Clone the package, install dependencies, and run its tests before importing the browser client into an application.
-
-~~~bash
 pnpm install
+pnpm test
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+## 实际用法
 
-## 3. 本地验证
+在应用中执行 `pnpm add bigseek`。在 Worker 里为 `serveSearch` 配置加载脚本、Wasm 和索引地址，在页面中用 `createSearchClient` 查询。
 
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
+~~~ts
+import { serveSearch } from 'bigseek'
 
-## 继续阅读
+serveSearch({
+  wasm: {
+    glueUrl: '/search/bigseek.js',
+    wasmUrl: '/search/bigseek_bg.wasm',
+    indexUrl: '/search/search.idx'
+  }
+})
+~~~
 
-- [项目总览](/zh/projects/bigseek-js/)
-- [架构](/zh/projects/bigseek-js/architecture)
-- [FAQ](/zh/projects/bigseek-js/faq)
+[源码与说明](https://github.com/imba97/bigseek-js#readme)
 
-[GitHub 仓库](https://github.com/imba97/bigseek-js) 是版本相关安装说明的来源。
+[总览](/zh/projects/bigseek-js/) · [架构](/zh/projects/bigseek-js/architecture) · [常见问题](/zh/projects/bigseek-js/faq)

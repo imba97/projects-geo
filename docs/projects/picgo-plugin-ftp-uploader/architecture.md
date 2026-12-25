@@ -1,42 +1,26 @@
 ---
-title: picgo-plugin-ftp-uploader architecture
-description: "Runtime boundaries, package roles, and design facts for picgo-plugin-ftp-uploader."
+title: "PicGo FTP uploader — Architecture"
+description: "PicGo FTP uploader — The selected profile supplies a server and path templates. The adapter writes the file to uploadPath and combines url with path for the link."
 project: picgo-plugin-ftp-uploader
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# picgo-plugin-ftp-uploader architecture
+# PicGo FTP uploader — Architecture
 
-The plugin adapts PicGo upload events to an FTP destination and returns the uploaded asset URL to the host.
+The selected profile supplies a server and path templates. The adapter writes the file to `uploadPath` and combines `url` with `path` for the link.
 
-## Boundary map
+## Data flow
 
 ~~~text
-PicGo image upload events and FTP configuration
-        │
-        ▼
-picgo-plugin-ftp-uploader: PicGo-to-FTP upload adapter
-        │
-        ▼
-remote image URL returned to PicGo
+PicGo image and server profile
+  ↓
+FTP upload and path expansion
+  ↓
+Public image URL
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/picgo-plugin-ftp-uploader#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/picgo-plugin-ftp-uploader/getting-started)
-- [FAQ](/projects/picgo-plugin-ftp-uploader/faq)
-- [Source repository](https://github.com/imba97/picgo-plugin-ftp-uploader)
+[Overview](/projects/picgo-plugin-ftp-uploader/) · [Getting started](/projects/picgo-plugin-ftp-uploader/getting-started) · [FAQ](/projects/picgo-plugin-ftp-uploader/faq)

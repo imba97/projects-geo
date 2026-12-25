@@ -1,44 +1,57 @@
 ---
-title: Flash Debug getting started
-description: "Install and run Flash Debug from its source repository, then verify the first local workflow."
+title: "Get started with Flash Debug"
+description: "Start the Flash Debug Inspector locally, attach a device, or expose it over HTTPS."
 project: flash-debug
 type: getting-started
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # Get started with Flash Debug
 
-The safest first run starts from the canonical repository and follows the project's own package or workspace scripts.
-
-## 1. Clone the repository
+With Node.js 22.14 or newer, start the Inspector without opening a public tunnel:
 
 ~~~bash
-git clone https://github.com/flash-debug-js/flash-debug.git
-cd flash-debug
+npx flash-debug --no-tunnel
 ~~~
 
-## 2. Install or build the runtime
-
-Clone the monorepo, install dependencies, and inspect the package list before building an SDK or the inspector.
+Open the local URL printed by the CLI. For device logs, connect the device and put `adb` or `hdc` on your PATH.
 
 ~~~bash
-pnpm install
+npx flash-debug --no-tunnel --adapter adb
+npx flash-debug --no-tunnel --adapter hdc
 ~~~
 
-If the repository uses a different package manager, toolchain, or platform SDK, use its README as the version-specific authority before changing the command.
+When multiple devices are connected, add `--device <device-id>`. Use `--adb-path` or `--hdc-path` to select an executable outside PATH.
 
-## 3. Verify locally
+For a remote device, install `cloudflared` and run `npx flash-debug`. Supply the printed public URL as the producer SDK's `baseUrl`. If you set `FLASH_DEBUG_INGEST_TOKEN` on the server, give the same token to the SDK.
 
-- Read the root README and package metadata.
-- Run the smallest test, build, or help command available.
-- Keep generated output separate from source files.
-- Record the runtime version when reproducing a problem.
+To use a hostname in your own Cloudflare zone, set `FLASH_DEBUG_MODE=named`, `FLASH_DEBUG_ZONE`, and a `FLASH_DEBUG_SUBDOMAIN` pattern such as `fd-{rand:4}`. Add your Cloudflare credentials to the working directory's `.env`, as described in [flash-nexus setup](/projects/flash-nexus/getting-started).
 
-## Next pages
+## Send one event from a browser
 
-- [Overview](/projects/flash-debug/)
-- [Architecture](/projects/flash-debug/architecture)
-- [FAQ](/projects/flash-debug/faq)
+Flash Debug 0.5.2 enables CORS on the Nitro server. With the server running on its default port and no ingest token configured, try this from a local development page.
 
-[GitHub repository](https://github.com/flash-debug-js/flash-debug) is the canonical source for release-specific setup.
+~~~js
+const response = await fetch('http://127.0.0.1:4517/api/v1/logs/batch', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    protocolVersion: 1,
+    items: [{
+      id: crypto.randomUUID(),
+      timestamp: new Date().toISOString(),
+      level: 'info',
+      source: 'web',
+      message: 'Checkout opened'
+    }]
+  })
+})
+console.log(response.status, await response.json())
+~~~
+
+Look for `Checkout opened` under the `web` source in the Inspector. If ingestion requires a token, send `Authorization: Bearer <token>` from a trusted client. Keep tokens out of public browser bundles.
+
+The [Flash Debug skills](https://github.com/flash-debug-js/skills) give coding assistants the upload protocol and examples for other languages.
+
+[Overview](/projects/flash-debug/) · [Architecture](/projects/flash-debug/architecture) · [FAQ](/projects/flash-debug/faq)

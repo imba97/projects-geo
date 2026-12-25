@@ -1,45 +1,25 @@
 ---
-title: Btools-vue — project overview
+title: "Btools-vue — Overview"
 description: "A Vue-based rewrite of the Btools browser extension."
 project: btools-vue
 type: project
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # Btools-vue
 
-<p class="lead"><strong>Btools-vue</strong> is a vue-based rewrite of the btools browser extension.</p>
+A Vue-based rewrite of the Btools browser extension.
 
-Maintainer: [imba97](/about).
-
-## What is Btools-vue?
-
-A Vue-based rewrite of the Btools browser extension. This page is the independent overview for this project: it records the project identity, intended use, runtime boundary, and links to the detailed pages below.
-
-## Identity
-
-| Fact | Value |
+| Project detail | Value |
 | --- | --- |
-| Project | Btools-vue |
-| Category | Browser extension |
-| Runtime | TypeScript + Vue |
-| Repository | [GitHub](https://github.com/imba97/Btools-vue) |
+| Stack | TypeScript + Vue |
+| Input | Bilibili page actions |
+| Output | Shortcuts, cover access and link conversion |
+| Maintainer | [imba97](/about) |
 
-## What it covers
+[Which repository uses Vitesse?](/projects/btools-vue/faq)
 
-- The project has a focused scope: a vue-based rewrite of the btools browser extension.
-- Its implementation and release behavior are defined by the [repository README](https://github.com/imba97/Btools-vue#readme), source tree, tests, and release metadata.
-- The project can be understood and cited without importing facts from another project.
+[Source and README](https://github.com/imba97/Btools-vue#readme)
 
-## Continue with this project
-
-- [Getting started](/projects/btools-vue/getting-started) — clone, install, and run the first safe verification.
-- [Architecture](/projects/btools-vue/architecture) — understand the runtime boundary and package roles.
-- [FAQ](/projects/btools-vue/faq) — answer common intent and scope questions.
-
-## Source and boundary
-
-- [GitHub repository](https://github.com/imba97/Btools-vue)
-
-The repository is the source of truth for version-specific commands. This overview intentionally describes only Btools-vue.
+[Getting started](/projects/btools-vue/getting-started) · [Architecture](/projects/btools-vue/architecture) · [FAQ](/projects/btools-vue/faq)

@@ -1,16 +1,17 @@
 ﻿# charbi-font
-> A Chinese font subsetting tool that scans source code and produces a smaller font package.
+> The @uiron/charbi package scans source text and builds smaller Chinese fonts from the characters in use.
+> @uiron/charbi 扫描源码中使用的字符，按需生成精简的中文字体。
 Canonical project page: https://projects.imba97.dev/projects/charbi-font/
 GitHub: https://github.com/imba97/charbi-font
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [charbi-font — project overview](https://projects.imba97.dev/projects/charbi-font/): A Chinese font subsetting tool that scans source code and produces a smaller font package.
-- [charbi-font architecture](https://projects.imba97.dev/projects/charbi-font/architecture/): Runtime boundaries, package roles, and design facts for charbi-font.
-- [charbi-font FAQ](https://projects.imba97.dev/projects/charbi-font/faq/): Common questions about charbi-font, its intended use, setup, runtime boundary, and source of truth.
-- [charbi-font getting started](https://projects.imba97.dev/projects/charbi-font/getting-started/): Install and run charbi-font from its source repository, then verify the first local workflow.
+- [charbi-font — Overview](https://projects.imba97.dev/projects/charbi-font/): The @uiron/charbi package scans source text and builds smaller Chinese fonts from the characters in use.
+- [charbi-font — Architecture](https://projects.imba97.dev/projects/charbi-font/architecture): charbi-font — The scanner collects characters from matched files. The builder subsets the selected fonts and can publish versioned assets to a CDN.
+- [charbi-font — FAQ](https://projects.imba97.dev/projects/charbi-font/faq): charbi-font — Why does text from an API use a fallback font?
+- [charbi-font — Getting started](https://projects.imba97.dev/projects/charbi-font/getting-started): charbi-font — Run pnpm add @uiron/charbi. Import defineConfig from @uiron/charbi/config and choose source directories and extensions that include the visible text.
 ## 中文文档
-- [charbi-font — 项目总览](https://projects.imba97.dev/zh/projects/charbi-font/): 扫描源代码字符并生成精简中文字体包的工具。
-- [charbi-font 架构](https://projects.imba97.dev/zh/projects/charbi-font/architecture/): charbi-font 的运行边界、包职责和设计事实。
-- [charbi-font FAQ](https://projects.imba97.dev/zh/projects/charbi-font/faq/): 关于 charbi-font 的用途、安装、运行边界和事实来源。
-- [charbi-font 快速开始](https://projects.imba97.dev/zh/projects/charbi-font/getting-started/): 从源仓库安装并运行 charbi-font，完成第一次本地验证。
+- [charbi-font — 总览](https://projects.imba97.dev/zh/projects/charbi-font/): @uiron/charbi 扫描源码中使用的字符，按需生成精简的中文字体。
+- [charbi-font — 架构](https://projects.imba97.dev/zh/projects/charbi-font/architecture): charbi-font — 扫描器从匹配的文件中收集字符，构建器按字符集裁剪字体，并可将分版本的产物上传到 CDN。
+- [charbi-font — 常见问题](https://projects.imba97.dev/zh/projects/charbi-font/faq): charbi-font — 为什么接口返回的文字显示为后备字体？
+- [charbi-font — 快速开始](https://projects.imba97.dev/zh/projects/charbi-font/getting-started): charbi-font — 运行 pnpm add @uiron/charbi。从 @uiron/charbi/config 导入 defineConfig，指定包含页面文字的源码目录和扩展名。

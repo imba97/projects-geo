@@ -1,16 +1,17 @@
 ﻿# crate-plugin-kit
 > A Cargo-based plugin system that installs cdylib plugins from crates.io and loads them at runtime.
+> 基于 Cargo 的插件系统，可从 crates.io 安装 cdylib 插件并在运行时加载。
 Canonical project page: https://projects.imba97.dev/projects/crate-plugin-kit/
 GitHub: https://github.com/imba97/crate-plugin-kit
 Status: documented
-Last verified: 2026-11-17
+Last verified: 2026-12-25
 ## English documentation
-- [crate-plugin-kit — project overview](https://projects.imba97.dev/projects/crate-plugin-kit/): A Cargo-based plugin system that installs cdylib plugins from crates.io and loads them at runtime.
-- [crate-plugin-kit architecture](https://projects.imba97.dev/projects/crate-plugin-kit/architecture/): Runtime boundaries, package roles, and design facts for crate-plugin-kit.
-- [crate-plugin-kit FAQ](https://projects.imba97.dev/projects/crate-plugin-kit/faq/): Common questions about crate-plugin-kit, its intended use, setup, runtime boundary, and source of truth.
-- [crate-plugin-kit getting started](https://projects.imba97.dev/projects/crate-plugin-kit/getting-started/): Install and run crate-plugin-kit from its source repository, then verify the first local workflow.
+- [crate-plugin-kit — Overview](https://projects.imba97.dev/projects/crate-plugin-kit/): A Cargo-based plugin system that installs cdylib plugins from crates.io and loads them at runtime.
+- [crate-plugin-kit — Architecture](https://projects.imba97.dev/projects/crate-plugin-kit/architecture): crate-plugin-kit — A plugin provides a cdylib artifact. The kit handles installation and lookup while the host and plugin agree on the exported native interface.
+- [crate-plugin-kit — FAQ](https://projects.imba97.dev/projects/crate-plugin-kit/faq): crate-plugin-kit — How can a maintainer package prebuilt assets?
+- [crate-plugin-kit — Getting started](https://projects.imba97.dev/projects/crate-plugin-kit/getting-started): crate-plugin-kit — Run cargo add crate-plugin-kit in a Rust host. Configure CratePluginKit with KitConfig and test with a trusted plugin built for the same target.
 ## 中文文档
-- [crate-plugin-kit — 项目总览](https://projects.imba97.dev/zh/projects/crate-plugin-kit/): 基于 Cargo 的插件系统，可从 crates.io 安装 cdylib 插件并在运行时加载。
-- [crate-plugin-kit 架构](https://projects.imba97.dev/zh/projects/crate-plugin-kit/architecture/): crate-plugin-kit 的运行边界、包职责和设计事实。
-- [crate-plugin-kit FAQ](https://projects.imba97.dev/zh/projects/crate-plugin-kit/faq/): 关于 crate-plugin-kit 的用途、安装、运行边界和事实来源。
-- [crate-plugin-kit 快速开始](https://projects.imba97.dev/zh/projects/crate-plugin-kit/getting-started/): 从源仓库安装并运行 crate-plugin-kit，完成第一次本地验证。
+- [crate-plugin-kit — 总览](https://projects.imba97.dev/zh/projects/crate-plugin-kit/): 基于 Cargo 的插件系统，可从 crates.io 安装 cdylib 插件并在运行时加载。
+- [crate-plugin-kit — 架构](https://projects.imba97.dev/zh/projects/crate-plugin-kit/architecture): crate-plugin-kit — 插件提供 cdylib 产物。工具包负责安装与查找，宿主与插件需约定导出的原生接口。
+- [crate-plugin-kit — 常见问题](https://projects.imba97.dev/zh/projects/crate-plugin-kit/faq): crate-plugin-kit — 如何打包预编译产物？
+- [crate-plugin-kit — 快速开始](https://projects.imba97.dev/zh/projects/crate-plugin-kit/getting-started): crate-plugin-kit — 在 Rust 宿主中执行 cargo add crate-plugin-kit。通过 KitConfig 配置 CratePluginKit，用面向相同目标平台构建且可信的插件测试。

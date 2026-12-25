@@ -1,45 +1,25 @@
 ---
-title: bilibili-toy — 项目总览
-description: "Bilibili Toy 平台 creator API 的类型化 SDK。"
+title: "bilibili-toy — 总览"
+description: "面向 Bilibili Toy 的 TypeScript SDK，封装排行榜、共享存档、用户身份、充电解锁和 AI 对话。"
 project: bilibili-toy
 type: project
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
 # bilibili-toy
 
-<p class="lead"><strong>bilibili-toy</strong> 是Bilibili Toy 平台 creator API 的类型化 SDK。</p>
+`bilibili-toy` 为哔哩哔哩 Toy 官方 JavaScript SDK 提供 TypeScript 封装。已有 Toy 页面可直接接入云存档、排行榜、播放器与宿主事件。想从可运行的 Vue 示例开始，可使用 [bilibili-toy-starter](/zh/projects/bilibili-toy-starter/)。
 
-维护者：[imba97](/zh/about)。
+## [0.3.0](https://github.com/imba97/bilibili-toy/tree/v0.3.0) 增加了哪些方法？
 
-## bilibili-toy 是什么？
-
-Bilibili Toy 平台 creator API 的类型化 SDK。 本页只介绍这个项目本身，记录它的身份、用途、运行边界和后续页面。
-
-## 身份信息
-
-| 事实 | 值 |
+| API | 用途 |
 | --- | --- |
-| 项目 | bilibili-toy |
-| 方向 | Platform SDK |
-| 运行环境 | TypeScript |
-| 仓库 | [GitHub](https://github.com/imba97/bilibili-toy) |
+| `rank.info`、`rank.clear` | 获取榜单和参与总人数，或清除本人在指定榜位的成绩。 |
+| `user.identityToken`、`user.tribeeMembership` | 获取交给服务端验证的身份令牌，或查询指定站点的站友身份。 |
+| `charge.getUnlock`、`charge.openPanel`、`charge.onUnlockChange` | 查询解锁状态、打开充电面板、监听解锁变化。 |
+| `llm.chat` | 在支持的宿主中发起 AI 对话。 |
 
-## 项目范围
+0.2 系列已加入共享存档、播放器控制和输入检查。调用新接口时还要确认宿主是否支持。
 
-- 项目有明确边界：Bilibili Toy 平台 creator API 的类型化 SDK。
-- 具体版本、命令和发布行为以 [仓库 README](https://github.com/imba97/bilibili-toy#readme)、源码、测试和 release 信息为准。
-- 这个页面可以单独用于理解和引用，不依赖其他项目的说明。
-
-## 继续阅读这个项目
-
-- [快速开始](/zh/projects/bilibili-toy/getting-started) — 克隆、安装并完成第一次本地验证。
-- [架构](/zh/projects/bilibili-toy/architecture) — 了解运行边界和包职责。
-- [FAQ](/zh/projects/bilibili-toy/faq) — 查看常见问题和范围说明。
-
-## 来源与边界
-
-- [GitHub 仓库](https://github.com/imba97/bilibili-toy)
-
-版本相关的安装命令以仓库为准。本页只描述 bilibili-toy。
+[快速开始](/zh/projects/bilibili-toy/getting-started) · [架构](/zh/projects/bilibili-toy/architecture) · [常见问题](/zh/projects/bilibili-toy/faq) · [源码](https://github.com/imba97/bilibili-toy)

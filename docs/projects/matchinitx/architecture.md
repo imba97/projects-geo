@@ -1,42 +1,26 @@
 ---
-title: matchinitx architecture
-description: "Runtime boundaries, package roles, and design facts for matchinitx."
+title: "matchinitx — Architecture"
+description: "matchinitx — Rules carry custom fields alongside matching criteria. When a rule matches, the supplied result function builds a value from the rule data and remaining arguments."
 project: matchinitx
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# matchinitx architecture
+# matchinitx — Architecture
 
-The library keeps matching as a pure function boundary so callers can compose it into command parsing or data selection without shared state.
+Rules carry custom fields alongside matching criteria. When a rule matches, the supplied result function builds a value from the rule data and remaining arguments.
 
-## Boundary map
+## Data flow
 
 ~~~text
-structured values and matching patterns
-        │
-        ▼
-matchinitx: pure matching function
-        │
-        ▼
-a match decision for the calling workflow
+Input text and extra arguments
+  ↓
+String and regular expression rules
+  ↓
+Structured results
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/matchinitx#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/matchinitx/getting-started)
-- [FAQ](/projects/matchinitx/faq)
-- [Source repository](https://github.com/imba97/matchinitx)
+[Overview](/projects/matchinitx/) · [Getting started](/projects/matchinitx/getting-started) · [FAQ](/projects/matchinitx/faq)

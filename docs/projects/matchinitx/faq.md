@@ -1,36 +1,22 @@
 ---
-title: matchinitx FAQ
-description: "Common questions about matchinitx, its intended use, setup, runtime boundary, and source of truth."
+title: "matchinitx — FAQ"
+description: "matchinitx — How can I keep a command’s arguments?"
 project: matchinitx
 type: faq
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# matchinitx FAQ
+# matchinitx — FAQ
 
-## What is matchinitx?
+## How can I keep a command’s arguments?
 
-A small matching utility for comparing structured values and patterns.
+Call `matcher.match(rules, 'foo', 'extra')`. The result function receives the additional argument after the rule fields.
 
-## Who is it for?
+## How do I check a local build?
 
-It is for users or developers who need the specific capability described by this project. The repository README defines the supported workflow and current release behavior.
+Follow [Getting started](/projects/matchinitx/getting-started) to prepare the checkout, then run `pnpm test`.
 
-## How do I start?
+[Source and README](https://github.com/imba97/matchinitx#readme)
 
-Clone [the GitHub repository](https://github.com/imba97/matchinitx), read its README, install the declared toolchain, and run the smallest verification command shown in [Getting started](/projects/matchinitx/getting-started).
-
-## Is there a public documentation site?
-
-No deployed documentation URL has been verified in the current project inventory. Use the repository README and source documentation as the current authority.
-
-## What should I check when something fails?
-
-Check the runtime version, package manager, generated artifacts, and the exact command from the repository README. Then compare the failure with the project's tests and issue tracker before changing code.
-
-## Where is the source of truth?
-
-[GitHub repository](https://github.com/imba97/matchinitx)
-
-This FAQ describes only matchinitx; it does not merge assumptions from other projects.
+[Overview](/projects/matchinitx/) · [Getting started](/projects/matchinitx/getting-started) · [Architecture](/projects/matchinitx/architecture)

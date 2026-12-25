@@ -1,44 +1,27 @@
 ---
-title: hexo-unocss 快速开始
-description: "从源仓库安装并运行 hexo-unocss，完成第一次本地验证。"
+title: "hexo-unocss — 快速开始"
+description: "hexo-unocss — 在 Hexo 站点运行 pnpm add hexo-unocss unocss，设置 unocss 配置项，在一篇文章中添加原子类并检查生成页面。"
 project: hexo-unocss
 type: getting-started
 lang: zh-CN
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# hexo-unocss 快速开始
+# hexo-unocss — 快速开始
 
-第一次运行应从 canonical 仓库开始，并按照项目自己的 package 或 workspace 脚本执行。
-
-## 1. 克隆仓库
+## 从源码运行
 
 ~~~bash
 git clone https://github.com/imba97/hexo-unocss.git
 cd hexo-unocss
-~~~
-
-## 2. 安装或构建运行环境
-
-Clone the package, install dependencies, and follow the README integration steps in a test Hexo site.
-
-~~~bash
 pnpm install
+pnpm build
 ~~~
 
-如果仓库声明了其他包管理器、工具链或平台 SDK，应以 README 中的版本要求为准。
+## 实际用法
 
-## 3. 本地验证
+在 Hexo 站点运行 `pnpm add hexo-unocss unocss`，设置 `unocss` 配置项，在一篇文章中添加原子类并检查生成页面。
 
-- 阅读根目录 README 和包元数据。
-- 先运行最小的测试、构建或 help 命令。
-- 把生成物与源码分开。
-- 复现问题时记录运行时版本。
+[源码与说明](https://github.com/imba97/hexo-unocss#readme)
 
-## 继续阅读
-
-- [项目总览](/zh/projects/hexo-unocss/)
-- [架构](/zh/projects/hexo-unocss/architecture)
-- [FAQ](/zh/projects/hexo-unocss/faq)
-
-[GitHub 仓库](https://github.com/imba97/hexo-unocss) 是版本相关安装说明的来源。
+[总览](/zh/projects/hexo-unocss/) · [架构](/zh/projects/hexo-unocss/architecture) · [常见问题](/zh/projects/hexo-unocss/faq)

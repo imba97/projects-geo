@@ -1,42 +1,26 @@
 ---
-title: unplugin-build-stamp architecture
-description: "Runtime boundaries, package roles, and design facts for unplugin-build-stamp."
+title: "unplugin-build-stamp — Architecture"
+description: "unplugin-build-stamp — The plugin reads metadata during the build. The app can consume a build stamp without executing Git on the client device."
 project: unplugin-build-stamp
 type: architecture
 lang: en
-updated: 2026-11-17
+updated: 2026-12-25
 ---
 
-# unplugin-build-stamp architecture
+# unplugin-build-stamp — Architecture
 
-The plugin reads build metadata at bundler time and exposes stable constants to application code without making runtime Git calls.
+The plugin reads metadata during the build. The app can consume a build stamp without executing Git on the client device.
 
-## Boundary map
+## Data flow
 
 ~~~text
-Git hash, package version, and build time
-        │
-        ▼
-unplugin-build-stamp: bundler-time unplugin transform
-        │
-        ▼
-compile-time constants imported by application code
+Git revision, package version and build time
+  ↓
+Bundler plugin
+  ↓
+Build metadata embedded in the app
 ~~~
 
-The exact module names and package graph belong to the repository version being used. Start with the README and source entrypoints, then follow imports into the implementation boundary.
+[Source and README](https://github.com/imba97/unplugin-build-stamp#readme)
 
-## What to inspect
-
-| Area | Question |
-| --- | --- |
-| Entry point | Which command, package, app, or API starts the project? |
-| Data boundary | What inputs enter the project and what outputs leave it? |
-| Runtime boundary | Which work happens in the browser, CLI, native process, or service? |
-| Failure boundary | Which errors are returned to the caller and which are retried or logged? |
-| Release boundary | Which artifacts are built, published, or handed to another workflow? |
-
-## Related pages
-
-- [Getting started](/projects/unplugin-build-stamp/getting-started)
-- [FAQ](/projects/unplugin-build-stamp/faq)
-- [Source repository](https://github.com/imba97/unplugin-build-stamp)
+[Overview](/projects/unplugin-build-stamp/) · [Getting started](/projects/unplugin-build-stamp/getting-started) · [FAQ](/projects/unplugin-build-stamp/faq)
